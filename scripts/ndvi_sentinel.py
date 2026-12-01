@@ -160,7 +160,16 @@ class CdseClient:
             self._fetch_token()
         return self.token
 
-    def request(self, method: str, url: str, *, retries: int = 2, **kw) -> requests.Response:
+    # Стан сервісу для circuit breaker: коли CDSE масово віддає 503
+    # (перевантаження), після 2 підряд повністю провалених викликів
+    # коротшаємо ретраї для решти регіонів, щоб job не висів 20 хвилин.
+    consecutive_failures = 0
+    service_degraded = False
+
+    def request(self, method: str, url: str, *, retries: int = 3, **kw) -> requests.Response:
+        # Сервіс деградував — не варто витрачати довгі паузи на кожен регіон
+        if getattr(self, "service_degraded", False):
+            retries = min(retries, 1)
         last_exc = None
         for attempt in range(retries + 1):
             self.session.headers["Authorization"] = f"Bearer {self.ensure_token()}"
@@ -168,16 +177,32 @@ class CdseClient:
                 r = self.session.request(method, url, timeout=180, **kw)
             except requests.RequestException as e:
                 last_exc = e
-                time.sleep(3 * (attempt + 1))
+                if attempt < retries:
+                    time.sleep(min(3 * (attempt + 1), 10))
                 continue
+            if 200 <= r.status_code < 300:
+                # успіх — сервіс живий, скидаємо деградацію
+                self.consecutive_failures = 0
+                self.service_degraded = False
+                return r
             if r.status_code == 401:
                 self.token = None  # токен протух — оновимо і повторимо
                 last_exc = RuntimeError(f"401 {r.text[:200]}")
+                if attempt < retries:
+                    self._fetch_token()
                 continue
             if r.status_code in (429, 500, 502, 503, 504) and attempt < retries:
-                time.sleep(5 * (attempt + 1))
+                # CDSE офіційно рекомендує ретраї на 503; пауза 10→25→50с
+                # (або з Retry-After, якщо сервер вказав)
+                ra = r.headers.get("Retry-After", "")
+                delay = int(ra) if ra.isdigit() else (10, 25, 50, 90)[min(attempt, 3)]
+                time.sleep(delay)
                 continue
             return r
+        # всі спроби вичерпано — фіксуємо деградацію сервісу (circuit breaker)
+        self.consecutive_failures = getattr(self, "consecutive_failures", 0) + 1
+        if self.consecutive_failures >= 2:
+            self.service_degraded = True
         raise last_exc or RuntimeError("request failed")
 
 
