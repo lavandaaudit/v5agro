@@ -1,33 +1,26 @@
 # ==============================================================
-# AGRO.MAGAZ — Hourly News Refresh + AUTO-DEPLOY to GitHub Pages
+# AGRO.MAGAZ — Hourly Data Refresh + AUTO-DEPLOY to GitHub Pages
 # ==============================================================
-# v3 (2026-12-01): ГЛАВНЫЙ ФИКС — сайт перестал обновляться.
+# v4 (2026-12-01): ДВА ВАЖЛИВІ ЗМІНИ.
 #
-#   Симптом:  Action «Agro News Refresh» работал и коммитил свежий
-#             data/news_feed.json каждый час, но на живом сайте
-#             (lavandaaudit.github.io/v5agro) новости застряли
-#             на версии 2026-10-14.
+#  ФІКС №1 — «сайт відстає на годину»:
+#    У v3 deploy-pages був окремим job'ом. actions/checkout у ньому
+#    без ref брав github.sha = коміт-ТРИГЕР (для schedule — стан main
+#    ДО парсера). Сайт завжди отримував снапшот минулої години.
+#    Тепер: ОДИН job — парсер → коміт → push → деплой ПРЯМО З
+#    РОБОЧОЇ ДИРЕКТОРІЇ (rsync). Деплоїться рівно те, що щойно
+#    закомічено. Жодних stale-checkout принципово неможливі.
 #
-#   Причина:  GitHub Pages НЕ деплоил пуш в main. Раньше это работало,
-#             потому что Pages был в режиме «Deploy from a branch» —
-#             каждый пуш автоматически запускал build «pages build and
-#             deployment». Этот режим был переключён/отключён, поэтому
-#             пуш в main больше НЕ запускал деплой вообще (в списке
-#             Actions за последние 100 запусков — ноль pages-build).
-#             Коммиты попадали в репозиторий, но сайт навсегда остался
-#             на старом снапшоте.
-#
-#   Фикс:     Явный деплой-джоб в этом же workflow.
-#             - actions/configure-pages@v5 (enablement: true) сам
-#               включает Pages и переключает его в режим «GitHub
-#               Actions» — вручную ничего менять в Settings не нужно.
-#             - actions/deploy-pages@v4 публикует свежие файлы сайта.
-#             - Триггер push в main добавлен: теперь и правки кода
-#               сайта (index.html / app.js) деплоятся автоматически,
-#               а не только ежечасные новости.
-#
-# Manual dispatch is also available via the Actions tab
-# (force=true — закоммитить, даже если новости не изменились).
+#  ФІКС №2 — розширення даних:
+#    + scripts/market_prices.py  → data/market_prices.json
+#      (World Bank Pink Sheet: зерно/олії/добрива/нафта + курс НБУ)
+#    + scripts/weather_alerts.py → data/weather_alerts.json
+#      (офіційний CAP-фід MeteoAlarm України)
+#    Реальний Sentinel-2 NDVI — окремий workflow update-ndvi.yml
+#    (щодня, Copernicus Data Space Ecosystem).
+# ==============================================================
+# Manual dispatch: Actions → «📰 Agro News Refresh» → Run workflow
+# (force=true — закомітити, навіть якщо новини не змінилися).
 # ==============================================================
 
 name: 📰 Agro News Refresh
@@ -40,11 +33,9 @@ on:
     branches:
       - main
     paths-ignore:
-      - '**.md'            # правки README/notes не деплоим заново
+      - '**.md'            # правки README/notes не деплоїмо заново
       - 'LICENSE'
-      # Комміт бота «📰 news: hourly refresh» торкається лише data/ —
-      # деплой вже виконав сам schedule-run, повторний запуск не потрібен.
-      - 'data/**'
+      - 'data/**'          # бот-комміти даних деплоїться самим schedule-run
   workflow_dispatch:
     inputs:
       force:
@@ -62,9 +53,9 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh-news:
+  refresh-and-deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
 
     steps:
       - name: 📥 Checkout repository
@@ -72,6 +63,7 @@ jobs:
         uses: actions/checkout@v5
         with:
           fetch-depth: 1
+          ref: main            # ЗАВЖДИ свіжий main (фікс stale-sha)
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: 🐍 Set up Python
@@ -90,9 +82,17 @@ jobs:
         run: |
           python3 scripts/news_parser.py
 
-      - name: 🔍 Verify output
+      - name: 🔍 Verify news feed
         run: |
           python3 scripts/verify_feed.py
+
+      - name: 💹 World market prices (World Bank Pink Sheet + НБУ)
+        run: |
+          python3 scripts/market_prices.py
+
+      - name: 🚨 MeteoAlarm official warnings (CAP feed UA)
+        run: |
+          python3 scripts/weather_alerts.py
 
       - name: 💾 Commit & push if changed
         env:
@@ -102,53 +102,22 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          # Stage only the news feed (avoid unrelated diffs)
-          git add data/news_feed.json
+          git add data/news_feed.json data/market_prices.json data/weather_alerts.json
 
           if git diff --cached --quiet; then
             if [ "${FORCE_RUN}" = "true" ]; then
               echo "Force mode: committing empty/no-change state anyway"
             else
-              echo "ℹ️  No changes to news_feed.json — skipping commit"
-              exit 0
+              echo "ℹ️  No data changes — skipping commit (deploy still runs below)"
             fi
+          else
+            TS=$(date -u +"%Y-%m-%d %H:%M UTC")
+            git commit -m "📰📈🚨 data refresh ${TS} (news + markets + meteoalarm)"
+            git push
+            echo "✅ Pushed fresh data"
           fi
 
-          TS=$(date -u +"%Y-%m-%d %H:%M UTC")
-          git commit -m "📰 news: hourly refresh ${TS} (UA+EN 24h feed)"
-          git push
-          echo "✅ Pushed fresh news feed"
-
-      - name: 📊 Summary
-        if: always()
-        run: |
-          python3 scripts/verify_feed.py --summary || \
-            echo "❌ Parser failed — no news_feed.json produced" >> "$GITHUB_STEP_SUMMARY"
-
-  # ==============================================================
-  # DEPLOY: публикуем актуальные файлы сайта на GitHub Pages.
-  # Без этого джоба сайт живёт на старом снапшоте (корневая причина).
-  # ==============================================================
-  deploy-pages:
-    needs: refresh-news          # ждём результат парсера (успех = свежие данные в main)
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
-    concurrency:
-      group: pages              # деплои не пересекаются между собой
-      cancel-in-progress: false
-
-    steps:
-      - name: 📥 Checkout (свежий main — уже с новыми новостями)
-        uses: actions/checkout@v5
-        with:
-          fetch-depth: 1
-
-      - name: 🗂️ Prepare site artifact (без .git и workflows)
+      - name: 🗂️ Prepare site artifact (без .git і workflows)
         run: |
           mkdir -p _site
           rsync -a --delete \
@@ -156,7 +125,7 @@ jobs:
             --exclude='.github/' \
             ./ _site/
 
-      - name: ⚙️ Configure Pages (включает Pages в режиме «GitHub Actions»)
+      - name: ⚙️ Configure Pages (включає Pages у режимі «GitHub Actions»)
         uses: actions/configure-pages@v5
         with:
           enablement: true
@@ -172,3 +141,14 @@ jobs:
 
       - name: ✅ Deploy done
         run: echo "Site published → ${{ steps.deployment.outputs.page_url }}"
+
+      - name: 📊 Summary
+        if: always()
+        run: |
+          {
+            echo "### Дані оновлено"
+            python3 scripts/verify_feed.py --summary || echo "❌ Parser failed — no news_feed.json"
+            echo ""
+            echo "- market_prices.json: $(test -f data/market_prices.json && echo OK || echo MISSING)"
+            echo "- weather_alerts.json: $(test -f data/weather_alerts.json && echo OK || echo MISSING)"
+          } >> "$GITHUB_STEP_SUMMARY"
