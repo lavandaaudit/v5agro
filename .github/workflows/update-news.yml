@@ -1,17 +1,33 @@
 # ==============================================================
-# AGRO.MAGAZ — Hourly News Refresh
+# AGRO.MAGAZ — Hourly News Refresh + AUTO-DEPLOY to GitHub Pages
 # ==============================================================
-# Runs the RSS news parser every hour, commits the updated
-# data/news_feed.json back to the repo, and lets GitHub Pages
-# auto-deploy the fresh news feed.
+# v3 (2026-12-01): ГЛАВНЫЙ ФИКС — сайт перестал обновляться.
 #
-# Manual dispatch is also available via the Actions tab.
+#   Симптом:  Action «Agro News Refresh» работал и коммитил свежий
+#             data/news_feed.json каждый час, но на живом сайте
+#             (lavandaaudit.github.io/v5agro) новости застряли
+#             на версии 2026-10-14.
 #
-# v2 (2026-10-14): switched to actions/checkout@v5 (Node 24 native),
-#                  use requirements.txt for deps, moved Python
-#                  verification logic into scripts/verify_feed.py
-#                  to eliminate the bash-heredoc escaping issues
-#                  that were causing exit code 1 on the Summary step.
+#   Причина:  GitHub Pages НЕ деплоил пуш в main. Раньше это работало,
+#             потому что Pages был в режиме «Deploy from a branch» —
+#             каждый пуш автоматически запускал build «pages build and
+#             deployment». Этот режим был переключён/отключён, поэтому
+#             пуш в main больше НЕ запускал деплой вообще (в списке
+#             Actions за последние 100 запусков — ноль pages-build).
+#             Коммиты попадали в репозиторий, но сайт навсегда остался
+#             на старом снапшоте.
+#
+#   Фикс:     Явный деплой-джоб в этом же workflow.
+#             - actions/configure-pages@v5 (enablement: true) сам
+#               включает Pages и переключает его в режим «GitHub
+#               Actions» — вручную ничего менять в Settings не нужно.
+#             - actions/deploy-pages@v4 публикует свежие файлы сайта.
+#             - Триггер push в main добавлен: теперь и правки кода
+#               сайта (index.html / app.js) деплоятся автоматически,
+#               а не только ежечасные новости.
+#
+# Manual dispatch is also available via the Actions tab
+# (force=true — закоммитить, даже если новости не изменились).
 # ==============================================================
 
 name: 📰 Agro News Refresh
@@ -20,6 +36,15 @@ on:
   schedule:
     # Every hour at minute 5 (avoid the :00 GitHub Actions cron rush)
     - cron: '5 * * * *'
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - '**.md'            # правки README/notes не деплоим заново
+      - 'LICENSE'
+      # Комміт бота «📰 news: hourly refresh» торкається лише data/ —
+      # деплой вже виконав сам schedule-run, повторний запуск не потрібен.
+      - 'data/**'
   workflow_dispatch:
     inputs:
       force:
@@ -29,6 +54,8 @@ on:
 
 permissions:
   contents: write   # required for the automated commit
+  pages: write      # required to publish to GitHub Pages
+  id-token: write   # required for the OIDC token of deploy-pages
 
 concurrency:
   group: news-refresh
@@ -97,3 +124,51 @@ jobs:
         run: |
           python3 scripts/verify_feed.py --summary || \
             echo "❌ Parser failed — no news_feed.json produced" >> "$GITHUB_STEP_SUMMARY"
+
+  # ==============================================================
+  # DEPLOY: публикуем актуальные файлы сайта на GitHub Pages.
+  # Без этого джоба сайт живёт на старом снапшоте (корневая причина).
+  # ==============================================================
+  deploy-pages:
+    needs: refresh-news          # ждём результат парсера (успех = свежие данные в main)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    concurrency:
+      group: pages              # деплои не пересекаются между собой
+      cancel-in-progress: false
+
+    steps:
+      - name: 📥 Checkout (свежий main — уже с новыми новостями)
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 1
+
+      - name: 🗂️ Prepare site artifact (без .git и workflows)
+        run: |
+          mkdir -p _site
+          rsync -a --delete \
+            --exclude='.git/' \
+            --exclude='.github/' \
+            ./ _site/
+
+      - name: ⚙️ Configure Pages (включает Pages в режиме «GitHub Actions»)
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: 📤 Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: 🚀 Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: ✅ Deploy done
+        run: echo "Site published → ${{ steps.deployment.outputs.page_url }}"
