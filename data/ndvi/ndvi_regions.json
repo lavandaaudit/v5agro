@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T11:29:40+00:00",
+ "updated_at": "2026-12-01T12:14:44+00:00",
  "generator": "scripts/ndvi_sentinel.py",
  "source": {
   "name": "Copernicus Data Space Ecosystem · Sentinel-2 L2A",
@@ -10,15 +10,34 @@
  "series_days": 180,
  "interval_days": 10,
  "composite_days": 12,
- "status": "no_credentials",
- "message": "Конвеєр Sentinel-2 NDVI встановлено, але не налаштовано доступ до Copernicus Data Space Ecosystem. Реальні значення з'являться після реєстрації та додавання GitHub Secrets.",
+ "status": "error",
+ "message": "Жодної області не оброблено — див. errors",
  "regions": {},
  "previews": {},
- "errors": [],
- "how_to": [
-  "1. Зареєструйтесь безкоштовно на https://dataspace.copernicus.eu (TиР — e-mail + пароль)",
-  "2. GitHub → Settings → Secrets and variables → Actions → New repository secret:",
-  "   SENTINEL_CDSE_USERNAME = ваш e-mail, SENTINEL_CDSE_PASSWORD = ваш пароль",
-  "3. Actions → 'Update NDVI (Sentinel-2)' → Run workflow — панель стане живою"
+ "errors": [
+  "ck: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "ch: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "cv: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "dp: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "dn: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "iv: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "kh: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "krs: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "km: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "kv: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "kl: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "ln: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "lv: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "my: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "od: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "pl: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "rn: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "su: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "te: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "vn: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "vo: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "zk: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "zp: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n",
+  "zh: statistical 503: <html><body><h1>503 Service Unavailable</h1>\nNo server is available to handle this request.\n</body></html>\n\n"
  ]
 }
