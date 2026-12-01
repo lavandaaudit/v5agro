@@ -1,9 +1,540 @@
 {
-  "updated_at": "2026-11-30T11:27:34.373665+00:00",
+  "updated_at": "2026-12-01T01:48:54.670239+00:00",
   "period": "24h",
-  "ua_count": 13,
-  "en_count": 68,
+  "ua_count": 60,
+  "en_count": 80,
   "ua": [
+    {
+      "title": "На експорт пішло 8 млн т українського зерна",
+      "source": "AgroPortal.ua",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdDAweDktSVIzTlhrWkl1dk5mV0JqSXBTbjA2WUtmZ2M1QWZ3RzBvdXRacjNKMkR3QmdKMUxDbzNwLWpzWHdUcGl2d2hEemxXWUcwMTA0VFRlZjBwZl9RcUxGcTZBX3hUZnc4MnV6akdMckVtd1JWa1d6ZUlrMi1JN3RreVFYWWZ0dVAw?oc=5",
+      "pubDate": "2026-12-01T00:30:17+00:00",
+      "pubDateStr": "Tue, 01 Dec 2026 00:30:17 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 1.31
+    },
+    {
+      "title": "Reuters: Україна розглядає транзит зерна залізницею через Білорусь до балтійських портів - reNews",
+      "source": "reNews",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOXkyanVMUElHYmdRNlh0aG5PTGJYT193UUdvajZBbkxBX1hLZ19oTUJLd3ZMY285M2ZPcElSVWJCYTNVMkNkeVNEZWxTZVBrWHR3WDJmU2JwVEFwWHg0Y3c5LV9OMktwNFg1MkdIdUE1cmdNWmgwTTM4Q0h0ajNCYklGVnQxb2lNOWViYVE2T0d5dEFwOHlVMk1sRm1DWUtjNHZ4ekhOc290emhSZzRrdXAwMlM0TmpjdThOdlFGQdIBxAFBVV95cUxONWhZRUxHLVVnaVVrZUhMT0xib3NpZUFoTV9CYUsydDkxYUJ0WTlrTzhJV1NRXzlDOUVHWmRobkRDUVJiZS1HS3gteUEzUC1odkZSenFxVmFoM3pyd3plMnJ5Qlp1MW54SXNEYlVndXhXaUY5M3IzUnpJc3Y4MDI0QjNadXpPZnVjTTdfYWMyWUk2UGZQUnBzcXp3ZkhyOEF5S1MwdGVXSzRIelVzc2hsM1pkSlc3ay1md2l5MFlEZFNQRV92?oc=5",
+      "pubDate": "2026-11-30T22:25:05+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:25:05 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 3.4
+    },
+    {
+      "title": "Reuters: Україна розглядає транзит зерна залізницею через Білорусь до балтійських портів",
+      "source": "Дзеркало тижня",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeXBtWW5iZGdWdjZ4R28zTnowT3pPdnVfcWJpc1dpMXVRYWdCd1BoV3JIZGdoMUR0UUo1SXlpTEFFWGIzN1AybHNjd2xzUHdXR3RUZmV1eWJwaDQwbkgwTzZDZVVjVEtmc3ZNVmhzLVFJZG9kZnJiYlMtTmEwTkR3VDRnZ0NoM1VUdDVPQkpDWVVrWkhDamJ5Sy1sOENlYTNtZS1BTzRxOWw0WVQyLU8yNjV2MGJkYzFPWUh2cmpWa3lfN1k?oc=5",
+      "pubDate": "2026-11-30T22:16:45+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:16:45 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 3.54
+    },
+    {
+      "title": "До 20 мільйонів тонн зерна: Україна розглядає транзит через Білорусь до Балтики",
+      "source": "24 Канал",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaGNnVkNKTW1VUTJnWXBJVUhaS2hmYzcwMVBWa2lEeHhRbklKUnZmTXRUM213d0xRWldhd203UXV0WmpfYzdQMVBtVlN1ZGE1aFBBSThGaEE4TkJ0eUlNQm9SRkY4d1RETnV5YjF3OFhHZW1kTXJVZEJNZndPZEk1VG11c3BSVVZGUW5EdzdtMGdScUpOVEg1eVJXaGLSAaIBQVVfeXFMT0ZUcDAweVVkdmRxaGsxTmhHQVVfLXVGdEt6a2lDNVBLb2tac0dwT05SODdhRzZ3ZU9WeTM5cGZTOE05NmpWeE9rRWlZRzdia2V2NEtab1AzSlpHXzRkRkJvMDg3U3NvSmcxVnpyUUxabWdnaTJZREtqaExfY1I1UzRBRXNwMmI2aGotblZaOXltcE9PX2h0NWtWNFoxMDRHbFdn?oc=5",
+      "pubDate": "2026-11-30T21:45:18+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:45:18 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 4.06
+    },
+    {
+      "title": "Україна може експортувати зерно через Білорусь — гучні деталі від Reuters",
+      "source": "ТСН",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcGVQcmNrSkp4U2NjbzZwMjJrN3o0SXV2MWExS2lvX3VLc3JaaGs3WGZXekFOZTJENW1leS1VYWhqVHJnT2U0TmlEbHI0MnB6aDlHX0JIMlgweWpjcXcwS3JFcWRNY1loWjZpdmctZEU3cUM5cVdDdWpjYmRPWWM5bG9yd1lTc3NqLUhXam9uVFFIYW9COXZ6NmZmWV9oOUNMRWVKbGFEOWlZbWVj0gGyAUFVX3lxTE82cEx1Qk9NTmw5Z0o3SFp4akwxVGJwR3NvNF9uWHJSQTVkRnJCVlBwV1l0LXV0NUoxanZ4UEdhQk1hc1JCU1NfamdNOUl5dXBXV2dldXZJd2N5TXdWeTdYdVRkY25vcHIwUzVZa2ZUYXplOFRIMHJ3Ql92Z3I2LXYzaS1tN2hqRllab1JUc3ozMS1Wbl80em95OUJTYkkxMWFCdTFmX196QTZtbzhvN1dmRmc?oc=5",
+      "pubDate": "2026-11-30T21:32:50+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:32:50 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 4.27
+    },
+    {
+      "title": "Україна, імовірно, розглядає варіант експорту зерна через Білорусь – Reuters",
+      "source": "Гордон",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMHY0S1ViVDFESGZ2OTZheDBCai1MTEZqSm1GZjFYdC1MbUhnbVNRT1JBSG1FU2JuV0pmNS13TkxMWFIwaEVHcWZkNE5JNVVydlhhU05WNUVuU1V4Q3V0M2s1Rk5ZSDdUOTdLT3VuRFdhbFZjMWJlYlZzSGxjeXFTRHVEdkRVdnNOMUhadnA4WndQY3NhaGlSa3lYOC14UTdzQmp5QTVWaTBhRGFPaDRjaUI0dmtocnI2RlZQUmtQemZGRlAtRmZQalJHR0VtQdIB0gFBVV95cUxNaktFdGxDUTRrVzc1VUZqSDVTOTluZUJQeURYT1pQZklNT0lDa2RrTmJkVzlBb3JGa01hOGM4VzVJWFNLeVdhNXBKQ19vcWppZWtZV3lqY2JXQUM2MWo2SE1FbGt2bVppcFhXVUNMWmF6UXhrX3R0bnhJOVZkOFNrajBqTEVXaS1CLW5XSFVFcFVQS1JwakMwSkMtVnZBazROaEV5ZWd5M25kZ1pNTTY0d2MtV3d3V0pwcnY0M3VjR2o3UWVPTFdzSTZDeTV3RUZnVGc?oc=5",
+      "pubDate": "2026-11-30T21:27:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:27:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 4.37
+    },
+    {
+      "title": "Україна скоротила експорт ріпку до ЄС, але залишилась лідером постачань",
+      "source": "AgroPortal.ua",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzFNZ3dzWmtQZ05LTnhLS0JSdWlNenM2NlNOZFFJSXdkVTFCUFJWZWNJUEMxVEVSTTJtVFNMVG1vLWVsbHJMeTdUSE5WT29PcnU4b3RJZ0VtV2dNMk1zMk5HMXFsbXV0UjBncVRhR0MtZlo4dmljbVBfRTdJYWtHc3lHX3dySUc1RGNzY0pfSGJYLVFxeVR6RW9wT1JqZUJNWEZjRkFOdEViOTA?oc=5",
+      "pubDate": "2026-11-30T21:23:51+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:23:51 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 4.42
+    },
+    {
+      "title": "Україна може відновити експорт свого зерна залізницею через територію Білорусі",
+      "source": "Ukr.net",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03ckdwc2pjN3hEY255VGRQWW54MFVqTGl2aHBTSlVndVdVN1ltbENTQ1V2U2drMkozUjNFeWpUX3ZRc0dWbkthTEdoa0pVNkZyU1RzRUpiSnpqczVJd0hOdFc5Z0FRblpk?oc=5",
+      "pubDate": "2026-11-30T20:25:58+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:25:58 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 5.38
+    },
+    {
+      "title": "Україна розглядає новий маршрут експорту зерна до портів Балтії, — Reuters",
+      "source": "Комерсант Український",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYjlSd1dCdXNZMmVMaU1NNnpndHltT3VUYmMyYU9TSkZSdzdpR3U1akRsMUJWeHg1YjJLWkwxUEtuZTczemtWNDZlMFllRjlOVHpGZ2JiNmlmakJHd1k3dXJucV9MZjIyaGVCU2YxRV9uVzZrZkNrZllLVTBtR3lDUnctTl8tYzJIR2F3c2MtMFFNb0p4TnhxT2gzbWMzUWs?oc=5",
+      "pubDate": "2026-11-30T19:39:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:39:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 6.17
+    },
+    {
+      "title": "Україна розглядає транзит зерна через Білорусь до портів Балтії — Reuters",
+      "source": "Новий формат",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOa1RJeGN0Um5xTG9QREliZnQxT3JHQ2pZalJaeFN6OTQybFlWWmpfcThORHltUllvMmJTbldYakxzUmtvNm5Jc0ZFcTA4UG56a1BzUGZZbkxhWjlmRTBvVzh4S3g0ZEZPdW1yUnMzbTRhZzNraVV0TWtnMXotRmJ3Z1NwYVh2S0F3YWE2cVJiQ3lJcTNaTGxoS1lZUWtGZlVFeVM5SQ?oc=5",
+      "pubDate": "2026-11-30T19:18:54+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:18:54 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 6.5
+    },
+    {
+      "title": "Reuters: Україна розглядає експорт зерна залізницею через Білорусь до портів Балтії",
+      "source": "DW.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZlBwX3hVNS0xZEFwMDkzZGN2WjVSVEhHcGdfR0dNMGpoUGJUSkFKSTlFaTlSUXRoSGp2aFdRSmlCWHZWNjlFOWtpODgwNDBlR05BVTFOY1RRSXVJYU5EMGNUYlFFeWNoaHBYaXFYTnVPRkxzSmQtQ05kcUVzT293aDk4OWpMdXE2V0gtMm0zV01DTHlsR3FXVzUtNU9zeUJjSDZLMGNB0gGmAUFVX3lxTE1Dd01ZTE1aYnpWQWxHMUxTLVM2d0h6MFlXLU9nN21SSVZra0RqNEdDZFpwaGxGSjVlSHN5NEpMcVZQMnU3cWR3M01UcnhheFJvdVlmVmtNX0VkQXBrbWFzNlFuaThIcmo1RnpHcks0NUp1T0R1dHZ4TzUzOUd1bmpTUW9vZTM4M2RKNG9INHNpU3Y1QzgwQ2NxVDZWZVBmLThEOGUtZEE?oc=5",
+      "pubDate": "2026-11-30T19:06:18+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:06:18 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 6.71
+    },
+    {
+      "title": "Новини 30 листопада: зерно через Білорусь, відключення світла та оборонний банк",
+      "source": "Економічна правда",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUXZ2LWZkTW5vNnNwMnIycF9FNkt1Sm9pMDdQcGJWRG02NWJTNl82SU5vemxvMkJrX3hpeVpMNWY3UHMwZDlhWWxTeWE1ZU1rdmwyLWx2Y2xJN2szNUZ1SXlLNmVXNW5PRjFXZnhNZVZPVWZkVVJGVDBncktDREFybDNUUHJ0QUhKd3hZN2RCTXNnQXJoNUd4THNFeWdTa242RHVZWmxUUVpUUkVfeHFqRHoxOFJ4ajkwcVQ5TtIByAFBVV95cUxNLTlpeFlJbUhlMERRdDdjeHBTcnhCd1pXTGlfWm04clBQMU82dVMyUmlUZHVna1hIZDFFeG9tb0U2elh6S3FHMHZpWkVrVEFoSWpDVFhicHhsNUM4UWhFdUxvakF1Z3FGUnZvUFFOQ09ZTUhILUIyMzdBRkQ0YURNVktUZGdCdTl1OGk5VjduM2gyREhnRENKclR3X0JmYndKaG1CbERqMGZXaTcySkYtODdlLURJQ2NmMHB1bHM2UDBoU3NQVHNSVg?oc=5",
+      "pubDate": "2026-11-30T19:00:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:00:00 GMT",
+      "category": "Агро Ринок",
+      "hours_ago": 6.82
+    },
+    {
+      "title": "Порти Естонії для українського експорту - що відомо",
+      "source": "https://versal.media/",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONTlCaEU4VDkzZnI4enk3U1VhOTd2T05qNEJ1MzE4TXl6Vi1pX0FEN192OUNMVlRSWVAxSFcwS05ick5CM2Z2VndMOElTTkJ4WHJsRHU4YTU0dFgzQXB4YjlxRThGOXlCdE1ZZWtKTWJvWXk0RWItZTJnY0RpQ0JPZENNRE5HaFR4TnlTNmUzSEdWek5USzBJMVBR?oc=5",
+      "pubDate": "2026-11-30T18:53:36+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:53:36 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 6.92
+    },
+    {
+      "title": "До 20 мільйонів тонн експорту: в Україні обговорюють транзит зерна через Білорусь до портів Балтії",
+      "source": "Kyiv Post",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9JX01PclNLUGsyMkJDRU92WjlMUXZRandiQlhDendIQ2xaNVV4S2NRUVVpTVBIRENSOGZoSEdBX2dDV0hWSU43OFRYeE1ERWc?oc=5",
+      "pubDate": "2026-11-30T18:53:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:53:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 6.93
+    },
+    {
+      "title": "Reuters: Україна може транспортувати зерно залізницею через Білорусь до балтійських портів",
+      "source": "Ukr.net",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43WkNNWU5ZSTFZRG1QdGxYRkRRYjFKOTJ5RlJjLVNwT3BSZmRtZnJycURDaVkzV0VLSEJub1VPRFFYNkNXU0hFMDd4T0tkV1Z5UkV0VU85Ui1tLThLeVZsWnFyN2ZPbzQ3?oc=5",
+      "pubDate": "2026-11-30T18:46:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:46:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.05
+    },
+    {
+      "title": "Україна розглядає експорт зерна через Білорусь до портів Балтії – ЗМІ",
+      "source": "Прямий",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS09fQ0ZTd191MUQ5TklRMFdQNUFwOU5KRjBiNmhMMGUyVUw0QmRKcGIxYjRVYWhzcDYyc01XaHhlUzVFczdndG1WSDJZYU42c0M1VDd5dnV5MkpMU0w3RE9zbW9VamFoWnRLNUVzV3pQcVUzcXpsY3VCVVJlc25xVmlwN2FQa21KZ185Tkgxdw?oc=5",
+      "pubDate": "2026-11-30T18:40:50+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:40:50 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.13
+    },
+    {
+      "title": "Україна може скористатися територією Білорусі для транзиту зерна до портів країн Балтії — Reuters",
+      "source": "Ukranews",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObC1uNWE4TG90TDlEOXVnSExsZF9jel9sd2JBUVlzcEZTMlZjQm1vYi1GN0xab0FwTVdtM1g2TDN4Q2FRWEhQMVhqcUlqdUFKbjhMVWxGQWdfZE92YmpJSEFWcFZfVXpJZW43RWhvZXUyOWVfN3lIZGVHZXpVZmNmQ3hzZV9tVndYck95alF2aTlrSmVaNm5kMFlVdjZVbXAxMzRSVWJJWFhZdFVYUGZVaWtqVDJBOWNKOHp4eXJ0b3ZXRC1KZS1KNlhPMklPaHkzM3lj0gHYAUFVX3lxTE93N0pVakl3N2gycThXbmFiQU92anJMc2JDbGhUWXdYN3REX1dzdUxueVEzNS01d2N4Q0R0ck90ZWxWYTlCeXU3c2o1eUdvVFg3YUFDUnhzNGZtS1R2aGpURlZMQmlrUTl2R1pNX0xkUTl2d0pqbVh4clQ3MGxFbU1QWktxNmU5a1oxa2JXcmdIaC1aUXNnelR6TUhlZGlQVDlKWFpXTGdkUG1WNU5IS3d0cV91WTJueGlSR1o3MDlQejJGLVl3TjIyLU5fWWh0bDk2eEZscUpSNA?oc=5",
+      "pubDate": "2026-11-30T18:29:44+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:29:44 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.32
+    },
+    {
+      "title": "Україна вагається з запуском залізничного експорту зерна через Білорусь",
+      "source": "112.ua",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZHdzTXRKY0xFT0Q2WVlWNkRBNVp3QVotMkJkWDB4X1Y5WTJGd2RPenlxRVVJNjNreTQyNUk4a2hVWUVaYzgyVDZ1a2lQY295Q0ttc3N2eVhwRmRVOFdVNG8wVEh1d0RKZHYyTzNtS1J0UGo2ZmZLa2lsUG1Da2pJeTcyM3YtaDFWOEFCTVBJeEo0Z29zZGpuN3haR0N0NWpKcE5uMHpENjBoT3RiX251ZWNQTXBNQ1gzbmc2eHdERTBFYlEzbi1V?oc=5",
+      "pubDate": "2026-11-30T18:22:20+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:22:20 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.44
+    },
+    {
+      "title": "Україна розглядає експорт зерна через білорусь до балтійських портів – Reuters",
+      "source": "iPress.ua",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeTVRNG1acDRsek9FNFM2STVyTTEzQ1o3b3VEQjJFYkJ2M1ZQMWpXODUyWFBEemtpejVxcVc2aGtwazJEeVdLWUZmSmc3Z1JYcFZKTVdpUWpxeW1hQzcyTFg2RUk5b0huNnBXMmtybnVlMkhDOEVRSEJSNFNFUW1RckVSNjN6bGpiN2ZhejVMYTJTd19RVFpZQVY0YlI0UDI3Tk9FeWwyaFFyOFdZOHg5MUN6TQ?oc=5",
+      "pubDate": "2026-11-30T18:15:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:15:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.57
+    },
+    {
+      "title": "Українське зерно можуть везти через Білорусь до портів Балтії",
+      "source": "finway.com.ua",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80WDhBalJ6LS1fRlRWeklvTnVGWUNCX2RsVmt4SWRSeDBjZkttUTdKMUU5aTBxdDFnTThkaFZvOEtNWWRFY2NZMy1pZFhFUDlUbGNnR3RDc0djQ1lSbTQwY0hBRDI2VHBmb3FVSlh3?oc=5",
+      "pubDate": "2026-11-30T18:11:26+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:11:26 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.62
+    },
+    {
+      "title": "В Україні може залишитися 35 млн т непроданого зерна | The Page",
+      "source": "The Page",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOGVJcVNsVmRyejlvVGtRYVNmd011RlM3M21KWVk0bENCNGZSQWVqellvb1M4R0k2UExrUmVRZElBbmdKb2NWVkdQbGVDMXRuN0txdWwzb1pfY3NHcTBGUG1LWlZDX0huQmRhQjZkVDNneGJQc0hackgzc3dGbjNWRmUxQThrRG5Fc2Zn0gGQAUFVX3lxTFB0cXVuaVhWMUVyVG9FWGt2VzZzVFJUWEs3Ym9icG1ELXA2cUVnS3I0NThfc3VoUGN2NkFwenZmZnVXRDZjaGZJb2U3MnlaQmhTbGpiSDQwcTB0LVFoOGQxRkRfb1hHVzY0TWg4ZHdPNzBvaWwtaWRENnBJMkFqQ0FUcEFsRkhrck54cG5XZFpGMQ?oc=5",
+      "pubDate": "2026-11-30T18:07:49+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:07:49 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.68
+    },
+    {
+      "title": "Альтернативний маршрут: зерно України до портів Балтії",
+      "source": "io.ua",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UY3haWXRQN3h5T1NCR04wVEZ5ZXhzR19DRWkyT2Y4eTdBWjNJMFhkOTlsR3h5QkxscVFnRk5ILW1hRkdQNXZ3U2pXWHdLVk45V04ydDg2YTVlWWt2TDI4eGlqRQ?oc=5",
+      "pubDate": "2026-11-30T18:06:43+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:06:43 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.7
+    },
+    {
+      "title": "Транзит через Білорусь до Балтії: Україна розглядає новий маршрут для експорту зерна – Reuters",
+      "source": "5.ua",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV2V6Rm9FRmJHUFdfVHgtVWxYaTJMYnMwNkhNNTZJWUFFRTk5VHgySm1HZ2RMUTlSSUdLWmd5V2xVUVllRTFBOG9aUlh2blpBUjF4d0ZnX1NHUndISWZSNG92Z1dwbWlGRUxqNVo0c0lON0tOYUgyZmNmTWpzWTlzRl9URGxQR2lKUF8yVmVDN0FGUTdaODI0c0g1ZFR3Rm5fUHl6NGEzb2JydEtUQ3RlblJYZFRxRlZaQUhRZ0ZlVEltekM4dXc4bC1oSG9TUQ?oc=5",
+      "pubDate": "2026-11-30T17:57:36+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:57:36 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.86
+    },
+    {
+      "title": "Україна шукає нові шляхи експорту зерна: які маршрути розглядають - reNews",
+      "source": "reNews",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdjR2eElFN0tHQWpwN2pCdzdIbUFObFlZcHhPenkzWTJKMXltT0w4eXVZQTdSUVRJS0ZwdDktVEF2WU9kbTNaNXBfSGhjNXdsdHl2SVFSaEItM1ZUMEVUUmdEYXhadWhza3hZWlN2Um1uRWNabGlSZDFrUEtjRnVhN0FaSXpYR0VWZW54bmZQbWJkSnlGWDVlNm9yQdIBoAFBVV95cUxPNHBYdTEwWm9SNlZ4emNWOVV6TFJITTdmemJhaUhSLVJoc1dtLUN6dms4SGtUbEViMVVOWEJ5QWk0RHU2UkxvN1VZaFlCQWpHaDM4YzY4WF9zX1hmamJCNUwyVG1UWGRGLWlQdU5HREtUR3JDbnVwbGVDYTI4TzJxc2xmSnRrMERrZTJEV212cFYySGNnNU16Rm9FYUM4MnJx?oc=5",
+      "pubDate": "2026-11-30T17:55:06+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:55:06 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.9
+    },
+    {
+      "title": "Україна шукає нові шляхи експорту зерна: які маршрути розглядають",
+      "source": "Мінфін",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CTGJpeG5QbHVJRTVEYzdYa2pBNXRhRWRSOWpLX2dGZjVaZnUtN1pxemJIQW1rX1k2dzVvUksxS2RTWHQ2ZGc4ZEx5bjNFTV80d0ItYWFYX0N3Z9IBX0FVX3lxTFBvZS1ncUxkZGRmN1A2Nm5kZS1NTkRJWHNwNXdKZWRCRFFDMmFoSDlaQ1lfR01PZjJETGJROE9CQVhaSFJzT3QzYTlVbmJmYUwzdGliMDRwXzhobE1QNXJJ?oc=5",
+      "pubDate": "2026-11-30T17:45:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:45:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.07
+    },
+    {
+      "title": "Україна розглядає експорт зерна через Білорусь – Reuters",
+      "source": "Главком",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0Y2MWs5YkpySnJTYkRMaDJKT1VFOVJqaGM3SExWb2VxU29TYUdKRDlJYl9SeTlKcGF4dzBid1dtZWtlUjBWeW1vQm9ZRWlBa080TTJ6elhzcHpKekhROG95aEpPTGJSUElGcGxXQW5GeHZTWEliM2pGS04yaEtvUVc2ZVlnOHJBRmZuZGlOX1JnQnRmY3EzQmRjM3BrVDJTTVY1VTdvT2syVVHSAbABQVVfeXFMTXI4elFVZG1GX0lrU2l3ZmN1UmF0Mm43YzBGRHpDdlF1U1BpeUxQeDFITEl6NmxKMUMtUGVGekpKN2hndXJnMGVaZDdwUDRCMXJHWTFzeW54eTlFazdfSlZBUnlsdEhBNm9QSk1YMjBmdVowWFJseDhtUlVBWWx5eWljaHk3aE44dDhjeVBxUHlMOHluaHN2cUVIbTZJeF9ucFJ1VXBkS2Z0aEh5MzRqNVg?oc=5",
+      "pubDate": "2026-11-30T17:42:07+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:42:07 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.11
+    },
+    {
+      "title": "Зерно з України можуть повезти через Білорусь до портів Балтії: хто запропонував маршрут",
+      "source": "Delo.ua",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMXMzT052RkNTdVg0TFVxWWswTEExWkw4YVRQcWI1bHZkdml0a19CR1JiTHRYQVdYWjhxZzIzU0p1MVlwdDZCNl9ZdTRBTWFkRzRrQ3hjRlN3a29hR1VVVlV2TlY1Q191VUV0enpPYjRuaVFSb2lGNXgyTElKTlphM08tNE9LVkNJb0kyS2NFSHg5aW94cldfMWpqREpCM2NKbXp2NHpUb0x2c2p1eGtYelVvdW4tMms?oc=5",
+      "pubDate": "2026-11-30T17:40:40+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:40:40 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.14
+    },
+    {
+      "title": "Reuters: Україна розглядає експорт зерна через Білорусь до портів країн Балтії",
+      "source": "LIGA.net",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTUxTS1ZoOC00a1lPNHFDY2xOUVNjSXdXdUJzM1lxRkVhWFhYWE1MN0ptTU56bDJJM0FURnZTUUxvNmFqYWpCeld2SWhiOWFXaXFhS0VHODA2WTFyZm1wdXRvaFgxV0xFbHBrN0oyUF95bnNWbW1lc2s0SVVJZEFCQjc2ZzBaZURuUHZ1QUpFQ3I4amZyZ202alEtaF9fU1o2MURRWFFqQ01QUkljVHFfcmJESVBQeV9Ca3Zr0gHAAUFVX3lxTE1HN0l3RnJBS1ZfMkNaSURaazYwRnFVbXdKSmdkeUNxOHh6eEpjMkl2VnVyUUZ3T0oyS2Fzb285WnJOLS0zQnRSSUUxdW1FSy1hRV9oVjd5N2dxX3Z3Um1WVUtpYzFXN2pFUXpSM245UzJaLWN0OTBHZzNBVnZYd291WkVsZjNZLXg3NWFQOTBoNm50UnMzeWFfM3pvWF9UNEhfcDd5c2RhV3c4NXNZdS1VcDRFd2N2NjZ1dERvcFI0Nw?oc=5",
+      "pubDate": "2026-11-30T17:37:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:37:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.2
+    },
+    {
+      "title": "Зерно в обхід Чорного моря: Україна розглядає транзит через Білорусь, – Reuters",
+      "source": "ФОКУС",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmQtSTI1X3RTemtzYU1OazJDRGs0aGpncm14bmFKM2xtQWhwdnFldWo0T3lyZ2ZsS18zQWZpNWtjdDFNbUswaTM0NmREUWpSRWRoTkM4UXZHSE0zM1A0X2djRVRYTUliZFNiSUNGdjdUV3pESWVENGpTY3VHVmxYRlJyY3ZMUktNeVN0UDJpczVtVE9OZVFITi00b1ZXY2Nw0gGmAUFVX3lxTFA1aWI0aGd1ZUdBd0FWX29kNDBCS3VEMTdXNXZTYzJTYmczek5CV1lrMFRpeEFjY3QtdE41SGstSkpoanJpTWNqM0pKekhWNUZYODdiblE2MDNZY282M1VvMDVJUTRLMnYxU0NJbDQ5QllxWUgyMzhPWjZZVmo4a0ZLNEtlOEpSd1FGb1JvVGpMTEhUMnNUOXU2SGUyUW0yR21icnhWZHc?oc=5",
+      "pubDate": "2026-11-30T17:30:47+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:30:47 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.3
+    },
+    {
+      "title": "Україна може перевозити зерно через Білорусь, пише Reuters - reNews",
+      "source": "reNews",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRm1BQmtSUm5OQXhZMmtFSmlNd0NlejdrMXR2bXljQ0pCMVh3bTJmMDNJZ1JlaFlyZmJXM0NKMU5yLTNEUDE2aFJQNVNTbS1xUEdnQm9MWkR0UU5LdWRPeHk4T3JNSmpTdktIVWxSeEZRWElFNmVNaWxtV0Vld1Ixb29UUE5rNXBkTjYwdjRva0g3Z1pkUTNEek93bFFnMk9BbnVtaGFhZVV6MlBuSGfSAbMBQVVfeXFMTTJYWnhlbVRYV3k5djJSM2ZVTnRXMEM0R3hYLTVPWDNybjJ0M1haUkhLYklvZEZTUnR5Ti05ekt3OWVySUhXY3NDNFBLZmZZRUZPOFRLNnR5Z0JxSGNVX3JpX2pnMnIzcFFWVUxYTS15cWJjTnBGVFZfMFE3aURwYWVSZGFHNUpPdUlvT1prYXhBeUlBT1JSZXYzWlBKakdiRjVEQ1ZfMGlhZlc1b0RBbm54dEU?oc=5",
+      "pubDate": "2026-11-30T17:30:05+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:30:05 GMT",
+      "category": "Агро Ринок",
+      "hours_ago": 8.31
+    },
+    {
+      "title": "Україна розглядає транзит зерна через Білорусь до портів країн Балтії, — Reuters",
+      "source": "АНТИКОР",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbHVvTkRJLVNhMzVHMVN0MWtnblJTdXVid3ZyQ2d3azdWWHd2WFF1cEYyMTNlNkdvc1dYc2UwUW0tVmZaMUE5VDlmcnFudDdSZGJ1SlY2QV9SUUk5d2tDX2VWV1U0d2YzYjRseWlhSFE3ZnQ4czFzOXNaYmpWWmNiaTlRdkFJMjhoOGpTdlJIbjQzUTZUazRDQ043eFBuMndZYTdRdWstZFdMWWk5ajJsVzIxTWo0MWZvNmxPeg?oc=5",
+      "pubDate": "2026-11-30T17:26:52+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:26:52 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.37
+    },
+    {
+      "title": "Україна розглядає можливість експорту зерна через Білорусь - ЗМІ",
+      "source": "Korrespondent.net",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcWxYVTRXalNtV0xLbS1DdkVibVdlUkV2RE9QQm1sWWNOMlROZ1VqbU12TFdtaWZrYS1JR0RUalFtSW9xd1hVRXIwU3RTZ1FmRTZ4dUVxaHdrY3VwM1NaeTFMMzVLdmxiLWVRRGVZQ29lSXkxS3JWUkU2ZzFlWTZrM2RxcVpOMGljbkhrNl9hVWRTYVFUQkRaS3RWMkc0aU81QWpuY21wTkhJdm02MnM4ZXl6SHkzNkN6X0QtRWx30gGqAUFVX3lxTE1kdjJvQWk1US1hS1NxZ3ZRcW5yVFdjLUFaOVVkMV8weWNxZ3FvZDcyUi1mMDBJLWRmYndsT3cyZ2hBdTRaQ0RrbUs4ekdILXVBSkY5aktZX2ZzaXhsc3dmV2t1SXhnQnd3Ym15V3RnU2xhWEs2UnpLTlhOMnktdms3d01HdnloT3FWNTJjcy1oTEhoU0FPOTFSZmZwaWxjQy1BQUQteHMzSmV3?oc=5",
+      "pubDate": "2026-11-30T17:26:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:26:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.38
+    },
+    {
+      "title": "Україна розглядає можливість експорту зерна через Білорусь до портів Балтики – Reuters",
+      "source": "Слово і Діло",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOaVJfX1pZR09UV2xBc3NZZnIycmNwd25UTFpOMEdkSGl5RzVrOTduSUpoaHpSOEM2aWNCSUotVGloaDRyNGc1V1hSRFVURHZJLTVocE95WWNaLW5ibUVVeW5sUVBPN09uRzNmTEk4YVRnZmVEd09uSy1qd2hRcmdFVkVYTmtjMmxvSlZibkR5aEwwZmRRQ2p6R0FrMlpuN1cySS1KWWI3S2tJS3V2bUhmU2VzLUpsM2hqaXFTcE5wWUh0TUNwd3pKdmh5c0FXOHZjZzV2MHFn0gHbAUFVX3lxTE9IUkFST253UkJtaS1lYlgwWjFIZ2NCTllEMFd6WGl1QTNqbUR2WHBkM1FlMzAzSjYxQzFXZzk3V2ZfRFZHOEJVZkZiLUg5eHhRUnJKa1U4dUdRWmFjUkJfNS1lQ2JvclFYU0pqQVNrcTVoYUd5MkJ5OGNXVElyZ2MyRHhNUWVwT3ZmS0Zab2d5TjZuYWh5MmlKbWdsbU5jeFVzbnpuNjNIZ2pDY2ZsZk4wcjBOTDQwb3FZd2JVN0ZVMVNvRkdWRTU3dmJ5dlNjMEJmYjBTQkNPMmtUTQ?oc=5",
+      "pubDate": "2026-11-30T17:15:30+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:15:30 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.56
+    },
+    {
+      "title": "Україна розглядає транзит зерна залізницею через Білорусь до портів країн Балтії, - Reuters",
+      "source": "Цензор.НЕТ",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUDkxS3ZJWXdMVXBUWEw2d1VibEpsQ0R1OFI2Q29xMWh1M01rQVVFeGdGamYxRzNsalEyX3pPRTNwWERkdnVzclNEYmxmOHd4Uk1HOThPWFI0enVVRlVLZWx0aVd2V0ktQkRDeGozNDVlcGZDalNqTEJ5clpRN3B3bExOVU5jWi1Nel90Vzh3eEJlVFVJNUplRWNFTDRWb2ZaQ0FIdDl6eWloRXpwU3Vxa08yQTdsXzVEOHZMazI3STk2WmpTYzRR?oc=5",
+      "pubDate": "2026-11-30T17:13:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:13:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.6
+    },
+    {
+      "title": "Україна розглядає транзит зерна залізницею через Білорусь до балтійських портів",
+      "source": "Mind.ua",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ0xIUGRrdm5YblJyWDBkSUViOTdtLWVtOV8wenlEMi04a2ZxSllHMUEzeklOTUR6QWlQZUN4b1dSQUpINTRrVkFVOUdGOXY4Z1RkSGFseVdMQ2U0VGloM1ltTnBLbVpJVWNjQW5hbUlkcjFiZkhDWi0tYWl3ZS1vV0JGMGJ6T2N1d1VWNFpjVUc2elRWWkQwNGVsUzVlbExZMU11ZzNxUi1WZnVuU0JnbdIBtgFBVV95cUxQeW1JTVhUb21SSVdDMUlfaFdWdVJSSUtZbFczN3NnZ25sb09WTko1Y2FDd21jLUhqMmdxeHVWM3VzR3dUZ1k4WlRXejJ6M3J4emhuTUJtbEVndlBZUXJoVndCbFl2dkNwRzNpNVZLU1AwREhieDZkaG83Y1hybjQ3YjRFbEZ2eks4MnJMVERBaUE4M0hsaUFaQy1kY1VVVGJRV2pqck8zam9HSmdCZFZNcTY4SW52dw?oc=5",
+      "pubDate": "2026-11-30T17:09:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:09:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.67
+    },
+    {
+      "title": "Експорт зерна з України може впасти на 40% | The Page",
+      "source": "The Page",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZzQ4U0VSNU82czVOTTByZlQ0ZllUWlJhX1JnOEExdTdtZXpFR1dpV0dDX1hTbTVHei1sNWdMNjlOSHZMMG1jRERWbzZxSC1qRGNoUWdCYTFqZ3NQMy1XU2Z2WlZsVDQyMFZzMnJMUGNtN0lmVGpCbmhUS2taN2NwOXUwdzdTd2fSAYwBQVVfeXFMTi1hZWkxMnJ4cm5kaGtNRVFhNTJQRTNpLU5iY3lmSUh6d29zS3BHdVRJRWtCVTNHZktVaXdBWFRvM09iUUI0djFQSWdRdFI1LWlZWmY1RHNXWmtSQXZrR3gzeEZ4UFlUd2p1RmRkWnFFYXAwblhmNVJ3MDhZbVNacldvdFZxdm0tQWdtZmo?oc=5",
+      "pubDate": "2026-11-30T17:06:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:06:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.72
+    },
+    {
+      "title": "Україна розглядає можливість експорту зерна залізницею через Білорусь до портів Балтії",
+      "source": "UkrMedia News",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQT2VDTEp2U2c3X0hSbW1VX3UzV0xycFk4RHdxLVRLZVFzRm1oT1A3MHMzN01rVVNIZzQ0NnY1SF9oREhIVlU3cGxTTC03WXhKU1VnS3FGQVlBUFZGeG9wUC1Td0U3eElJd2dDUkh3Zkd0cE9qV2NQZUw1YXRyeDgyTnlpYTU?oc=5",
+      "pubDate": "2026-11-30T17:03:11+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:03:11 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.76
+    },
+    {
+      "title": "Україна планує експортувати зерно через територію Білорусі, – Reuters",
+      "source": "УНІАН",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQNGFpNWZqS1hPWW8wMnd3U3BNTDJNREZXcFJFb1Vnc2lHYlpkMnA0R09mUUtadFhPTzdQYXFNX0hwMWI5TVBseWNVU25PdktfSGRDWDBrUEJ0Q2lXSjNsUkEtWjl0WDJnUVJ3Y2RtUTdER09adEJiMUYxd1A1STQ1dzFfUGZfdGJnUHBSQ3NqRVFtaGJuUTlNamZjMmYySkFCc2RKaEFZX2htaHBMRndvdmgyb01IV1BvbVA5UkxERVJDSkxsT2tELS1VY3FxUm10OHRtemNELWRsSi1xNzY1YnBSa0FXQdIB9AFBVV95cUxNYW1fVXNHVVVPTGlQaEFmYkNvaGYxSEFZajBIX1FEMWhaaEZpSXJXSWZmOHVBRG5felBuUm9CSGZMRmgzdGg1Y2JrV25IQ3hjWC1idWVMUjNlVDlFZmoxaXNBcjg5QnlmZGJKeUs3bmZNbVJoOEEzeGtEYjE2T3VTTWJwc3QyQlMzX3RqLTNYMWdNejJuWEpuZFZLOFNVX0hiR1RxRGxSNXF2a2FzanhhSldpWm50MjZGTFZ0RjRhUkQ5dnA1eDQ2cm9sZzVYSnpYUUd1Nk5QUFRlY1A5cDNjYzF4YVJSTkFkRzN1MllPM0NhdkRf?oc=5",
+      "pubDate": "2026-11-30T16:54:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:54:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 8.92
+    },
+    {
+      "title": "Естонія пропонує Україні свої порти на Балтійському морі для експорту зерна",
+      "source": "Big Kyiv",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWNNMjh1QTdiT3hma0ZWRDROWENsTDdlZzZJWmxaTXhqMksxcGpuNjB6eVlnd3lWdThtRGFFNEhCWnVTOW1mQkhxWWxUZTFYMk92dEFqSkc3T1c4LVpnWjVKSHVLMEh4VU9NZnhtVlcyNVdCSmpzTW5WMmtXdGlOZlRMRnljNlRJRmxRaWxVcHh5MG9QQ3E0VWk3OEdtZGJ5bUFHUzNn?oc=5",
+      "pubDate": "2026-11-30T16:41:19+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:41:19 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 9.13
+    },
+    {
+      "title": "ЗМІ: Україна розглядає можливість експорту зерна через Білорусь",
+      "source": "Курс України",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcjJWb3hvbm8wWXZITS1zN1dsNV9LclBEWWlnVWpQTnNQTl9EWnRFbnlaeEtva19kX0V6U2t0aWE2OGFEXzlIYjBfNE1vZ0xjVy11eUZxRnBiSUsyRHBHSk9ySDhnaF9PVGMtbnkzb29SRUNDb0wtcEJnNFNqNUswNHpVX1ZLZnFMQ053XzBCcnlSQXFTSHE1YlJPQmFNb3Jn?oc=5",
+      "pubDate": "2026-11-30T16:35:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:35:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 9.23
+    },
+    {
+      "title": "Україна розглядає можливість експорту зерна через білорусь до портів Балтії - Reuters",
+      "source": "Українські Національні Новини (УНН)",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUjZtWUZVMWJ3Wk83M0FRNmljVDd0bjhZY1Zwd2Vla3I2T1VIOGpEWDA2QVZTTFktd3ZMaExSLUEwa204bUgtR2RLbDN0X2paeGhHNWU0VkxhUWRxTl9mZFZOLTRJbmsxN016MjJpOEpWcm1sa0RFcElrcjB0N3hOYVp5akhJdHV4cWx0SU9tc0kzT0FFMnU4MmJrQnRCdUdnM29pdUluQm5CZw?oc=5",
+      "pubDate": "2026-11-30T16:31:49+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:31:49 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 9.28
+    },
+    {
+      "title": "Зерно України можуть повезти через Білорусь: несподіваний план змінює правила експорту",
+      "source": "Газета Дейком",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSEdRXzVqUXUtUG11a2JpM1B4TmFWQmxfSWRoVFNaWXNRSzJCYVdtSGlRZXpZSVFGX3ZCcDUxcUlMNnEyZ2dITlRzR2RoZGMtNGF3WjZHMmRXcExONVJaUXFtTDBpMm4tN0Q2d09wSVFGMnI2R1g1WHdHYkNvTWJBUktQUVhGbTJCczVMcE5TVkZDbVZxT1VDN084Vk01N040dmlwcXdUQXgycnJ4UjRSUFJTeWZGQQ?oc=5",
+      "pubDate": "2026-11-30T16:15:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:15:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 9.57
+    },
+    {
+      "title": "Україна думає над транзитом зерна через Білорусь до портів Балтики, - Reuters",
+      "source": "РБК-Україна",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNS0ZINzFrZU5ZRy1xOG1ITEpiTlp6Mi1IbUhUYzV5X1VLNjdqNU42Yi04cWlGVkQ2cHJyaDZxTjF4LUp4VHhabE1sSHFnRE1IWTlVZFhDdnRLdG1fOG10bFlmeW9sdjlEZmFTOGptZ2R4eTBvNURyVTUzTEpaWGV5YWQ0dmFLUmczRVp6N08wVmlDbVHSAZgBQVVfeXFMTm9ka3RjZmQ3clF0NTM2aTRKdU80clRERFJheFlCeUJaOERlMm9YSVc2dXZwVlZfMmowMGpUeGxORjBEU3F3RG14STcwcF9MNkpKVkgwdzI3SHZmVnFCYWpSSzJyRm83REItRHhTb29fRThWb2pJY0pmcEZCckdHRnplQnk1NWNiTnh4Rko2dXRzUktvN2lYOW0?oc=5",
+      "pubDate": "2026-11-30T15:59:55+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 15:59:55 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 9.82
+    },
+    {
+      "title": "Допоможе союзник Кремля. Україна знайшла новий маршрут транзиту зерна — Reuters",
+      "source": "NV Бизнес",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOT2NjTTk3QXhRUjdhTUVUaXNsaElSXzNlLXFleG1TcXk2SlBubjN5MWNCT1UwaDhua3ZXdnlyZzBpUUgyYTBCb08zbEJUVDRMOFdjck15ejZPZWtZWU52US1aelR1VzV4U2VPc09jaUk1dlFkRW14MEFRWTFMQXU1akRQTmFwSXg3Q2dOU1BsM25jRkV0OXJCUFpzRFhPM1QxMjZNSDdlVjlORS1FUGJmczNROHZxeWtvLVFqOUJveUllZ9IBvAFBVV95cUxQa1hMT0RrSW1iajJtMDFKTVNoektyNTE0bU5QUDZkRUpTbU55YUxSZDAxQ3RpUzItVHBQTWlEYjFCd2NrUXhhX2dzb2RwR0Y4dXN3bjRqQkpGaXZDdDduSHJ4WDdPTUEzMDJHOU5RQjV3MzR3N1JoMjlnRWNyelV0ZzR1Y1RrM1lMaWI3a2d5RUxiZ0VyNnVCRGpHbDdBSUdmNWlycVpfTTB4UlktUFpGM1dCOEdnYmxxT1JNNA?oc=5",
+      "pubDate": "2026-11-30T15:57:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 15:57:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 9.87
+    },
+    {
+      "title": "Україна думає вивозити зерно через країну, з якої РФ наступала на Київ – Reuters",
+      "source": "Економічна правда",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONG1FQ2taWGRrTDZES0sydXJQMFotT09CangtZUlIS3U4dXRIVEIybDRUX19SQnVWaTRnemhHeTgxS0xSeHF3WHQ2QXJTSGtmc05HcngwMkpJeUh6U1h3NERxZDhVMmZwaHp6ZlcwOWc4NzVkZHFISjN0Y1B2Qm1pcVExSjlZNTdDeTNMS0ZnY3R4OWVPOW5JLUpQeVPSAagBQVVfeXFMUDhWMDFmdlh1VWZwUDA2cTdkakNlSmhKcHRCY056TXBXQXlpNWV5SjFwanJiOE5Gcjc2Yk5GRjlGOGp2T3JtVnVVM19aTi12NXFoNldkVC02THBGNGNrZGE1Y2ptZ1czSGdlaGNEXzBXcTRsVWpFRHVwWFdwYnpiZDdPb1NNazJBbVQ0WmM3QzF2ZHNBN1VoeDhyY1ZNVjNtQmNrM29NWV9P?oc=5",
+      "pubDate": "2026-11-30T15:40:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 15:40:00 GMT",
+      "category": "Агро Ринок",
+      "hours_ago": 10.15
+    },
+    {
+      "title": "Естонія може відкрити свої порти для українського зерна: ЄС шукає нові маршрути експорту",
+      "source": "Агрополіт",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdHZ6eW9IeDJ1TUx3enAzR3BnNnB2MVFhMWREZVllZ1E3Z2Vxb1NfSmpDaUlhZ1ZTOHJXVThobVpXUUR5V0tYTksza1dKeDY4UjE5dFNPTVN4OUh4eXdYZzNrUTdFak03elduQkZVSFp2YU45YTdoN1JkalJBcnA5VjRCbW9ENXQ4Wm04aF9lTk05SnFiRUxRSjdCYUdTWVdXM0t6a3pjZDhUcmQyVUJOZWpDUXd3ZjRhYlRNb2VSdkFYX29ZQ1HSAc4BQVVfeXFMUDA2bEhZTnpCVl8taVZvV3N3UHp6ZlpVcENNcEMxb3hid1U5UnJvbG9hb1NPT09XOUxWUlpfTVBoTVIwNVBjUEtpY21Qd1NOcWlNOEZjamJKOHEtT09Ma21GV0ZNOHZfa0h6ZXlZa1NEdFNnTTQtV3F1T0hJR2Fmcnlsd09mTDAxRGRmcVoyc2NGajNqenY2WktTODNnUHZMODlUQ3RYS1FvU1ZhU1Y5SXdSdjBRNjAzRkJGWk14dThNcnNJbzNvV3B2MkJkS3c?oc=5",
+      "pubDate": "2026-11-30T14:41:10+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 14:41:10 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 11.13
+    },
+    {
+      "title": "2 000 доларів на підготовку до посівної: аграрії дев’яти областей можуть подати заявки до 20 грудня",
+      "source": "Agravery.com",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQWctTTYtelJkclBuZmdJZVlxYVE0NHBwdThiZlJYYVlsNFNvRDRIT2VDLW5ndXFxWXBteG5wSU9lQm8wcmNpQjZZVVpGMkM4V1hCcldiZlRoLVA0WUgtUXFiTVFrVWNCYVhreThCa1EtMS1CZF9nVE91cElFQTRkZDhUelBVcjZJVjJEdFJha2hzZ0ZBNmg3LTZWZl9mVENsa1hoT0ZhSGtiWW8tNVAxNWtGSlpyY3Y4NnNZbTV1WnpZVEV5SHNnLWlHcw?oc=5",
+      "pubDate": "2026-11-30T14:38:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 14:38:00 GMT",
+      "category": "Виробництво та Поля",
+      "hours_ago": 11.18
+    },
+    {
+      "title": "IT-експорт України: у жовтні менше, ніж у вересні, але більше, ніж торік. Що відомо за даними НБУ",
+      "source": "Forbes.ua",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMkhVX1ozZTlhVjlhYXUzT3VoLXdFS0VrM1BzYV94aUV1SGZJNy1vVWRGTGNpX3V0S1MwMklrc0YzV1pYN0MzZTR4MzNmUHk3UDRJMFNmMjhsX1N4emdXSVdLODVCMWgwYnpXVzNwODlyZV8xTEkzaXVaTmlBTzM2Qmp5WUxXYzdKZncyS0RLS092eURpNklBWmRWRlh6Zw?oc=5",
+      "pubDate": "2026-11-30T14:27:55+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 14:27:55 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 11.35
+    },
+    {
+      "title": "Українські аграрії скоротили реалізацію зернових на 5% за десять місяців",
+      "source": "УкрАгроКонсалт",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV18taHhuVTRCeEI0TTZnU3lYRldIeHZGU2ZLWHpMWExYcVVrbXljbjZLeUF1YkxLSWVWWjZvNWQ0c0o4STAwc3ItckhNd2d4OXJQdmlvVmc1ZWhGSjAzZGxRSEpHNm93T0dOR1c0Tlp1WWhhMHc0a2N0T0hWcVhBVndPYjE4UmdMSUE2QjdXbWRES2tucFVGWDhwcWdkZmZ1UkNrdVhUUWNXaTRPUjJjUWln?oc=5",
+      "pubDate": "2026-11-30T13:57:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 13:57:00 GMT",
+      "category": "Агро Ринок",
+      "hours_ago": 11.87
+    },
+    {
+      "title": "Європейська інтеграція агросектору: діалог у Тернополі",
+      "source": "Газета МИГ",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRzFvempwaHl1dU1OV2x1Wi15WU9kakVXRG01eGxWTFZVbWlSZDl2RlRaQmI4LXV3V0h6MmVNVXdDb1JFUGVXTk9NdDNUU3JWbExld3BjdXB6M2FveHV6T3RIOG83d0pOLU9FN21vYW5GZkZWTm52RTNVODJXcTMwOXQxTFdmcDg0NjdBVGZvQThGRGl5ZlJRTE1Ua25RaUlkX0VJ?oc=5",
+      "pubDate": "2026-11-30T13:53:50+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 13:53:50 GMT",
+      "category": "АПК України",
+      "hours_ago": 11.92
+    },
+    {
+      "title": "Експорт зерна перевищив 8 млн тонн",
+      "source": "AgroTimes",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE04WVJHOUdDOGs2WHI3WGE1cVVSdXJJQkNfbk85emtkenNBY2tHYTJtdU02WEVxcVZvMGdHMFg3MzlocjBUa2V1cE4xdEZYcU93ZDVyYzlyRTBWamVnVzY3U0dnSWtvY1Zpd0hrQ2d3aTdBSWxxdXp4Ug?oc=5",
+      "pubDate": "2026-11-30T13:03:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 13:03:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 12.77
+    },
+    {
+      "title": "Україна збільшила обсяги залізничних перевезень зерна через західний кордон на 10,8%",
+      "source": "УкрАгроКонсалт",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcHE4NVh6RllBamdyMTFZZ0pTLVR0bUQtRDlMQ3YwZ2xuU1JrbDhIVmxMZG9UYnZYRW1ManIyZnlhRzFSNW9wdkJ1ajNoSVpSbE9aVjA3alItUk1KV09pdWNmN0wwRFJzOVBvelRGUm5KR2Ffc2I0OVJTSnFGMmNFMjdrckh1ai10MzZVZlJYRUhXVlFZVGR4eVhGaUxSYnpka1RXdV90aGwwRU54RmNEaUFPM21rdjFDZDFUUA?oc=5",
+      "pubDate": "2026-11-30T13:00:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 13:00:00 GMT",
+      "category": "Агро Ринок",
+      "hours_ago": 12.82
+    },
+    {
+      "title": "Експорт олії до ЄС: Україна втрачає позиції, але утримує лідерство",
+      "source": "24 Канал",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONXg1a1ZsTjlGS05vWFVqLTloV2twR3doTXJpU3BiT2NsSkRPam15SkFldVc2dmhHSXQ3LURmS05Ndm1oeHNGdVpFWjdyV1RPUzE4cmM4elhENTN5MmMwQlVDdklTaHdmOXZYR2hQOFgtZm9kdlVXb0NiQS1GdUZzdWdJelBsSkZjdnBDbW5BNjBlUXJ4ZkRxLQ?oc=5",
+      "pubDate": "2026-11-30T12:46:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 12:46:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 13.05
+    },
+    {
+      "title": "Ще одна країна ЄС допоможе Україні експортувати зерно: обіцяє дати доступ до портів",
+      "source": "УНІАН",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkJHcjBMTmo4RHRNVWUxNjhYUUVrZGxXRktfT25UbXpUUWxsc3BvcTQxeWtfVVJTRHdEbUVhdkpJd3dOWjY5Q1hxZ1FtdkhONllUcFVNU0NyMi1qSXdFdFRmZnJERHM5Y25oQUN4anhhS19RdHdoeGdzYWtqTlFPMnAyQm1ZTHRQaEMzbm8wV0JMT05vbEhHNGVMQ1FOTjhHdFNDcFdRMlFBcWtoXzlpbDNLb2loMUw4WktTSWxVcVVxQlUyQ3F6SzEwaEN6RVFmS1JraXFtVdIB5gFBVV95cUxPc3Vsa3NRMWNIZ2VDa3dNSFRsdjlaWkdLcFBXUGhfa2FUZEkzbVVkSlc2bmhockVaMXpEd1JDMk04ZmZwenJqWnVOa3REbFJXRXp2eUVUMEJYbkJRZ0QzVjJFbTBVckhkMzQxbWVwc0J5UjBmbzdUYjl4TWdRMlZ3emZRSXN5aTVGa3BJeHJFbkRZMkJkLUgxcnk5djh4LVpocWdUMlY1LUxSakJBQlYzM0R6dndBLVg2dUp6NllxNkxqMGpvNmNCVENIZGdRbXM5SmVJM004TURhLUZiVzdWMG9ydUltZw?oc=5",
+      "pubDate": "2026-11-30T12:34:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 12:34:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 13.25
+    },
+    {
+      "title": "Українці збільшили чисту купівлю безготівкового золота у 2,6 раза – до $41,4 млн. Читайте на UKR.NET",
+      "source": "Ukr.net",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wNlNPaFgyYTdUdXN6WURlUERoZzQ1cnN1U0J2bkRtYmtyYlZVaVpkNUlfVFpPTDQxSUl1aW9XT1BPY01iTjI3cU1ndlJiSWoxRzNkcFhsMmw1SlFDbXVqMkFxczJKaW1L?oc=5",
+      "pubDate": "2026-11-30T12:30:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 12:30:00 GMT",
+      "category": "АПК України",
+      "hours_ago": 13.32
+    },
+    {
+      "title": "Україна експортувала понад 8 млн тонн зерна з початку сезону",
+      "source": "УкрАгроКонсалт",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMUVySkprMjYyMHFnaVZleEptWTdMOV9XMHBNbEFkUjFGREROOERGVFdlWm9DUGR1SGozM0h1a0IxY3NlTExKMW5yWmowcnVQVTRyRWZXVjNVVnhaNjJadEpnbkt1R1AzYWprWmg2Q1RHYW9Ea2R1SVF0dG5ZVHF3WUlwOTBLQzRrM3FaWmhSakF6VUpFM0FKQ18xVQ?oc=5",
+      "pubDate": "2026-11-30T12:27:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 12:27:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 13.37
+    },
+    {
+      "title": "Швейцарія послабить обмеження на експорт зброї, але не для України",
+      "source": "Мілітарний",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LRjF2NG8wRHFmNUE3RkxGamlhMEhIbGh5MHp0VkU3WjNCa1hkdWktend5clc1ZFFfY0lYbkl2VzJndzF6N3daVjNEdUZxZ1VaaS1jM2xOWk9pZWcybUFrTXEybThwMWZieTY1anlkcTI3SF92Z3pvSHN1UEF0NEk?oc=5",
+      "pubDate": "2026-11-30T12:03:42+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 12:03:42 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 13.75
+    },
+    {
+      "title": "Які українські товари першими вичерпали експортні квоти в ЄС у 2026 році",
+      "source": "Слово і Діло",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX2J5STZDd0xyTHl1Y3NSZlkxN0pLMGhTSkVQTlpjZWdOV0lHRVdjT2V1VEpoX3dtLU9ZZ2FFZlBsWEdYaFRaN2RoRUQ5aWJUVFROOFhhUU1Dd05zcVN6ZWU4d3pxQXNma0N0MUxsRWRUblkzRDdPYk50OE9tRjFZUlBRSF9GMTBlRVRNTW1uTU9FTGZpakZwQk9LNklVTnlLX2xaUU5mSzRPbzAyRDZoUzVGWHB2eGhnSVRfdjBrOGEwcEVkT0UzbA?oc=5",
+      "pubDate": "2026-11-30T11:49:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 11:49:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 14.0
+    },
+    {
+      "title": "Ліон стає новим центром української економічної дипломатії у Франції",
+      "source": "RFI",
+      "link": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxQMEtETzgxa05Tc0pndlJFVEtkbDJ6bmxYLTUyaHN0RDRDc0d1el8ybVhvNENrSmlzS3duMHcycmRyRWp0ZWtfcUpXT0VZTTRZX29NWDBfNXBLRUFIa1FGRU1LYTY3N3d1WWp1TFVXVmdYZFJUcEVhZ2xFaHVTcTQtbDBBLTEyWldQYnJ3YTR6UXI2WFdldEp5TGllcHNSY3pXY05IOUZES2tFS2E0eEpXQ29VYVpWRW0yN05PaDFzU0FhbDZNVDE1TWRxai1pY09uRGRQYmQ2TWQ3QmowN2NkbmlWaWRLWlZGM0hBTTVYdGh5SnBmREpySjN3SWVBNjhNMVhEb2xKTTZWSUUxWG9reF9MTzdxNXY0WWlNSW5XTXhoR2pmME93blZsWU9obnRwTm9yVkpVQmctNGZYRzRyTW1YU2F1a3ZLb2RHcTcxZkhXZWlCemozN1FQYkpTVmJIRDRsQUs0RXZnY0luLTFqT1FTSWJSRHRmXzM5MmZqOGVpbnpwV3dnOUtia0F1WWVyZXl2aDl1dGRzNWlGTzJDWTFoa0lpN2cyeUlJeFBvejllOWhpS2hlQTNnRU10elQ1MGtSdE5CVnNJOU0tZ1VsbHRiZzRZY0pmM0Vkd0EybzNCdmZuaGFYWEt3Mk92YU83RThBMl9XYm5jb1U2SmI5eTNWdDBIOFlTdFd3MWV1VnVjT2h1SnBvamRFUFhlT2dLY2tqSmhJR1lIV2V3RERKOFJIWTJxeUZYWWJxTW8tdXVHZTQ5NEJxOG9IZG56SzNBNzZreVVTQ2tqTlF2UlFWdkU5LWNEUFJ5a0E?oc=5",
+      "pubDate": "2026-11-30T11:40:18+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 11:40:18 GMT",
+      "category": "АПК України",
+      "hours_ago": 14.14
+    },
     {
       "title": "Україна збільшує поставки соняшника до Болгарії: які ризики має експорт",
       "source": "Комерсант Український",
@@ -11,729 +542,729 @@
       "pubDate": "2026-11-30T10:47:00+00:00",
       "pubDateStr": "Mon, 30 Nov 2026 10:47:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 0.68
-    },
-    {
-      "title": "Експорт зерна з України: Естонія пропонує свої порти для порятунку нашої торгівлі",
-      "source": "24 Канал",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb2txazkxMnRiMm41TjA3THF2WXM1T0xDamhBVS0tSGlhaVRsejJ2NnpfUENvM1N2RUdJMVVBdjNxU2xzdkhKeXJGMUprbExjMG05T3RuOWo0bzhXc3JteGdFN2lYNEVEblJXU3dxS2JPRk91ZW5QWVJFODhJeUYxS2dwamVpTXFpTlJxZmhWNkk2SWJkQ1pmamVIcXFqcTh20gGmAUFVX3lxTE1ya25Dc084bWZWZFk0RXNvNkl5UTFCQVVFdTM2bFlxUUppdmxjOWNYbF80cW9BR2tsOVBpbXBOc1lQYUJ3WUs4ejlXWEdnTkRsZFdNSzV6czUwejVMLUt4dERmcVVHYmFDU3Vzd21yN0JlYkp1RnB5VjZad3EzYVNFLVM2X3JRV2JESktqcFRNdFZwakRuUHpaeHdJUWNCcUlGNld2NEE?oc=5",
-      "pubDate": "2026-11-30T10:40:42+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:40:42 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 0.78
-    },
-    {
-      "title": "Безпека судноплавства та експорт зерна Чорним морем є ключем до співпраці України, Індії та ЄС – експерти",
-      "source": "Інтерфакс-Україна",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FcjVWUGlsbkZkcVJSelFhMk5Jb3c0Wk5va1pLMUJSTkk0aXpNcDFGd0dvbmZ3WlNCNEd3VFpKODdsWkZQaVQtN1NuQ0I1Nnp4Zi10SGphRlBXVFlxR2dF0gFkQVVfeXFMT0sya3RJNVNBcUxWZGx3bk9IR2FkNXJqRUdLMW9mN1l3YlVFQ0o2RlU2WkZITDk3bU9lZS1XXzVDTUNjUlVvZlFtWEZTU25la0FiNUtaZUtURlFRWkt6TWx0ampkQw?oc=5",
-      "pubDate": "2026-11-30T10:37:19+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:37:19 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 0.84
-    },
-    {
-      "title": "Українські аграрії збільшили поставки соняшника до Болгарії: що ускладнює експорт",
-      "source": "Delo.ua",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRHkxYzdDSUZ1emdtVDZWYzhyYW51T3VadklsN2JHeWw5WVVGZERBdzQtcEVSbVlYVDNyaFdOQ2JVVGI2Wk13ajJjN0djQ2tRX2pzb2hfWGJ3dk4wcjUzUVBkWHJwOXFCcTRQSzdNNmljZ3l6ZDVpVUlRbC1GVk1UczdUUGxMXzhoU3Zpal9TalEyejlZUDFEQ0tPQWFxSVZRdVVlOUFiakxNOVZlX0FqRHJfVFk5QQ?oc=5",
-      "pubDate": "2026-11-30T10:30:14+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:30:14 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 0.96
-    },
-    {
-      "title": "Від блекаутів до профіциту. Україна хоче збільшити експорт електроенергії втричі",
-      "source": "LIGA.net",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRXhaTFIxbmt3bEVtR1pfVmRoWWU5UktteHh0M3p5SGlhZkx4M1ZlVnZHSmRwdmhsM1loaGdBakw2eGF1TjBpeTZMc2lYXzM2LU5rMk5abGpBcnl4LXNXdjNkMFNXcWxYS0xSU2xGY3htWWhQOHdNdURmdnBBRG1kajFsR1JjWjhwLTJ3ZGRlVkJpd0VOV3FKMlZIZl9mVE8yTndvNE1NZjRFYkpGeWx6N253cXBEMnhibGdjY1NpRdIBxAFBVV95cUxNajdja3BzY2RPVDlxVkx5ZTlJTnlUQlFudmp3eElXU2RyMXp2YlNZbWktVmk1UzFDRUU5RDlISTY3XzlBYjJEMm0yclhtTWNMNjRfRFlUaXdVeDFtY29INXpvcUo3TVU1RHZNbnFLeXdpMm5zeU9PLUF1NjByaFo5c1ZWWGFCYXJsNjNCcU94WW1RcVo0YlRrYU5ka0ZrTGJjTk9aSHlBd2ZXa0FWSkpFVzQ1dzh6TTkyU0g1TEZpeE5kU29x?oc=5",
-      "pubDate": "2026-11-30T10:30:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:30:00 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 0.96
-    },
-    {
-      "title": "Українське зерно втрачає покупців: які країни переорієнтовуються на інших постачальників",
-      "source": "Delo.ua",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYkhTaGpOUkE2ZHFFTXY4VmV5RV9UcEpZWDMxLVZZOXgxYTFFV01XVjh0U0lIYjEyQmc4V1VkbzJLdTdKUG52VmZZdDh2Qll3OTI4SWhpV1NCeWpFUkpfMGdHTDUtXzFXVm9lMWo2VWhIekxmNVN5UjhLTW5PYlM3Q3ptM005VzhRVk90cUlRRVZQNWJpaHB0cUUtVDFGUkRyR1cyN2xPVDF4Q1ktSVI2X0xYNXBEcUpGTHdiNg?oc=5",
-      "pubDate": "2026-11-30T09:27:57+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 09:27:57 GMT",
-      "category": "Агро Ринок",
-      "hours_ago": 1.99
-    },
-    {
-      "title": "Україна скоротила експорт ріпку до ЄС, але залишилась лідером постачань",
-      "source": "AgroPortal.ua",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTzFNZ3dzWmtQZ05LTnhLS0JSdWlNenM2NlNOZFFJSXdkVTFCUFJWZWNJUEMxVEVSTTJtVFNMVG1vLWVsbHJMeTdUSE5WT29PcnU4b3RJZ0VtV2dNMk1zMk5HMXFsbXV0UjBncVRhR0MtZlo4dmljbVBfRTdJYWtHc3lHX3dySUc1RGNzY0pfSGJYLVFxeVR6RW9wT1JqZUJNWEZjRkFOdEViOTA?oc=5",
-      "pubDate": "2026-11-30T09:16:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 09:16:00 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 2.19
-    },
-    {
-      "title": "Україна скоротила експорт ріпаку до ЄС на 13,5%",
-      "source": "AgroTimes",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRlJwWGxBTUhBMDRycHNTTVlBS2xnVjl5b1RnRW5uSnlhdmNXd2ZNUlUyM2RCZUVzaGtaVVZGZGJuOTJCVEgzYnVUZXpMS2c0TUJUNE1OaVQyVWg0eGpraEdDcmhjdTN3SzVBZXBtSFM2LUhsU2gwQXJPNy1tOExoZHRqUWpLd1U?oc=5",
-      "pubDate": "2026-11-30T09:08:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 09:08:00 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 2.33
-    },
-    {
-      "title": "Україна активізує експорт соняшника до Болгарії, незважаючи на складну логістику",
-      "source": "електронна зернова біржа України",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQa09NQnNCajBMSmZodEhKSVRaaWxfaDVGOGl0RkhGWnpUVVFBRFlMMHhxNlcxcHlDdnl6N3ktNnJwbzc3MW5ScXdUN3NLVmNoUC1wWjNkNjRBYXZNeEl3QXRHNFBmME85QkVhMV8wQnVFeDhYX081d05EdkhJSGJJSEZlWm1iOWtMcDBCWUZGTmdSS0pTNDVkaWRrUGJjdFNUQkpTSlVZbFphVEhucWRPcnJ5M2xSRHBEZjZJN2xSNzM?oc=5",
-      "pubDate": "2026-11-30T08:17:29+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:17:29 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 3.17
-    },
-    {
-      "title": "Експорт послуг скоротився: скільки втратила Україна за дев’ять місяців",
-      "source": "Перший бізнесовий",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWkFtaWxDanhyYVU4STdTWC0xSDhLd0FsR1RVajBBcE9iMW9KSHB2d2c4czZRUjNCUW44aWdHRW5WOFpQNUgydGpfOWQzOEEwaVI4ekxLVXM0NzFuN2F5dFJMSFBVVDRZNHZkMDY4MEVib2lJbGtUNjNQN3hJcXFZM08tSmE4bThQTTREN0NBRTd1R295ZURkY3BFa1oybkd3dGJoUjZLSnZJQ2dVblBj?oc=5",
-      "pubDate": "2026-11-29T17:48:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 17:48:00 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 17.66
-    },
-    {
-      "title": "Швейцарці дозволили експорт зброї країнам, що воюють, але Україна під забороною",
-      "source": "Багнет",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcDFJTUVaY2x1cUhwQXI5dmo2czNVcUVHcmhxaHo0RlNwLXpkYVh6VkZ3cldjWm9XWDZsZkZldW1SNzNKbE9paUlmUzF0eVRfYjZwN082Z3VvRWtfRTdGSVdCX1V3TTU0bF9meUh3eXFob2xZZkdJcl9ER2F3bjBfWWNhQ25TTjVQRVY1R2VJcHFWa0JaelVTRG1DYmRHZDZzTDlpSDV0QnRDYjA4VE1ucE82aTJ0THpQakdPZGpIdElJUjd6aTNmdXRn?oc=5",
-      "pubDate": "2026-11-29T17:22:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 17:22:00 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 18.09
-    },
-    {
-      "title": "Українські аграрії можуть збанкрутувати навесні через проблеми з морським експортом",
-      "source": "Агрополіт",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeTFvLWdPTk9IV0dFMjlOTnUyX3ZDV3pXVURRZWlkOWN2enFpREhiUjQtNUdweFR4bF9SeWFVNklzNjZvelVBVG9rd0hwb0JpaTFmNDAwLWVVNGRfeU1lbnBxSHo0RGx1Ri1sejVuNEdvcUU4Y2Q1THRuTnNmU1JWcEhsM2dra0Q3VktuQ3hHZ0FwdEl5SElVR1BoeFNQZmJjS2xiTjBaMnIyeTYwVUEzVWI4bjc2SWPSAb8BQVVfeXFMUFpleGtlRU5HT3F6RWdkal9fMWppZUFlN0IxcTU2WjdCSzJQTllSTUI5ZmdPTjdzREp3UkktQWplQkZLU3FaOUdTQVp6MHFFY2RYYXAxeEx6RXFFUmRnSFB3Q0ZONEF1UnJhTTFwZUd1MVdmd2s5LU40V2lNWUJBMG14VmpDVXRGenNfUFlsU3RNUVAzM1ZGVWxoUTVMVlllT0k5MEZuQWdTYWpRd1ZlYnVUVjJ5VkFpOEFtckpWVXc?oc=5",
-      "pubDate": "2026-11-29T13:10:37+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 13:10:37 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 22.28
-    },
-    {
-      "title": "Без додаткових погоджень та з правом реекспорту: Швейцарія розширює експорт зброї для 36 країн, але оминає Україну",
-      "source": "АНТИКОР",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOFB1RXdtTXNXWU0wZkdrcG9HTnItaHh2Q0RGbGhBVXJXRTY2V21seGlHR3E1M040MnU5S1NNZmFTMTdFR1hOaFdMbVZudkpNTkFsVldYTk9FcFpwbXZaaVdFckRpUTVGWmVaemEwYzJ4OEpISzhTZE4xcVBMNVBIT1MyMS1FSEVlT094a0tuN1d3eUd5NzJEbWVSTUQwSGdWcXRhTTRxTG5QOEYxS3pPTi1iQmR2MUsxZ3ZpQnJqcURyN0VRV0pfd2hnbGVjUndoanBKTFFYNjlTOURqMEVONHU1NnhfR1VoRFF6ZEE4cnlEZThF?oc=5",
-      "pubDate": "2026-11-29T12:25:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 12:25:00 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 23.04
+      "hours_ago": 15.03
     }
   ],
   "en": [
     {
-      "title": "John Deere Buys Orchard AI to Track Crops Plant by Plant",
-      "source": "MonitorDaily",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVWIyWHIzVXItc05UUTV1WkltV2xzaklHS3JCcGliVG1yY0FkdlFXMC1qSzN0NGUzaHRXVzRxdmtpcUtJbG92WWFXWTZ5NHVFTXc3LWVPaFZGaFpDRldaQ09mRjlrNUdyVXFrcXNVemN1dW5PSHo5VENROFo0dkxVbENCdUtMSDNzdnFxN2NWbw?oc=5",
-      "pubDate": "2026-11-30T11:21:06+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 11:21:06 GMT",
-      "category": "AgTech",
-      "hours_ago": 0.11
-    },
-    {
-      "title": "U.S. Agriculture 2027: The Battle for Profitability Starts Now",
-      "source": "AgroLatam",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVndyLVhMUGJIcXV3OFdKMkcxX3pxOHR0UnBYVzFIWWlCMVUzdWJjdUhaMzhjS051cTFSQktKYXdvZFVqQlh6TzlxclJER3NxdGJ5bExqTDc1T19NbmFydkFiNTlEVmlZZ2I4dTItQXRZTE5YR3hoMFVaU3VxYy01bERTZ2xRN1huNERTZVExSGNOa2laMWc4Q29namQ?oc=5",
-      "pubDate": "2026-11-30T11:14:30+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 11:14:30 GMT",
+      "title": "Boozman Rallies Congress to Finish Farm Bill, Help Producers Weather Economic Turmoil",
+      "source": "Senate Committee On Agriculture, Nutrition & Forestry (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSENCb0lSS2NBRnU3eFZCOGJlUWx0TUh0ZUlrS05fXzVwYTZ2aW9MRWNIT2xXN1U2UE9scWxpM3RkVkZIN2hRaUgzdWtyQzV2cUFZWGo2eXpLV0E4Q0tQa3hXenZzOFFLX1BVNV9UOVNiUktwSzBleGQ2NW5feUdmUXdCc3plZ0VZUDlpbVRCQ3VfSTE3eWRpRXFyWjljbmVaejhkMk1EQ0FFb0RnUjhCa3M2R1hBalJxMUpaOWI0RDdrajBVUmpMZ0Via24yWklpTE05SlU4aDh2ampVS0dB?oc=5",
+      "pubDate": "2026-12-01T00:45:21+00:00",
+      "pubDateStr": "Tue, 01 Dec 2026 00:45:21 GMT",
       "category": "Crops",
-      "hours_ago": 0.22
+      "hours_ago": 1.06
     },
     {
-      "title": "“We must invest in high-yielding cane varieties, seed cane development, agricultural extension services, and improved farming practices.” ~ President William Samoei Ruto.",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPa203Y05fcEp6T3dOWENwOVJyU3lNR1F2NTUxRUtWWlV0TTlNTGNBZzV1YTRqTUMxdWpNSVIzXzFYeDY5TWdJcHZGWlk5UDhhUVljRFZMYVVZdzcxTGhtcktyeGhaM0hhWUEtcmdyeWVlb0pWR2dMODVPbEVkTEJFNERqSGU1R28wSWpBYmU3NHZRQ2FJU1FCY2ZzVTM2R0dISlZQUzNMejYyN09HSnZ3M3JzWmZ2MjF4TDFsSkFydzlGS1psVzdBZk9EaF9XWG9kZFR1WmNBVnFSa3czakdv?oc=5",
-      "pubDate": "2026-11-30T11:13:57+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 11:13:57 GMT",
+      "title": "California growers sue to block $19.75 agricultural wage law",
+      "source": "The Business Journal",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVE91eGxvTXZMLWFzN0U0UG8xWjVyeE1HZkVSb1JXSVFCb2czQVB5cWJ0RWh4VGstbVVzY2x4Y1B6RXg0MHFfd3BVbnQ5bHFpV0l0d0hScXdMSHZrV2ZMTTNtZzF1OEh4cUxxYmRENlgzZkN3dE5jQ3RWU0lqWWk5cmJrU19YRHM?oc=5",
+      "pubDate": "2026-12-01T00:05:26+00:00",
+      "pubDateStr": "Tue, 01 Dec 2026 00:05:26 GMT",
       "category": "Crops",
-      "hours_ago": 0.23
+      "hours_ago": 1.72
     },
     {
-      "title": "U.S. farms rely on complex machines, but there aren’t enough workers who know how to fix them",
-      "source": "KCUR",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3BCUk1YRjdPUjF1ZTE1WDUxem1jTU9WOU10dURieFpMbkhEUWtIM1llc1o1ckJfSXZqVnRRN29TeTRBSUd1ekVtUjN5cHhkN1B2RERzYUpZUm1NZnZoTFpUQnF3emVwX2N3TW5VcTB6bFBXWjNwUWRkQWJTalJieGhfcjN6UnM3OFJvSWtsY18yX2dCYldhNGs2dVN2Vm1qSTI0VA?oc=5",
-      "pubDate": "2026-11-30T10:04:25+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:04:25 GMT",
+      "title": "Rooted In Agriculture, Built For Industry",
+      "source": "Business Facilities",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlSkpxZlYxMTRob25CMEFyMmNhTlBtTUFFRVVfQWt2dG12YXIzaDQzSTBzYV85UW9RY2ZGMFJxRW1FcGVzeld2Uk1PcHhwaEMzLXp2dFo2MEFEMkpyc0lvNkdSZ2pJQjVQTk9mOU9FZFhMQzFSLUFFVno2b20?oc=5",
+      "pubDate": "2026-12-01T00:01:00+00:00",
+      "pubDateStr": "Tue, 01 Dec 2026 00:01:00 GMT",
       "category": "Crops",
-      "hours_ago": 1.39
+      "hours_ago": 1.8
     },
     {
-      "title": "Wind farms are often deadly for bats. These changes could make sure 'the two can coexist'",
-      "source": "KCUR",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLXVTbHc5d0ZfbmVZbTVHQThoSGhJNUc2b0xjX3FDMmloVHRSdE9SNnRQTVQ5RUM3VXRNeVZQczVFWjE2d1ZEWk9XbHFGUWJOOFNiLXFheEI4YWdEREFSSUdYMDRYUnF4YzJOemFRTWpra1hLSGlmNnNad2g1R1REQXBjUVc1YXVDLXlXVkd6SE5aRUo4MXJN?oc=5",
-      "pubDate": "2026-11-30T10:04:25+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:04:25 GMT",
+      "title": "Former NRCS Chiefs Mull Future of Conservation Funding, Technical Assistance for Farmers",
+      "source": "No-Till Farmer",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOUUJ5NkdNQlJ3NTdtajQtU2hOQVFxb09OSGQ3b1hxcGNMeFFmRVB4V3V4Q2xoaWpPV2Npd2ItRGpiNzBFeHRsNTkwWHlEZ0FHSG1NNUQxYjZyTGJ6REhsZEF5aFc2cVVJTnFBQUt3Rk40SWRPWXdJWkVkTFhSaklZUUM4QkE3Qi1wY2REQVpUbzJLeWFjVXUycmJXcjVSMThZRjhyQWt2elRzX3RPdFl4Um1OeVJuekh6MERmZ3FqWElzcU9ORUZSTzNCNnU4OEVXVUM2VGVYeDdTREZqaHF4U2xmOU9UT2xR?oc=5",
+      "pubDate": "2026-11-30T22:43:10+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:43:10 GMT",
       "category": "Crops",
-      "hours_ago": 1.39
+      "hours_ago": 3.1
     },
     {
-      "title": "Guest Column: Debate over Georgia’s Katherine Juhan-Arnold lacks context",
-      "source": "The Atlanta Journal-Constitution",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORklvb0J2MmF1MU4waW90amRrNFBFa2tmZW92N0UybFhnVWZVN0RtcFNST1JqeU13MUplTVJXSmFVcTBFQWZCUkRvNWtTNDZKT05YeEFsRWkwWnZjSVloMHM0dnduYnIzRUNrTV9ON0gtTDZRd3JTdURERW5ucnBLUmlFQmFuREZmdGthMw?oc=5",
-      "pubDate": "2026-11-30T10:00:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:00:00 GMT",
-      "category": "Crops",
-      "hours_ago": 1.46
-    },
-    {
-      "title": "Georgia’s new agriculture chief faces questions about her farm, finances",
-      "source": "The Atlanta Journal-Constitution",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUQ0aGJKSTJpdGpGcVRYQS02YUh5c2REZzlHU0wxNk14T2pQam9SelJTUXEzcm5xZ3Bza1k0dDZ3b3NUb3hIWW5yNVNKbGZSek9uVy1xRWFObUgxYms3NTBTancxd3BmV1ZIZWJIMVNuOExwS1ZWZGFfSWRORUVrTGhwWTRSUjl6R0lpREN4VmZOZkROSVY4?oc=5",
-      "pubDate": "2026-11-30T10:00:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:00:00 GMT",
-      "category": "Crops",
-      "hours_ago": 1.46
-    },
-    {
-      "title": "Erick Erickson: Republicans put MAGA purity tests ahead of winning votes",
-      "source": "The Atlanta Journal-Constitution",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTHVOaUJGeDdxSzEzZm1hdmVKMlEzenZSd0dTUW1ueTVyZ08waThMam9URFhJNEJzejNRMmNkbHRZZjVQUVhLVW9QM2lRRUtwZDc2bEZVSzVkS01pQU9wOUtXTGhteWNJWUtsM3JYaUlRQm5VbVhIOFVrdkt2TDNaQWs4Vzl4QTJBWnRwc251Tmt1T0Q0?oc=5",
-      "pubDate": "2026-11-30T10:00:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 10:00:00 GMT",
-      "category": "Crops",
-      "hours_ago": 1.46
-    },
-    {
-      "title": "A farm in the Kandara constituency of Murang’a County with a healthy crop of maize and beans. Most parts of the country have recorded significant rainfall, being the peak of the Oct-Nov-Dec rainy season. Photo: Florence Kinyua/KNA",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTFAwRUZHeDJfR0J2VHE3Rk1VR3EzNFNGT0JfMDg3aW9tMWZtLTVJLWZhMlYxQWR4VXJOeWpHUTB4SU9KQl90MzhWNlAxQld3dVlsaG1GZy1UNEZuNEZvWF9oSTdqcy1LTGtvdWVMODBrdklWYjQtWFJyZnRxLTEzaDNLVGJLdGxmbHVKMEVlSW0zU0U1OXBnZ09HZFlmcmlpREVzaHFPdHZVODNTTDB6UFBHTzhUU25MMDgwZ3BoX01lcGo3Rkg0SDdzdnAwWlZXVnp2aXRnOFkwVkZXZWc?oc=5",
-      "pubDate": "2026-11-30T09:58:52+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 09:58:52 GMT",
-      "category": "AgTech",
-      "hours_ago": 1.48
-    },
-    {
-      "title": "Creating space for urban agriculture",
-      "source": "Nhan Dan Online",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Fd1gyNzRvamxWUFZHb2FEMlNBN2wwTEJDU2d6ZS1ZSS1zdzE1ZENkQW9WNnlxXzBxcFMxXzhEVXRIU1NLaFZiYjlMUGJvNW9ZY0pTYk9tMFAxVWpoN0VsYWctMnVIT3A4cnI0c2FnNlBaM2llVVlwc0V3bXFrSU0?oc=5",
-      "pubDate": "2026-11-30T09:13:34+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 09:13:34 GMT",
-      "category": "Crops",
-      "hours_ago": 2.23
-    },
-    {
-      "title": "Mahindra shows Ethanol Flex Fuel Tractor at Agrovision 2026",
-      "source": "Motorindia",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY25QdGdiZDEwb19Db0pWZlB4bTRMeUFyM3FIT3FkMzlZYldSanlENjU1TWYtRF92NnVYV3FRY2gxLU1zZ0ZXcGI5dlU0X09kZmQydzl6enFDbHBnTWZaRWdnYjhjNDNnRWpTMVVRUVdnTXV0UEpRXzUtLUtFZktOUlVCV3VvRXBHVDdORFQ4bEhxbGxaWmVB?oc=5",
-      "pubDate": "2026-11-30T09:09:32+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 09:09:32 GMT",
-      "category": "AgTech",
-      "hours_ago": 2.3
-    },
-    {
-      "title": "Minnesota Ag Weather Network Reaches Major Milestone",
-      "source": "Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVFTNnZxOGNxVDV3c01LTXA2aTFMTVg0SHgxZExiN2RWSEcyWHQ5LXplQVRHSUwwUUExVmdyTm1TZmZqN0FMQWxPN01jZkp1ME94SE5wZ0JvMG9xcHpPNG5ET1BzRVlPVElhRjlBMERDXzFQemN6WHFPQ0NGQW5td0x3X3BINms0cVprMA?oc=5",
-      "pubDate": "2026-11-30T08:45:18+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:45:18 GMT",
-      "category": "Crops",
-      "hours_ago": 2.7
-    },
-    {
-      "title": "International energy trader BGN enters the global grain and oilseed market",
-      "source": "УкрАгроКонсалт",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQS05cFJMOUo1bmF3QWRIYUV5M1h2LWRwa0lUX3pwTkVsN3RYdlB5d1R1TGt5dF9RZ0ZqOElOR0trYl9nMVgyUGFmMTZZVXdpVWJvTlFDb2JoX3huYjh2OEJXVlJjdVAyeFV6U2JDalA4SWE0MS0zNjFhTVdKeWNZTmFVOGtuWjJRRWl5SGpmMEoxeHB3anVJZ0ZiWmxDTDd0Z3hFd2VhUjdFMHNlNWs0?oc=5",
-      "pubDate": "2026-11-30T08:38:54+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:38:54 GMT",
-      "category": "AgTech",
-      "hours_ago": 2.81
-    },
-    {
-      "title": "Saterbak Wins YF&R Excellence in Agriculture Contest",
-      "source": "Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZk5fS2pLVEp5bVlrUHBEOE9CSnFvbHM3cFRDT3Q1Y0M2a3cyRFNZT285OGNLLWZrd0ZYSEdMZ3A0U2Q0eHU3dS1vMVJXb3JvME9xLXl2MGhkcnBCRjc5NXJjYUFaOEpDNFo1MndmdHZ1Tmw2djRlM0c4REZWeWdBQy1jWkQ3YnVtMDYw?oc=5",
-      "pubDate": "2026-11-30T08:33:24+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:33:24 GMT",
-      "category": "Crops",
-      "hours_ago": 2.9
-    },
-    {
-      "title": "Ag Labor Reform 2026",
-      "source": "AG INFORMATION NETWORK OF THE WEST",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeG1fQ2xLeTgwZGdwdzA1czRqNHJfTERQdElpR0lxTnBqMzRHb2J6RU5RYmVCVVhSTDdQYkpBclEzdmxWQkw3dnlwWVVFSHh6bUdTSE1wZF9Ybk11MjVpYksybm5zRm05N21LY1g0V1VodklTT1M3c3BPSnVWR1VfN3lB?oc=5",
-      "pubDate": "2026-11-30T08:04:16+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:04:16 GMT",
-      "category": "Crops",
-      "hours_ago": 3.39
-    },
-    {
-      "title": "Input costs squeeze farmers; groups push for investigation",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXZRWk43TUl6WmhGUE1aZUo3bUlyVnhXc3ZyN011OE9venNrUXpRYTR1Z09vcjdmdFNBWFFjSlRMWEFKR1pLc1BwUUNZVUIzRHB6WmJobGlPaUFmeHE2VnBQUVJXeTlwdWJzell0a2JlelI3Z3BuRkVrSHEtX0l3QUhXcFdMaVpIdnVEd21lX3lJdV9nbURJZzQzR1d0ekhaNEduTTZOTmlBZW9aOW50SHdB?oc=5",
-      "pubDate": "2026-11-30T08:02:26+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:02:26 GMT",
-      "category": "Crops",
-      "hours_ago": 3.42
-    },
-    {
-      "title": "What’s in store for conservation of the future?",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVWN2d0F0VG5MYWIybm05THljQnlhUTFETFRTWDhtSXFaRFNwYzdRYW45d3NxUGJYcFMyakFsUFhNbVZ5OVRXY1pjV3B0X0o4U2hHbnhoNGxHOFRrTjlSUFhTaHlOS2NJc1VKLWFCQktxaE80bFdzZXF0LTlubDJCUHJHVlQyQUhXaW9pclRiZENpTUt1ZlY0Q2tjODJ0WFZGUVZBNzdleHdOU1Y1?oc=5",
-      "pubDate": "2026-11-30T08:01:51+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:01:51 GMT",
-      "category": "Crops",
-      "hours_ago": 3.43
-    },
-    {
-      "title": "Less Land, Less Labor, Nearly Triple the Output",
-      "source": "AG INFORMATION NETWORK OF THE WEST",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMThoTEhBN1lYcHR0RlkxaWdzdGoxSmdWSGlLODMteExCX2htbUw4cXUxNXAyWVhyem5YN2V3bEZLdjV2ZXJJb2ljN2VJclJWQkx6ajMtRktMc3B4ZkE5UXdVUGNvMklsZm41Z0hPaUJfTlR6Y2pMVmtWWHZZMjBfOWtERGdZV3Q3Zm1Cd0w1UE50Q2JvR1VRSkdqaVJrSmRyRzc5Rk5pcVFzYTFL?oc=5",
-      "pubDate": "2026-11-30T08:00:35+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:00:35 GMT",
-      "category": "Crops",
-      "hours_ago": 3.45
-    },
-    {
-      "title": "An Organic Goal Without a Reliable Yardstick",
-      "source": "AG INFORMATION NETWORK OF THE WEST",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMkZsdExfSlFESXB5c1hIVFo4d0Q0aTAtSkg0OTA4TFVfOHJQOVBQcm9ZOEpRWnVfWW1uRjQ3cGM4ZVhDbHBxUV9maTdZWGtJaGlKSFBRYjJlVmNqekFDWGxrRWJNM2R0dkRGRVhiRVlMU2NPcnlWSi03WGdTMjN2UkdJaWlQakNqWlp4cW5pdnFQdjFPQkJiMlFQb3VYczh6SEE?oc=5",
-      "pubDate": "2026-11-30T08:00:35+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:00:35 GMT",
-      "category": "Crops",
-      "hours_ago": 3.45
-    },
-    {
-      "title": "Near Record Production Expenses and USDA Trade Missions in 2027",
-      "source": "AG INFORMATION NETWORK OF THE WEST",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUVZDNmdYT2licVJKM21rTS1RZzcxM0gtejZ0el85RnB2VTdmdzVVU1N5SkljLUlEcDhOanl6MVRPWnprNmxCb0gtUVFXZE9tWWFPVUlwNHpUU3ZVZVB5TTgwM3JfeGlxbW8xTGc4NkRsaEJ5YjlJWHZiNjV6OUE3SzNtM2VUd3N0MkY1eml3dkVLT01DYVdGYWdEVFphVkRVZ0ZRQ1d2NUxUX0U4bTVhR1labzJ0UmlvV1VSRC1sLW4?oc=5",
-      "pubDate": "2026-11-30T08:00:35+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:00:35 GMT",
-      "category": "Trade",
-      "hours_ago": 3.45
-    },
-    {
-      "title": "Potato crop is down 13 percent",
-      "source": "AG INFORMATION NETWORK OF THE WEST",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNkpXMTN4NUE2aklrQ1RoTU1Wc1cxWTdVdl85RlpkMXp0bmV4ZzJGZVdVdTJoZlJ2b2h4Ums2aEp2WVBqUmpzdW0xQ2c3REpnenJkQmVISWIzbkRqUUl3ZWQ1VGdodDFINmkzeXRrX2c1bWNLc1NiUlJYZkJWNTM4cXp3ektLZ1JY?oc=5",
-      "pubDate": "2026-11-30T08:00:35+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 08:00:35 GMT",
-      "category": "Crops",
-      "hours_ago": 3.45
-    },
-    {
-      "title": "Hutton Researchers To Host Workshop For Young Farmers At Aberdeen Christmas Classic To Share Bluetongue Concerns",
-      "source": "Global Agriculture",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWUJFYUI1Ri05SUR6ZFRTTDNfekIxM0IxTk15RW5hMkxjcGVkeHBPc1Bsel9JZTVUMmtmaWFIY1ZXSUhwQ3VQWDhIU2ZPV2o5cWVGTUtXU1RHb1QzVnN5cWJjN201cG5BZzBCYldQSy1LbEU4MVhmS2dUY2diaFpqU2wwSFNLU0YtWUdwZ2lLekJIa19RWWxrcjFpM2RicWZfdFJMRzZneHRVbm9sNnFnNkQ2Tk9IWlNMX1BYb0U2QldfYzJPMjI0aF9sbnk1dXVtcUNYRGdzNE9BZW9hTGVNOFhOMU1Fc3ZOT25MeUlmTWg3OUVzRUVZcjRMZw?oc=5",
-      "pubDate": "2026-11-30T07:55:39+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 07:55:39 GMT",
-      "category": "Crops",
-      "hours_ago": 3.53
-    },
-    {
-      "title": "From Farm To Packaging: The Approach To A More Sustainable Food System",
-      "source": "infrastructurenews.co.za",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTF84VTNVOW1PVHFGbmxLVTh4dlRMUXMybHFwbC1LZnJ0ZVFFc3dCUG5zOFZEdDl2bDFWYnBseU90QnNOc3J4SDF6UHJ5TTJVOFhuUGVNX0lmVTZwYkJCT1NxcUVQMmpMNHl4ekZ2N0VqOG1KQlZreG1TMlN4MWEtVEUwcm5zWl9iMW82VWpkV2NtTUtwTkJxRnBMamEwd3VqTElPMk5TRFpsN3FkTm52b0tzQ2E?oc=5",
-      "pubDate": "2026-11-30T07:50:15+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 07:50:15 GMT",
-      "category": "AgTech",
-      "hours_ago": 3.62
-    },
-    {
-      "title": "Embracing Change Drives Farm Improvement",
-      "source": "Global Agriculture",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0dPWjVHX0hHRzVyeVV0UmNWUDEtQmhPWmJRa2tTTDB4QmZxZHJ5MUdtY3I4TzFzNENWTXRNUmxDNE5tOElUajFRMjlqR3VqT1RCNDFLTW16MDRvUUJLOXNOaW83X1RObHIxVHFVQnlueWpVNF9xNnVOOVpvcUF4NnNlSWlWVXc1TWhPQ0NUcFNBMUxOWGRvOEZQSQ?oc=5",
-      "pubDate": "2026-11-30T07:46:28+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 07:46:28 GMT",
-      "category": "Crops",
-      "hours_ago": 3.69
-    },
-    {
-      "title": "Kentucky Extension Collaborative Builds Year-Round Support for Military Families",
-      "source": "Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkpXdU56aWlIYzMtZWR4UHM3TXFWNW4xNVl5ZmJ6T2pNallSdzVPMDZEc0tGRTVEMlpDbThiWmRjTkNtUWpSTHRCczF6Z3FFV3NPUVVNdXRKRDVJa0lMTmxiNE9hd3lyNHVpeE1hc1oxUVh3dTBPOURQa29oOGktZ18yNjhqdXFDMFRwaVlURTVKQU1sYndzMVlHM01GdzZRSnZKSHFTaXNydHM3T2hBOEJ3?oc=5",
-      "pubDate": "2026-11-30T07:38:50+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 07:38:50 GMT",
-      "category": "Crops",
-      "hours_ago": 3.81
-    },
-    {
-      "title": "Farmland Demand Expected to Stay Strong",
-      "source": "Southern Farm Network",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOaWF3RC1PbWNUTTVrSHpBOFdKVlh4RVBBdEI3Yi05UW5DVGJLdTMxODZBXzFYb1NOSlZ2Wm8yczhRbDBVN3J3aFQ0a1VZSmY2OFhJeDZaQWIzelFyOXZnTFhLWUNfX3dmTzBEUmNoYTFVSDROSWNGZ0g5RmRsbzZLMFd3?oc=5",
-      "pubDate": "2026-11-30T07:10:04+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 07:10:04 GMT",
+      "title": "State awards $9.3M to 41 Utah businesses to increase rural access to local food supply",
+      "source": "Park Record | Park City, Utah",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMllaQUhaYkVaQ2p4VXZwSHdwNVRWT084b3NNVEczYXhZdTNTbnFSLVFTbExEQWJxUWRKRE80OV96cFhHV1QxNVFveS1zdG9UbUhxazhvSnQ2TGcwSmR3a2poZDl4Q1lzbFZVdUd0c2RJMkM3RUZVd3NJYkFicG96Q0pnVmNWQlh4UnktTUNBOUVIdDRkdVVtSkhiUk1uRGRBUEpwdVdfaVBYdlNzRnZmTXlJZ2xhd3BIa0xVeUNtNWR3QQ?oc=5",
+      "pubDate": "2026-11-30T22:39:28+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:39:28 GMT",
       "category": "Commodity Markets",
+      "hours_ago": 3.16
+    },
+    {
+      "title": "Oxbo Adds Champlain Valley Equipment & Western Iowa Equipment to Manure Application Dealer Network",
+      "source": "Farm Equipment Publication",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQeDBsR2dTSDVTQ0J4ME9FUHloZlN0eFF3UVdyaHBWdW4xdzBLQi1hZ2lQWjMzMjFVXzJLcHc5RGNfYXpWVElnZ3ZvZE9QRTEwLTd5alZUQlFNZER6b0toeUctWnNwS0ttYm52RnhreTlmNFdaeVNsQzE5aXpaYUZ4NDg2dHpGekp1bmRMZjRlYTdKdzVVaHR6V0dsYmtrWjAtY1lpbnRvdDVkZ1BkcEFCX3lWQ0l3QlR6Z2dBS2RHXzJPYWZxYWtKTjdwWktQNF90RTJOVHV3Umh6S3g5RWJB?oc=5",
+      "pubDate": "2026-11-30T22:36:12+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:36:12 GMT",
+      "category": "AgTech",
+      "hours_ago": 3.21
+    },
+    {
+      "title": "Texas Agriculture Commissioner-elect Clayton Tucker meets USDA officials in DC",
+      "source": "Spectrum News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONURndnBEWGplRlRTXzhHZGJsb2FlMV9fdlAxNWxWU1VEVGRFYWpoaDI3YlVjMm0wWFZKWUc4aUNJOTRXRWExTS02M05fanpUMUN4ZDVZQVhDQmdSZDhJQVV0RzY5R3BIVmxtS3llVTFRcUtKZWcxQmpRYVhCZjB1SW5xX3pfTGVTbnFDMmMxdXdWX0VISDBRSXNCcTRHNUVxT2syZ213?oc=5",
+      "pubDate": "2026-11-30T22:30:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:30:00 GMT",
+      "category": "Crops",
+      "hours_ago": 3.32
+    },
+    {
+      "title": "Biochar’s hidden chemistry could help lock more crop carbon in soil",
+      "source": "EurekAlert!",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5waHBiMjFocDZEODNZdk5fSUVVZUVmMWtteldnR05tZlFHejZ5RVlFVUhMbHN0aGFKZm5EVmtwSEdaa19relVyOTFZT3puOW14clk3cDRIaFNMSVEx?oc=5",
+      "pubDate": "2026-11-30T22:21:47+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:21:47 GMT",
+      "category": "Crops",
+      "hours_ago": 3.45
+    },
+    {
+      "title": "Garza leads Washington Farm Bureau’s ‘furthest removed’ chapter",
+      "source": "Capital Press",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbUVMSHdEVlMzMVNpYU9IRmY0azlpUG1oZmJGU1I2R2tHRS1TVjYtWlN5anJnbEpkUmhHZTNhdVNNd0FIZlFnSU1DaGtFNndrbXpFRDdTS3BibWdieE9FZGFRbUpVWm4zS1dnVFVyQ2xUNEdidjR4R284a3BHbzA1d2ZXckZwSFdJY1NtNEpvN0JfTHJkWS1tN01kOElUQQ?oc=5",
+      "pubDate": "2026-11-30T22:10:26+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:10:26 GMT",
+      "category": "Crops",
+      "hours_ago": 3.64
+    },
+    {
+      "title": "USDA extends 2026 ARC and PLC enrollment deadline",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNXFUVnFNM09veUlyQ3N0aVVZa1BtQlBBZzVtbk5PZUZySGt3d0pjNG9pV1ExMkk2WENSX0Voam5xektLLWlqamtvdWNiLTd0ZnRRWU1IaFR4cnhFY2tVWF9meXZxVVJ3WkR6a1ZwUGtBbGRiRHhfbk9BNmRPbk9MVjloVFJBeVAtNXhaQg?oc=5",
+      "pubDate": "2026-11-30T22:08:32+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:08:32 GMT",
+      "category": "Crops",
+      "hours_ago": 3.67
+    },
+    {
+      "title": "Wet weather delays fall anhydrous applications in central Missouri",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa3J4WjljT1FtbWNkZHI2aEJneXJHbi0wZk45Mk50bWdndXpMTzZMeDZIU0Z6NmZHM3RmSTZhZmtMT2ZDY0w3WllLdGs2NnpFX01pbTVvM0JqOGpzM01BZmZCMGhONk8zdXRuaGVtUGdBeXU3Mk9KdWx1QmJOaGZMYnJpekNaelZZM1lka1VoVFNuYXNuaVl1amJBeDFxZzVUOTEw?oc=5",
+      "pubDate": "2026-11-30T22:08:32+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 22:08:32 GMT",
+      "category": "Crops",
+      "hours_ago": 3.67
+    },
+    {
+      "title": "USDA Canola Bids Mixed Across Northern Plains on November 30, 2026 - News and Statistics",
+      "source": "IndexBox",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ0lGMDFTclB6QUxVT0pfRHVLWWZlNlFLa3lwR3pUdUhORlAwRzRZZjdjVndyVE5DNlJ4ME5Rdm1qNl9wV2VZdTRHTm13dktYM1E2enBnV1pKeG13enJZd2hHdlpCMWxkRllRTkZVbHgzaFJhMV96VXBkc2dSTHlsejIxcEU0SzdsOGJ6cllZaE02dw?oc=5",
+      "pubDate": "2026-11-30T21:51:01+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:51:01 GMT",
+      "category": "AgTech",
+      "hours_ago": 3.96
+    },
+    {
+      "title": "Iowa Crop Progress & Condition Report – November 30",
+      "source": "KMCH.com",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONkpPQnN3S0lobFNFUkt1QUVsTzFuMHJVYlc4a19MTEVELTQybEVrZ1VWVW44dmlqSm9VSTF1OTk1Zk5uR0daMG1OMVVkMHNaZHJtVnlFd19aVkxZMEJhODh6Y2h3WjVTNVpVS3ZETWwyX3Btam1Jb2R1ZnJSN0VIT1dB?oc=5",
+      "pubDate": "2026-11-30T21:48:28+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:48:28 GMT",
+      "category": "Crops",
+      "hours_ago": 4.01
+    },
+    {
+      "title": "California Program Works to Expand Farmland Access and Climate-Smart Support",
+      "source": "NBC Palm Springs",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQUmNoUWlnRFd2NzZtQnNNY3ZVblZiVEdOVXVBQ1FaRnFqQWliZDloNHF5YS1GaF9xVGZwRzFBb0Nyb0I0YWRqRkZ2RVVPbjQxbk9kb25lUU1YTUdQLWQwV0NCZ3ZIdno0TUxVcHgzRDBQa3NpaldfU250NnFxTXJUbUU0ajZzUXFLcUVCR0tmU2ktTmx5eEYyREFrM1haU21zcnR3UmpORUdpaHJNWlp0eFZiX216bHJ5ejFkdDZzb3hkcWVmTTVwbEczdDdwcWRn?oc=5",
+      "pubDate": "2026-11-30T21:47:12+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:47:12 GMT",
+      "category": "Crops",
+      "hours_ago": 4.03
+    },
+    {
+      "title": "Final USDA Crop Progress Report Wraps Up 2026 Harvest Season",
+      "source": "Oklahoma Farm Report",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CM1F2SDhscFZ0NVJtSUNnc2ZHaW1lVVRnOG4xWklvenRsWGtlT29ib1F0MnNXNGJnZ2VlQWQ4Zkgwc0ZYTTJMTGUydldsSTNOYVhuREhhVEhPRFU2WWRr?oc=5",
+      "pubDate": "2026-11-30T21:39:59+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:39:59 GMT",
+      "category": "Crops",
+      "hours_ago": 4.15
+    },
+    {
+      "title": "USDA sets Harvest Fuel Relief payment rates for corn and other Title I crops",
+      "source": "High Plains Journal",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVFRIVkJBRlpuM0MyclhyZ1psYzl1QkFQUzBsOVRNRDRKeUZqOEl2MHA0M2l0Qi1HLUNETzdUT2JOSVpMNTBJOUxsdlZsbkVSUkFRM2l4R25kbU1kYWY5WVFUTWoxV1hLOXoyNlBrcloxaHRkWENOWHFPM1RoVzYxMzczVE5mM2FVRjUxa0FPSjF4dWk4cHdUVUdqcEV5dl92WlZoR0pWNA?oc=5",
+      "pubDate": "2026-11-30T21:31:14+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:31:14 GMT",
+      "category": "AgTech",
       "hours_ago": 4.29
     },
     {
-      "title": "IAITC recognizes three 'cream of the crop' volunteers",
-      "source": "FarmWeekNow",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTk1nX2ZkNWhVaW81cENtZXBGX1A2cTZPeUZBWmJVUWZTSkcxZ0FjazBpbEZYVmJ5TWlYXzdZdXQxdHRaOVlWZEdLQ25IblhnWGd6QkFPLWdkRHUtTDdMSGxJV1V1UE5uOFkzeDRlcmE0RW1OTnd0bTFHUFpoaGZzMGJKX3FfOXhfVGsxNFZiVmtDbnZUMWRsdk9mdHBxSHBseGptRHBkYkdmLWpOVlBndFE3aFVaR1FqUEdUSC1hd1F0eGlNVlYxUUJIRF95MEFSeEktclhB?oc=5",
-      "pubDate": "2026-11-30T07:00:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 07:00:00 GMT",
-      "category": "AgTech",
-      "hours_ago": 4.46
-    },
-    {
-      "title": "A glass of wine, a glimpse into China's agricultural progress",
-      "source": "People's Daily Online",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LRjRkcVRFVHNXX2xod0ROUlpHaWNhOGNtS1AxTlVQNGt4Y1ZfZnBiT3lfalhBTmxWOHZ0OE1na1ctV19rQ2x0UkUyMEQ0NGpyU1dWUTRtcVU3aG1qOVdpYmFfcFI?oc=5",
-      "pubDate": "2026-11-30T06:59:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 06:59:00 GMT",
-      "category": "AgTech",
-      "hours_ago": 4.48
-    },
-    {
-      "title": "Residents, visitors invited to dig into South Dade during Farmers Month",
-      "source": "Miami’s Community News",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQV2xJRC1ieExVcVRZRzAzRTNGdmctOG5sTE9OVmJ5ZTBuZExwc0RNR2JzQThnNk0zWDkzcXFnckVkQ1lxWGFKVjgzNndadE1WYnBZZXJoWG0yelBPRV9XUmRPLVptemZBa054ME5vakpFQi1WblpFQ1piUk8zSE5CMEctWjJyaWpKU09sNl9RY29idDlseXJfTnJ0NktkYWRKU3RVY0d2S2FkRHZ5WXdqY21LckE?oc=5",
-      "pubDate": "2026-11-30T06:44:11+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 06:44:11 GMT",
+      "title": "DeKalb to break ground on greenhouse at youth farm",
+      "source": "decaturish.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOC1NcXJFN1NsMUEwTEJJNnphblNSZ016bTlrZU13VTkwLWlfMkl6TjAzUzVpT0wwcWl1VVVnSVNaN0JVdTI1b3J1UExGdXUwZ2s0U3lZamlsTVdWODRELU8tblJIY2Iya3UzTkhqVzN1ck54NWs2TmJzU3BQMkQ2YWpmM00wck9oTWdSc1A0a2w3TlNSTmF3ajJWaXlQZks3ejh4bXF5dVdleVhOSEduTlpJWXNVVVhGSW1mNmxCX0s1bDJ3WFdkd1FZNkpWV0pMWlo4d2Fn?oc=5",
+      "pubDate": "2026-11-30T21:30:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:30:00 GMT",
       "category": "Crops",
-      "hours_ago": 4.72
+      "hours_ago": 4.32
     },
     {
-      "title": "New EU farming policy: One market, varying subsidies?",
-      "source": "EU Perspectives",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOemNhWDBtVkxKLW5HcDFRUGY3d2xjWWc3ZW13U3JNMW5idjdkNUo2ZUhTSmxfcHZJZjRaYVdqTGxtWlYwWVRDSUoxWlh0Um80aWttRmloY08zWVNFZDJnOWI5VGNyNFFEZFExSkRER2ZTOHNkOVp2eXYzZDNqeUFaUXJoTkNheE9USkdfT0R3?oc=5",
-      "pubDate": "2026-11-30T06:29:38+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 06:29:38 GMT",
+      "title": "USDA Announces Harvest Fuel Relief Payment Rates for 20 Eligible Commodities",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeXRaNTBpZkVpallQdUlob2lLNk9wSElZekhHczRpY3JZdXR1cHNBLWVCTUpWbWJBeU1Qc1JuSzJPdElaenpVTVBwcG1saU15YVROWi1kTlZWLVVXNEg3OTdHMnV6VG10YWtFYkJZYW8yaWI4N0ZZMEpTM09rM19fVnZjWnVjYlROS2NiZ0FDZ2hGNDRjRWpvUzVBbTdYMEE?oc=5",
+      "pubDate": "2026-11-30T21:24:16+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:24:16 GMT",
+      "category": "Crops",
+      "hours_ago": 4.41
+    },
+    {
+      "title": "Could a farm bill pass before end of session?",
+      "source": "KSN.com",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTS1ySnNGbWNqQVo2aVowOGs0N3FiQXNITzhHZm1Jc0w1OURsMmJncDltT3p4cnJsQ2VhOS03bTFTOVZld2pQSG5EdUNMVk0zM2s1QmRYUURNUm1qN2FRNklSNHNjTDgzemxxY3NmRGFRS2dNa3R4NmRTbU1WcUNuQ19YZ2VOSi04b0HSAY8BQVVfeXFMT3UzTk1pc1h4c3VKcHdHWlJTNTF6b1l4Mk82Z1diZGo0M1l3OUM5SGM4ZkRDSXFOcG5xWGY2WHZfdDNXSUNwZVZoaW1Zak5GaGRhUHZGNmdFV1d1ekJKY09Dbjg5ZjQ5MUtPX2xneHREaVdJeklRUlVGbjQyellJblpGSWk5bm51aHpFWDJBVmM?oc=5",
+      "pubDate": "2026-11-30T21:20:43+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:20:43 GMT",
+      "category": "Crops",
+      "hours_ago": 4.47
+    },
+    {
+      "title": "Eastern Wisconsin crops perform well despite dry summer",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV3IyclB0dDBqTXBKNjVibVdheE5JWmZoUDIyazZjMS1OcUh4VGpvMzhWTVp0WW9Id1pZSDNJdmozVjM5Sm5zVXNPNHhrMkE3dFd2aWgxZmZFQ2VjM1ltWnlnd1RYZ0thOU5hbmlZZjNhTFdsRnNkT3c0RFdjRVdNTVNxaFZoemFWSXIzcm1PNmdfbkw0?oc=5",
+      "pubDate": "2026-11-30T21:18:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:18:00 GMT",
+      "category": "Crops",
+      "hours_ago": 4.52
+    },
+    {
+      "title": "Indiana harvest season nears completion as farmers reflect on 2026 crop results",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1pCMmFvdjZuR1hwd2J3YUtrM1psNTQ2UkIwaXYzREpBZUFtSDhILXBTckk3MFZPR0dONDhOWU5udTh5REJmZG9lcm5BLThnY3B1eWhNVDRySXZXQkFTLWNUdlRJcVA0c3pXSmhLTTBLeENteTJUMUl4UnZqUXpMMzFBOURUaUFtME5fYkNSVDJSSUtFc2tsZWJ5dWRUcUFXU1NpcWt6MlU4UnRWUl9hZ2RIeHU?oc=5",
+      "pubDate": "2026-11-30T21:12:57+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:12:57 GMT",
+      "category": "Crops",
+      "hours_ago": 4.6
+    },
+    {
+      "title": "Kansas wheat crop off to a strong start ahead of dormancy",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczExeXhqNnVIWnEyejJ3YkQ1Q3FEb2RENXV0VmpzQVVlZmJma1Q0UXdxdE9HaEIzYmZJQ3FvcjRzd1VYN0l4WG4wLXhNV3FQczhvOG1sVlJ6OV9PYTdMTFZRRVkxYkg1dnVlU0c5aUZKWEZPcTdaX004ODdjbVE1V05aRGt0NzRqTnY5NUJrZ3kyQ0d5Q2t3?oc=5",
+      "pubDate": "2026-11-30T21:12:57+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:12:57 GMT",
+      "category": "Crops",
+      "hours_ago": 4.6
+    },
+    {
+      "title": "USDA releases payment amounts for Harvest Relief Fuel Program",
+      "source": "Agweek",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYjlPYzBzMFR1aHFHdnlsUHFHRWdNWEczYzEwSk1lYzVid0NwYUFCNkZNaHpYc3NNSjF2TnpHZU5LaGtGUHBvOGk0RDYyb0RENHFjSkhtaE12YzlyVHYxTHhzMkJhcnAwb09KbXYxdlpweXlvSlhZMW9icUN6SW9jYzZGUXJXQTI4RFpWMGZSaWNyUVhIUy1xZ3RqZkQ?oc=5",
+      "pubDate": "2026-11-30T21:09:30+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:09:30 GMT",
+      "category": "Crops",
+      "hours_ago": 4.66
+    },
+    {
+      "title": "Corn Harvest Reaches 97% in USDA’s Final Crop Progress Report of 2026",
+      "source": "Successful Farming",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWplMHlGTUV5bVplRW9aNnU5TE5SNkVDa2U3VDVPSDhpNEo5bXE2MWdZN25JTndIOWhzWHFPZFJ4VkdzMi1VTm1oQktlTlpoNTRkcmdMcFZIT0tGTTJPQkpfdVNtYXlVYk83SVN4TDNtSGtoOEU1X01VaDRPdW9UTmQ5NlRxQQ?oc=5",
+      "pubDate": "2026-11-30T21:08:51+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:08:51 GMT",
+      "category": "Crops",
+      "hours_ago": 4.67
+    },
+    {
+      "title": "Organic farming proposed as a test case for Europe’s agricultural AI",
+      "source": "Bio Eco Actual",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORnRRSXpteEotSmZJVk10VDZJMW5TaGQxOE9UcTRYa19kSlM3MnpSalpHdTdwODg2ejJDME5lUW1rMjlFTVJNLUFNS3dEVGFvMFp4cFZuRGs3TkxaQkNIU1l4UzlyQ1F6YWg2VkJEWml1ZUxyeG9Yb3NNbUVWRGpsRjQ2bktBXzN1T2xHZHZaT29xR05UdVRjUTkxSnlOemZTWmkzbjFDMDlyNkt0NFRxaw?oc=5",
+      "pubDate": "2026-11-30T21:07:57+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:07:57 GMT",
+      "category": "AgTech",
+      "hours_ago": 4.68
+    },
+    {
+      "title": "Ohio farmer says 2026 yields were below expectations",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX2NKczRIdXBGTHJycDdXcE5xWVdZbENZMUpPQ1B0bWFwcFYyNEt0WElFNU51MkxPNjh5bDZxYnRhRFh3cjNSZ3htdlBfbXhETlZFMWZSNVFHQnJKSVIwVEE2WE52UnljVGdyN0J0S3J3NlMxRUhlSThrdi1GOTN2RjViSXNIOEt0eDU1M3FCUmc?oc=5",
+      "pubDate": "2026-11-30T21:07:55+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 21:07:55 GMT",
+      "category": "Crops",
+      "hours_ago": 4.68
+    },
+    {
+      "title": "The dream of farming is alive and well in New Hampshire — but it’s still a tough row to hoe",
+      "source": "New Hampshire Public Radio",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjJUS1B2RWR0RUtmMTZhbDJvNzJoelUxdkVhV1lzb2xZbVhjSzJ4YkdkU2xrVXo1MS1Qc3RpaGdiZ0dJVThtR0Uyb0lFMmlmSVQ1RUR0cTU1ZzdqN19EVkhLeXd2Z3plUUJfRl9lTGY4Nl9LMURtTkh2dE5UeE55VXZfWmtIcGtsRHNTVg?oc=5",
+      "pubDate": "2026-11-30T20:59:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:59:00 GMT",
+      "category": "Crops",
+      "hours_ago": 4.83
+    },
+    {
+      "title": "NC Trend: Ag industry leaders promote closer ties between producers, researchers.",
+      "source": "Business North Carolina",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPeU01c1Bwc3Zjc0x5TkdrMUZIMXJPQl9oTnRLNVJrZThoa2R6elpidXdqc3VDNUs3WmVHa1NBNDhQa1NKTUxQS3FVanlhdU5RdTg5RlI3enFrXzQ1ZkNSNnBRSW9MZmI5TTZCVnhjanQyTUJlLVA0aU92dHZNRE5WaTVsaWxPVzBQOU9HVzZaVzRrTFlfTEFGNmtKSV9aSHZOOEcwRjM0X2FjbzUzZUFRVnpJRm9kTTFRYTBNRnpsSWxWZF9acmxB?oc=5",
+      "pubDate": "2026-11-30T20:58:17+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:58:17 GMT",
+      "category": "Crops",
+      "hours_ago": 4.84
+    },
+    {
+      "title": "Grains Give Up Early Gains to Finish Lower While Livestock Trade Mixed | Monday, Nov. 30, 2026",
+      "source": "Successful Farming",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcm5WUnp1bHE3dklpSVJiUTJjV1phU2lPREpPczVwanVQMDZNUEhQYWxGekRLdEQtai03WGhtRXhSX2pYQlJkdmtuYXUyMHo1SWFtdVlJd1A2QUx2Wk1hTWFWYkZ4OUtKRmNBNXFWZ19rNkk1ZnJxdHV6LXpzMkVaTVhBRXFnODdNX0lEcDVxTjZ0VTBVUW5IRzIxbWRFc2FBYUZKT2w1M3Z4dW1KNVRjaG80TW9HanQ3eE83eGczVzNqN0YxcG9ISg?oc=5",
+      "pubDate": "2026-11-30T20:47:13+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:47:13 GMT",
+      "category": "AgTech",
+      "hours_ago": 5.03
+    },
+    {
+      "title": "First Statewide Organic Agriculture Strategy in Development for Farmers",
+      "source": "Madison's Country Q106",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3BFSjN3aTNQVlZwR3k4NTRvbmxWenMwRUdQLTFaQTRrZGxQWEtMWkhHaGdwYmRUbk9jY2pyVU1pTkFyRmFid21VX1B5UGtzdWQ2ZGtTSTRubDVMYTNvQVJFazdrZWQyaDhnellJeHBRRDlqeFNvU042WFBLdmgzUjZOVFpkaFpNTlFJdmhZUW1uZDdFODlCT2s4MzJUa3FNOHZ3eHRlcw?oc=5",
+      "pubDate": "2026-11-30T20:44:36+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:44:36 GMT",
+      "category": "Crops",
+      "hours_ago": 5.07
+    },
+    {
+      "title": "Ontario Agriculture Celebrated at 2026 Harvest Gala",
+      "source": "Farms.com",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0VZYzBWOVI4RE1UU1ZaTnJLZzlYYUxseHlWNkFhU1o2TVMyRkUwWDAzMXdoVjA2MzlWME9YTmE1dlBvc3FnQ295TDRFc3pKZEo4aU02LUI3UGctLWF3Ylc0SEc3X09qNGJ6dDJoTnlJQURhWm44THkyX25ybk1HYTl1YkRCbnNLVzVhdlBaVjh5ajNxSmFYQTlIa1JTai1u?oc=5",
+      "pubDate": "2026-11-30T20:36:24+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:36:24 GMT",
+      "category": "AgTech",
+      "hours_ago": 5.21
+    },
+    {
+      "title": "[Video] Catching Up with Case IH Precision Manager Josh Moore",
+      "source": "No-Till Farmer",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQQTVFb2dGSzNLbW1Mb3h1LXhMZ0ZMdDVXRlNTSzJOaXo4ZEI1Z2VfWXdlcDJ5OVQ0ajNxbjdkYUhNSUlxNjVuLWt6WTN6VFIwUVFJODEwSnMxRXpsR2ZGZkFXa0Z0OGh2Z1RLaF9za0x1c3pwUnpvX3B4cURrOUxNZEhlSjRCa2ZxeVF2ZGIwMXlqNVNjMXV1cldVZUNuZV9aek9vSThFYw?oc=5",
+      "pubDate": "2026-11-30T20:23:06+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:23:06 GMT",
+      "category": "Crops",
+      "hours_ago": 5.43
+    },
+    {
+      "title": "Navigating crop disease challenges",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpNWhwdVpfbGFuTTIteTBiRWVORjg0VlhhYU1vWnFicmsydUtUTW9ETEE0Mktxb3Y4bGM0LTBJRElRdXJhWmFsdHAtQ0ZBTHNmVVBPQ2xzbHl6Q0xqb0M4LWlCMzRocWVlaVVUM2FtTDJoakxpVHRKXw?oc=5",
+      "pubDate": "2026-11-30T20:22:31+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:22:31 GMT",
+      "category": "Crops",
+      "hours_ago": 5.44
+    },
+    {
+      "title": "Arlan Suderman Reflects on a 45-Plus-Year Career in Agriculture, Markets and Service to Farmers",
+      "source": "American Ag Network",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcU9FWC1IcWVhVGluT0FZSWxaakN1c3hmWlpJREZwZGVpNmtDNXNHa1VuMVpVNGVnVFFwQjJNMC1PTFkzWDRCeWx2Zkt3cmRXa1piWkw5X2xscmhQSkhhNko0bkdIUjAyd2E1Y0xyZ3lGekdwOFltc2hyY0xIcUNSY1BjOEkzcjJWRm9mb2FVbDdQNDg1UVV5OW9LS29EazhzMGo4MUlxbmlXT0hzWFhQY2oyb3VGQnFCRjZxS0lSLVBvQmtaV3NZOFpSbGlMZFRlY1J3NDJUVQ?oc=5",
+      "pubDate": "2026-11-30T20:17:06+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 20:17:06 GMT",
       "category": "Commodity Markets",
-      "hours_ago": 4.97
+      "hours_ago": 5.53
     },
     {
-      "title": "Peter Ivey | When bad roads threaten food security",
-      "source": "Jamaica Gleaner",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNOGxIREhJbVBMcTZjaFF4VmdqSFFhWWd4WnN5a0ZtXzBJbU1VQTI0QkdOQkZyb3VFNmZlRVMtVHBQR3lxS3RIVUxNODFSbE1HU0VwbDJVb0NDNm84by1pbEp0SHdiWG1SZW5tN1R1OXowMGE5eTlaU2k2ckFQcm9ESkVBZ0VNUFduTGpDYXluY2l6UHNXT2xqbklMNE1nWHY1Z1FKUGFR?oc=5",
-      "pubDate": "2026-11-30T06:06:35+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 06:06:35 GMT",
+      "title": "Stable Credit Quality",
+      "source": "Red River Farm Network",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9raXg2SnYxTE9FWXBFOHNvbWRQMHdrQkpsbEZVeGVNamFjSV9BUXdiZ29POTZyWkFvQnRZQThqOGpHQkxMQkFHWlNSOV8zZ0dFdDFOMXFpME1QdFpmTEhzMjVRUnU?oc=5",
+      "pubDate": "2026-11-30T19:56:25+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:56:25 GMT",
+      "category": "Crops",
+      "hours_ago": 5.87
+    },
+    {
+      "title": "Public comments on AFIDA changes due Dec. 28",
+      "source": "Feedstuffs",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOXh4VjVlenh0SDdUR2hlYWprb0Q4Q3FQWlRTY0ZoUUVOUVIxOHBlY0lkbmRkMGpsLXBCdk9TYXZXNm5XTnk2cHZsY0dSc252NE1WOS1Ua0RWdHpaLU1famlkem9tN2p4R1RiOVRKOXo2bUZNZXctREJLbk5sZHpOdFlPZw?oc=5",
+      "pubDate": "2026-11-30T19:53:31+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:53:31 GMT",
+      "category": "Crops",
+      "hours_ago": 5.92
+    },
+    {
+      "title": "Lodi farm family honors Leopold’s legacy",
+      "source": "hngnews.com",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNU2VTdjA3eWUzandLdThBZHFacXFac3RvMnVwdERENDgxMDZQUF85eHlGU0w3TWVtaU94elNsMmt5UFhLRWROVk5vdzVsYXRqZEtjNENXNzdGdWdQYlJpUVBsaVZLU2xrS1JOWkZsdGkwMHJSR3JzZHR1SlNzOEtMSUZtMjRrY0tQY1JrN3JjalFaRnpjZGgxS3ltOHl6YTdGTlcyZWo1QnF3NlB6UTk5YzZlNm5Sb3JPTDg2Q1I2OEMtek5NV0E0SzNwN2dBaXg2VThTVUFoMXZ6Um8?oc=5",
+      "pubDate": "2026-11-30T19:53:11+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:53:11 GMT",
+      "category": "Crops",
+      "hours_ago": 5.93
+    },
+    {
+      "title": "USDA Fuel Relief: How Much Will Farmers Receive and Will It Be Enough for 2027?",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUdVWjdQNU5DQnppS09zOUdYdVdFbmxFeHhSa3pVQU1saHhOMVk0UGI4bkdLUG1zTmxSY2laUzk2OVFFWGgyNXR4WWVzMW9OTXlLMDg2dnMtWDNERTd1d0lqdm10dUZPMy1CaDRRTlMwUUY5dUJxb1hKbG9LR0FPS0d3dmtnUQ?oc=5",
+      "pubDate": "2026-11-30T19:50:56+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:50:56 GMT",
+      "category": "Crops",
+      "hours_ago": 5.97
+    },
+    {
+      "title": "Brantwood Farms to host tractor parade for charity",
+      "source": "Penticton Herald",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOS0pFTVRMSzFRUktSd1hUMnV4cEtrOV9TZm1WYVJ2UEJfYjZSZElXREsyTlJic29YWWhILU90OHdoNW1sRjJtNnQtcDRjQ1QxWnBkRDc4bERhYlh5VURpYmxnQ0ZldGR4QUI0YWstSWZKMmo4MWVkR0dqMDRsQTRQYWVFd0t0cGRzZXlKVjBrRG5tMWtxOEE?oc=5",
+      "pubDate": "2026-11-30T19:50:51+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:50:51 GMT",
       "category": "AgTech",
-      "hours_ago": 5.35
+      "hours_ago": 5.97
     },
     {
-      "title": "Drought Threatens Nearly 4.7 Million People in Eight Afghan Provinces, Red Cross Says",
-      "source": "thekabultribune.com",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9TdEx6aHhLVWE2NDd3ZENvRi1hbHRLWHJyQUlNY01nV21iWGJUOWw5TjBJUlFnaDFJUEJETDlpX3gwbzZDYVZRLXZUWjh4SDg?oc=5",
-      "pubDate": "2026-11-30T05:57:10+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 05:57:10 GMT",
+      "title": "Harvest Fuel Relief: An Estimated $2.5 Billion for Title I Crops",
+      "source": "American Farm Bureau Federation",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFcxNE81RlpleVhrZG1Lc3BHOFBCaXBsS2ZodXJKb2ZjaGptT2ZsQWdGNGtsSEIyZ285b3JJRkhqNFdxZ1FTOTBzY2lfandSSGZkSV9XUVhlRjlQNklNTTZaVGRyV1ZHNGZyazFVQ1YxanNFN1N4cU55bXVpRFBxUWc3R2dnMm14dDhCcjhLNFJDNW9iSjlITEFWMA?oc=5",
+      "pubDate": "2026-11-30T19:48:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:48:00 GMT",
       "category": "Crops",
-      "hours_ago": 5.51
+      "hours_ago": 6.02
     },
     {
-      "title": "The impact of general temperatures and extreme temperatures on the food security of various provinces in China",
-      "source": "Nature",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBzV3l6eVRncUVCR1Z5S2tDeWh6WTQzTUtTc1VXVklXeDJlSEdjZnpyNWdySFRWckZxY01yM0w5UXVxaEdJZi00T0Rsc2tvZmVHS3ZvQVVlYl80QzZMMTNr?oc=5",
-      "pubDate": "2026-11-30T05:05:12+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 05:05:12 GMT",
+      "title": "USDA's Final Crop Progress Report to Focus on Corn Harvest and Winter Wheat",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSFZpd2ZHLVFzUlhJSEFoTU9FcXMyaVlJNmFMcUd5R3N5bDRqbktNRXZOVHUwRHhrMjlCcFV5TkVGNGN2dXMwZDBBUC1WZ2NBdHpMdF9tc2tFcWNZTERMMFRSTkJFNGRnbF81UlNGeHZWUGRKUzBUWDJZUGh3RW9MQlRzTFBRQVNhYWdFNS1nZjJVVjE4TnNVWGVIRTV3R3hrMHp3TVo2blBmUXlHd3pEVQ?oc=5",
+      "pubDate": "2026-11-30T19:45:55+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:45:55 GMT",
       "category": "Crops",
-      "hours_ago": 6.37
+      "hours_ago": 6.05
     },
     {
-      "title": "WATCH | Cattle farmer Thobeka Tebe asks Minister Aucamp to intervene on live exports to China and LITS-SA traceability",
-      "source": "African Farming",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDd2ZEZ6YnZ5MjVFWm95Y2EzZDdCdmZ4aHJXSjdGUndjNmFKSjNyWndtblM4enZRYnNuN1NhYkpiS1NZaXA3d0E5cno2U1VxWklRZmNoLU9aY1lDVEhXdjVIdWRZRXQzdnB3akRqMGpUSFhxV1ZvU1RNXzREaDljbUZhWi14NkFXcGNRQmVQMUdzaTVjT1lzWnY0bXB6YWp1TUdZZDVwZTdkNGFTOE9fMnhqU3pDOS1zbUIxQ1FuNEF1WXhtUHRmb25RVQ?oc=5",
-      "pubDate": "2026-11-30T05:00:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 05:00:00 GMT",
-      "category": "Trade",
-      "hours_ago": 6.46
-    },
-    {
-      "title": "St Andrew’s Day holds special meaning for Bulgaria’s grain growers",
-      "source": "БНР Новини",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOTQxZ0ZZSGVKUEVEbTU4WWw1NTFla3Zid2xWVEFFYzJwMmdJT2JLTWdYM093NGU0VElQTFhHOUNxcGxUX2FpTzZOYV9fOW81NVRzWjFNSjViY3JqemxldGhKQzlfekQzLVN4ZjVhcTY5ZFZtX21nVzBRZWVDYnhldVVQM0VMODJtSGluUGkwcWlqdkRyT0FJNFRGSnpTWjQ?oc=5",
-      "pubDate": "2026-11-30T04:48:12+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 04:48:12 GMT",
+      "title": "Farm Credit East offers scholarships for agricultural educators",
+      "source": "TheDailyNewsOnline.com",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSktJa1hnS0k3X1Z0bzU5TE1FX2tQNU1wS0o2VUVUR09qcURaLVNoWWM5SUxXZ1l0QTJxTjJ5cTFDRkxTU3BNWVlFNl9YNHAyT0g5UUdjOWlwOThMWGxuS09GdU13ZkVPSHh5N2FZMGpPb01fcXI0TmFUaWQwdlJDbV9EX2tlZ3l3M2JEOF9DaHNlaU5sOHNiby0yaHlHVDRtMC1ZLUFIOW94bGhKY0wycUtVeFNjSWtHV29XVk83SkNXbDNnM2l0d0hJdUExUlI4YlRzRjJFTVFHc2pmRk5aaHVBLUpxREFJ?oc=5",
+      "pubDate": "2026-11-30T19:42:19+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:42:19 GMT",
       "category": "AgTech",
-      "hours_ago": 6.66
+      "hours_ago": 6.11
     },
     {
-      "title": "Farm bill talks continue in Washington as Arkansas farmers feel strain of fuel costs, stagnant crop prices",
-      "source": "The Arkansas Democrat-Gazette",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVkNEREpsNXMzZVpPYk94d0wteDBRTWk5VURET2RYVDlDUm9qdlRDQUNmbVoyb0trRU9hN0tUTVk1ZjRCXzY5WUpCRk9fU1MxN2FPZzluVXNGOEtTTVpRQThIV2dQa1RTRUxYR1BTaHVLUEpzVmlTaUdTTzRaeDh6QTBHcFZWdGROcDZ1bEExTHdKdTVWUXFCTGhLQ3JjYmxaaFE?oc=5",
-      "pubDate": "2026-11-30T04:00:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 04:00:00 GMT",
+      "title": "US farmers won't receive fuel aid until 2027, says farm agency",
+      "source": "Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSE1HekgwbElnMEF6a09kWnJacFloLWp6VDVlSjhUQnI1ckljcHpnbUlQanFhbGxJUXZCMFZnbVpwcXBhSjhRREpYX0U0dGhsbXhDSWpDdGtzemhoZ3p1a1VCY2RNTzVtcFRjWWtPdkdjLXVGLVVMWC0zZ1ZwZHpzbWhDazdpVWZDVHV2MEhlX1pqYTlQYTdRQ0I0d0dYbl9Dd29RMW1XTThqUHplMXRtOHZR?oc=5",
+      "pubDate": "2026-11-30T19:32:23+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 19:32:23 GMT",
       "category": "AgTech",
-      "hours_ago": 7.46
+      "hours_ago": 6.28
     },
     {
-      "title": "Tara Climate Foundation commits US$15 million to support Asia’s farmers in harnessing solar power for productivity, resilience",
-      "source": "Eco-Business",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOWkRnblQ0LVVTc0JwaVg2LW05TEtCY1o0VmpJMGR0VzhDR05ZYm56eExOVDMwTHNDa0VlNkpxYnYxSzZ4LTJBbC1uMkdLaWFuV09aOXM1dWRubzBhbVlpUDNnbVZxeE5uSDAybG4yQTJiRUVmQXFoWmQtdG5ONGk0Z3BBTVBjTGctbjRSc3ZSTktId0g2eTYxallLa3BaMlpCUWNYOWdOWFpnaHdPY2lJVklERF9hd2ktbGtyc3ZBa0lFZ0Zsb2VONTJuRm1XWmFEWEwwZ2tuYnYySWFUMVlJZ01CSy1PNVNnbEVkaUJzN1ZwNVJTeGFjOTF6ZEs?oc=5",
-      "pubDate": "2026-11-30T03:51:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 03:51:00 GMT",
-      "category": "Crops",
-      "hours_ago": 7.61
+      "title": "Yanmar Signs MOU with CP Group, CP AXTRA and CHIA TAI for Strategic Partnership to Build an Integrated Food Value Chain in Thailand",
+      "source": "Mynewsdesk",
+      "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNdWMyUktSVEI2bmpjZ1hXMDBRaEtZSEZocVUwbk41UmVINnVmYkpZanRWY2NKaHNYZFBDN19fSWFleXVUU0xvcmVQR3F0dG1DUHV1c0tpREJndGFLcklUcE1QbmZLWGxhQXBqalVwTWdOWDFDblRwWUxwZmw1ZUNXcnI1VE1jaGxEeXNxN2cxekFrWkNmRVd5bEFvUXJCTm1qbmdOODJ0ZE0td3JMY29IcDhyT1JabkFoR0pMN0JMa3R6UnBBYVpLRmRtTzZKdHZHYk5LbXk1a1QzV09GVDQzX2ZJSFJwQUoycVJ4WkdYYmxWWlIxdEN6dGVPOFJ0UXJiTkREME5JOGlBVlQwM19DNXFGRzBRQzlVaFA2V1BnYm5vLU5STV9WSFZNZC1XdHdBV3hBZHBLUTVqSmlTa1FHOTVVWGNhMks3Mkpob3RiTGk2WWFXU2NNZTZ1cTEyZjV3cjE4TmNNV1Ztc05oMFoybWE2T2UxZlU?oc=5",
+      "pubDate": "2026-11-30T18:57:42+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:57:42 GMT",
+      "category": "AgTech",
+      "hours_ago": 6.85
     },
     {
-      "title": "USDA Reminds Indiana Farmers of Upcoming Crop Acreage Reporting Deadlines",
-      "source": "Hoosier Ag Today",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR19qZWgwRlhoLTBVSWdydkszN21odWtVTHlFdmo3V1M2QTlBWFo5S3p4UEZ6TjVFRzNoQ2xKYTNTaVBkckZ0WGoyamJxYUNTdmhZTmlOSllxeGtwU3ZGS0dyNHF3WmJOVUEyQU5SZEs0NjhkLWp3bHBUVXVBcE9ycmVVYlByUk11VGQ2c2gydnFfRGQ4RjdOSkllSUdOQjJ0SVBxa0ZFTUphUldBdG5ZMFJvM3Exd1E?oc=5",
-      "pubDate": "2026-11-30T03:25:57+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 03:25:57 GMT",
-      "category": "Crops",
-      "hours_ago": 8.03
+      "title": "Winter Shop Season Is the Cheapest Time to Catch a Failing Hydrostatic Drive Pump",
+      "source": "Morning Ag Clips",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdG44djZESVJIOHVFOHBPVUFjQ0Vnc285SVpNQnpkUGtvNi1xT0JWU19uWWpIblJpZHQwTldYTlVfNG5Qbkl3TWlIVGk2VnRjYUZoWDZid3V4d2cxczdzSTZ6V1o0VEJId2hUeVFJOUFHcTl4bHNkQWhMVGRfOVUzQWdoTFJ4NWRINW9fVFhNT2FWUmpJajE3R3R6UFRoa0wxTXhqbkJ4c2JjcjVPRDMwaDRlNA?oc=5",
+      "pubDate": "2026-11-30T18:57:05+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:57:05 GMT",
+      "category": "AgTech",
+      "hours_ago": 6.86
     },
     {
-      "title": "Tara Climate Foundation commits $15m to farm solar projects in Asia",
-      "source": "DealStreetAsia",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNc1F0Zlg1cS1DT1QzN3ExU2MzczlMNkFXZGZOeDdHbVZHWjFiWURTUFU4U1lXVzhIQXpOQWg0b09wMjV0MnM1Z1h4R2RIWW9QaVVVaG5hNG5IM3l0eEhCVG1TVmd3X2l6cm5OUnpTM1FwOW1yaDlGNWRGQjV3RE5pMW5MVW9pS21falBXMUpBMkVvS29xRVBrRlFTdXZmTnNLWENpeW91WDJxZndqN0lIYklR?oc=5",
-      "pubDate": "2026-11-30T03:02:58+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 03:02:58 GMT",
+      "title": "From Harvest Fuel Relief to Farm Bill Gridlock: Dr. Bart Fischer Breaks Down the Reality Facing American Growers",
+      "source": "Oklahoma Farm Report",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBsZ2JCbnYtTGx0VUNZemZsMDkzOXlvODRqdzlQS3lNZnRyd0hBbXZjN1NNcUxpVjlqcUtETmdfcE5feFVYaFp1Y1dEN1ctR0d5NFdOUmRJQWRWcF9NbTQ4?oc=5",
+      "pubDate": "2026-11-30T18:51:08+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:51:08 GMT",
       "category": "Crops",
-      "hours_ago": 8.41
+      "hours_ago": 6.96
     },
     {
-      "title": "Kansas farmer weighs ROI before trusting new technology",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVdtOUJ2Y3NXOEoyZ2NGUmhsRWVMQVI5YU90RFV4MUxLZVdTUV9sdWxWamZDTDhDTkFVYkNTWUctNEtHLUQ4MGNDMUIxaEtGTDVpajBBMDl2VTU3cGxuTEg0RFFLZW9ScmFNOTJydUZFXzBCZTRVTlU2SHh3RWdMTEtPMnZoQXY2Z2k4NmZqUnNoYXRnNmZrNXBaSQ?oc=5",
-      "pubDate": "2026-11-30T02:56:17+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 02:56:17 GMT",
+      "title": "Ukraine considers grain exports through Belarus to the Baltics",
+      "source": "Прямий",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWh6SW5WRENOQmxPSG1Ycm53NHE5TmE5endPQWNHb2dxVjQxdVNVVzNjVjhvZVRNOGNNTHRMS1p3U3JrQkxRcGN1d1NmUzdiSl9KSW1QX2JyOUhTT19FZUtVT1JibHhrOWZWZERiSkNPWl93ZUlrZFpBUW1KcFlPSUl1U3RiZENqZEtneFVrVGRiLTNvRmM2LQ?oc=5",
+      "pubDate": "2026-11-30T18:40:50+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:40:50 GMT",
+      "category": "AgTech",
+      "hours_ago": 7.13
+    },
+    {
+      "title": "Latest war news. Russian air strikes on energy facilities in six Ukrainian regions",
+      "source": "Il Sole 24 ORE",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOY2JmNEp0dTlwY3hLc1NHSm9iYWN1bElUSDMyR3Z2MzRoOFlBQ1oybmVTbHJFbkxXVFRQYklNbGs3b0RTMGlaUUxXcWk0anNvdm9GUWM3ajRqNHdMb3hFMEdZeUpvbUZiOTNvN3I5bkQ5MEg3Ym5ISFdwdDZHdFJaLUMxdTQyQzFhQWRHc0g2VHlRSGZ2UDFPWlZ4MA?oc=5",
+      "pubDate": "2026-11-30T18:25:38+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:25:38 GMT",
+      "category": "AgTech",
+      "hours_ago": 7.39
+    },
+    {
+      "title": "Recreational Land Offers New Opportunities for Farmers",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbmNhbHZNaThGUlhNc2dRc3Z4Q0k1bnA2cUJMY2ZRMll0elIwdWJyMjh1cHZpdlh1QmRjU1VtM3cyUHpQdm5BNEZ2N3gta3l1RW13YnVDU1k3NXR6cC0wU2VZMWdMRURvQTROOVZjZUJLczhINlREMUMxN3B0REV2UkN3?oc=5",
+      "pubDate": "2026-11-30T18:23:26+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:23:26 GMT",
       "category": "Crops",
-      "hours_ago": 8.52
+      "hours_ago": 7.42
+    },
+    {
+      "title": "Texas A&M Researchers Test Faster Sterilization Method for New World Screwworm",
+      "source": "AgNet West",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90ZlVycWprTjhIdG5NQkI2OXM0VGRza2ViSjlmX1BodzJaYlNfeVNsUmxjTXhubmxvRlpTUGZIYXZfXzAxSWdvQzFtd1RCSkV4b3dPZmp0emJqWFpQaFdCOTVRelZFRWlvc2hlMA?oc=5",
+      "pubDate": "2026-11-30T18:08:21+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:08:21 GMT",
+      "category": "Crops",
+      "hours_ago": 7.68
+    },
+    {
+      "title": "Red Tractor campaign looks to tackle British food label confusion",
+      "source": "Farmers Guardian",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUtWTE1QT2RmVUpLUWYySThoWDk5ck1RWXJzbVY3ajBncWlqNGdnTmZGR3dCRWE0WWxLN2IxLWk3UjlmYWFwbXNRZk80cmFxb21zbG43WWxTU2RTSldnUkJkb25FSlFoZ1JUSTkyTnlncnVmRVJCaGRjVzRQYk1aU3ppaDY4aWtycnM5WDhiVEstLXFoR3Nnd0JiVVVRWVZoTV9ZNnZwS2FKc28?oc=5",
+      "pubDate": "2026-11-30T18:06:06+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:06:06 GMT",
+      "category": "AgTech",
+      "hours_ago": 7.71
+    },
+    {
+      "title": "AgRevolution opens new agricultural equipment dealership in Lexington",
+      "source": "The Lane Report",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEJmaDdTUThfZVhodzIxYmpLb2hCUHdJcHVWUzU4UGEzX0twSmI5dUJvTXZMejR2Yk9rVGhFRFpnOUJPQzBqTGV0REwxSnVwb2tyUWVwS0NrZEFaQmJ1NnhWdTh5S3FwOWIyWGFFUGJhYzYzMDM5U0I4ZzZoS1dsWlhURTRXcUhBQzRBLTlndTBrbW5vMG9n?oc=5",
+      "pubDate": "2026-11-30T18:04:53+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 18:04:53 GMT",
+      "category": "Crops",
+      "hours_ago": 7.73
+    },
+    {
+      "title": "Seed industry wants farm bill completed before Congress adjourns",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmVFVDlVZFoyVWNjT0J5RFNFaVU3OU5DVGs4dWZUU3FBQlBSV29MeEJlVzlQNHRxdkxONzhqY0VGRTZYVkJGZWtQMmFSRHFXYVV6djNFMDU5S0JYVk81VjBhYnMyRmZmaWhLMll3U2ljZFMxa3VtMzMxUzRuQ01vNXVPZE9FcW1SblR2ZVVyTFFucEczTDlNcG95LTJjWTBo?oc=5",
+      "pubDate": "2026-11-30T17:49:04+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:49:04 GMT",
+      "category": "Crops",
+      "hours_ago": 8.0
+    },
+    {
+      "title": "Ukraine is considering transporting grain by rail via Belarus to ports in Baltic states, - Reuters",
+      "source": "Цензор.НЕТ",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRjFuMlR5MXEzeHNIanNKQTNCVThmS2tqQngwX1V5b21CM1NvNEg4bUJvUmVqWjRxcFA5SVJBdm5vRHFlSjF5NEdPTWZYT0E2cG5vb2N5T01La3kwZnluTXJza0ZnQmQ2bXh5WEh0SWVnR2VQMnYwYVZELUxKcklHOG5oeE42dWstcWJSV045c1loM1I0b2pUVzNNNm0yQThaN0xnZllPbXc1OG1yVWZfTDZnSnJibVViQWtFV3VmZXZvdHQ1bnNKbVB3?oc=5",
+      "pubDate": "2026-11-30T17:40:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:40:00 GMT",
+      "category": "AgTech",
+      "hours_ago": 8.15
+    },
+    {
+      "title": "CSU Faculty Authors: Jessie Luna confronts agricultural modernization in Africa through the lens of racial capitalism",
+      "source": "Colorado State University",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUE12UE1DYzl6bDVVc2dCV2FvX05wdkZUby1GeWZPYm0xUTUxUGNQaG84TkdERGVsa3dWLXNrbHVPNHdVUTdGYVl5WnRuemhXdkRnTUtzRHg0alFZUFdKQmhocG1wWmh0TnhJbC1IeXFxNGxFRWRvMEJjVElodWRVOWNMOE9ISkM2X0tpQlBpM21Qdw?oc=5",
+      "pubDate": "2026-11-30T17:36:42+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:36:42 GMT",
+      "category": "Crops",
+      "hours_ago": 8.2
     },
     {
       "title": "Farm bankruptcies signal deepening financial crisis in agriculture",
-      "source": "Public News Service",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeWJSTFA0Q3dIaGhRNXBZVUVOX29yNXJkQjgwQVAwNkxqdUxmdHAxVkxEOEMtLTIzUm9acmFpV044aFpOejIycENBaW1FbHpqUUhyLUdVXzVkNl96cXlydGlYQVVPdHhtaVlKbkxvV204MjF4bjlHQUcwNlp5OElJWEtGTjMxUUtqMGdCRExscThGcWppTkxvSHJHay1SSldrdWpoS2F1Qy1YV2dNenV0TG9KaU5BX2E1M2tMbDlxdnlqR0lxVHVFODlQdU5paUg4a0lJaFNWaWZWZk0?oc=5",
-      "pubDate": "2026-11-30T02:49:17+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 02:49:17 GMT",
+      "source": "Civic Media",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDRaMllBN1RmcldlaXFIbXpVWl8zOEpQVE9KaDNSMkxwYVpPdnZEX3F2c19la2U0czFhTW9BeGlrTlI5UGYxRnlmUHA0eXNfa29JUWZXM1JEQ1Fyd0hNcnA1Qk1BMkZIZVc5d0M5ZlRNNXlPcW1hLTNYWHVNSk80X1N0b1gwZ0k2UzZCN0YxMW0yYnlVd2wxaXJ0T2E5ODNLMDZTc3U3VQ?oc=5",
+      "pubDate": "2026-11-30T17:36:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:36:00 GMT",
       "category": "Crops",
-      "hours_ago": 8.64
+      "hours_ago": 8.22
     },
     {
-      "title": "El Niño 2026: What NOAA's Winter Forecast Means for US Farmers",
-      "source": "AgroLatam",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObXg4dTcyT0haZ0FhQjVCRGsyb1JTLVhSNklZWmlaOGhOZUg1emVKa1ZER0R1U29QUVJZUTMtblV0akNjZUZWeWFRS2hnYW1YMm85dTZSc1BLcXQ3bWh3aUlkVnYzZ1lKU3RLYWtRc1pRczhzUXpfcVp3TUVBZ3plWGxESVFGUDVIdS1Hdno3S0pxX1dPY2EtVmVlWkFLbU9xaVlaSVJTNA?oc=5",
-      "pubDate": "2026-11-30T02:03:16+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 02:03:16 GMT",
+      "title": "Ukraine considers grain transit through Belarus to Baltic ports - Reuters",
+      "source": "RBC-Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd01hMXE2eEp6MHpYVE52UUx5dFo0TFhxSWwwNGg5SklsWGpTd3RJOF9MdjZuck1rQTBBaDJCUXdDbDdPZjhOU2ExVWN4YUEwTE5IZzVSUWxQX0phdjBpR3FHS05RMmJYTF9LSW93aGM4LUJyckRFQlN3Q2hfRjBGUW4yQ3dqUHlWVVFocDhaVEUxdFZXYXhBM014WQ?oc=5",
+      "pubDate": "2026-11-30T17:32:48+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:32:48 GMT",
+      "category": "AgTech",
+      "hours_ago": 8.27
+    },
+    {
+      "title": "Brown to seek Senate Ag chair",
+      "source": "The Fence Post",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE94VjQ2dENGR1F4dFpkSjQxT2dRQWJQbjI5dDRTV2dGY3dGQ1MxVDh3S1pYenM5dS1iVTdTaGJlaENKdlNnNFVlQWxIbG93VlJaQnU0MkpnUEl1enk2UXNuZnRWUVJta1hCU1A2TFUyckdyQQ?oc=5",
+      "pubDate": "2026-11-30T17:31:54+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:31:54 GMT",
+      "category": "AgTech",
+      "hours_ago": 8.28
+    },
+    {
+      "title": "Ukraine is considering the possibility of exporting grain by rail via Belarus to the Baltic ports",
+      "source": "UkrMedia News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdFd3SHc3a1NENDBfZ0xhUjU2TGVXNWVJQUd4S0VqMVdjYTI3X0hBZzdSLUpkZFZUd0d4aVhSN1RMVHFyNlgwckhGVXVJUnpmZmUtRlZsbnJCQkRzVkdKcDBlZHJrOHd0RHdKdnd4LWZ6dzlUWUNCeGxhcmVvRGNJRmxGdXE1aldw?oc=5",
+      "pubDate": "2026-11-30T17:03:11+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 17:03:11 GMT",
+      "category": "AgTech",
+      "hours_ago": 8.76
+    },
+    {
+      "title": "Texas Farm Bureau 2027 scholarship applications are open",
+      "source": "Texas Farm Bureau",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT04tSUpGamJmYWowUFQ2QnBvRUQ3cVBGcDVFTlQ3REpjMzlCMXI1dEdHMHEwNVhLeWx6YXlJNEJXbW5KamNHT1ljYi1BVXFXdXNEb2NhM0tJNVRGbFIwcEt0cVRtRzN0M1J0cHMzWlpKWWtsRDdodUZCajMwb1lMWERvSTN3MTk3TTYzczFB?oc=5",
+      "pubDate": "2026-11-30T16:59:21+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:59:21 GMT",
+      "category": "Crops",
+      "hours_ago": 8.83
+    },
+    {
+      "title": "Local Oklahoma produce shows higher nutrient levels, study finds",
+      "source": "The Journal Record",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdTQyRW9BNDVpbHJXclRGbWd5dlgzZUNEYkhFWXRYaFdLWkZvMmJnSTZGRWxtS1hUUC1leDBIWDJUbzY0ekctY29ha1RpNlFLWURaMVBfLURpbkRBWUdSdTIycnRnTElVbDRBMW5aM2xrYUNIZXg5ZmpSUW5Ha2Jrb3FDYVF0SC04aHdkaE1zRW0zR3pp?oc=5",
+      "pubDate": "2026-11-30T16:58:37+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:58:37 GMT",
+      "category": "Crops",
+      "hours_ago": 8.84
+    },
+    {
+      "title": "USDA Announces per-Acre Rates for Its $8 Billion Harvest Fuel Relief Program",
+      "source": "Successful Farming",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0E5Ym5EYVhFeVNHWWNkWktmamNVeEl3WTlGRDNyNW01MFRUU1VfUUZWM053N09Cc0U4ZFRwbXVxcGd2UUVtUk4td2lKWHN3RkRTZEc5MU9tOFNnOVFVaWZpWmItNjVndGdPLW1PTHpScEF0aTVXbzlBTFd4RncxVld6VTY2aVNTSV9Gak5VeXE5RDkzSngyVFh2eXNxdXRzd1JicWVnLURlMTdQSlFKc1RXS0xJdw?oc=5",
+      "pubDate": "2026-11-30T16:57:35+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:57:35 GMT",
+      "category": "Crops",
+      "hours_ago": 8.86
+    },
+    {
+      "title": "USDA announces payment rates for harvest fuel program",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFhoZXZibG5Kc2Nja3R5LVdJTEhEWWs4SElOYU5IMkNNVmIyUjZJN2FJS2c1SU1HLW9BMGR5XzVYTXY4ZjhxY1RhdjVaeUxZdFBDMlNKZ3VCNThHSFFzNzBzTkxDQ0J0NWNnaF8xYUdTTmdETTh2NWR1elpFVDFvQ3lMX2lzbU4wVGMxZVlLX3FFUQ?oc=5",
+      "pubDate": "2026-11-30T16:56:58+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:56:58 GMT",
+      "category": "Crops",
+      "hours_ago": 8.87
+    },
+    {
+      "title": "ASSOCHAM AgriTech Summit: Shivraj Singh Chouhan Calls for AI and Integrated Farming",
+      "source": "Global Agriculture",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORUFmQk9DZkVJaV95czFRelVwVkFUekU1YkZoZk5XZlRzakRWNjZ6WW9TSXVqNzRrSjZSQlFIMTBSVTRsc1Q3c3A2MW5VV2QtUmw4RlN1SjFEUm1YZkVzVkNYVFJYLUpGTnVmV1lBVlk1Ny1IMlBNZlE2cGMtU1pHNHRKNDR3enNfZy1kSjc5Yk9tZEVJWnY4LXBpVGxXVWo2Vlc3WmR4R3dlM3plTjh4SWNjb3k0dUNJclY2UDhOQWd1Q1VYamtkVkFmbw?oc=5",
+      "pubDate": "2026-11-30T16:54:01+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:54:01 GMT",
+      "category": "AgTech",
+      "hours_ago": 8.91
+    },
+    {
+      "title": "Taking a health check of vertical farming",
+      "source": "Produce Grower -",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMmROSDJYQVh2Mzh2ZThTSzlMMGdXWUpXaFk1bjRxTzZvWWk5cWtuTmt3cmZfbDdDaFFuM1hMTF9iczNRMFpvaWNHNkl3TmVfZW8xcnZyWmF5eXozeUFCeTM1ZmVtNm1CclRIR3BqX1llajNVN1JCVWNENDFVZXZ4TFBvckVkeE9Rc1c4QV9yenp6NWJRRE9oTXhvbjNqaTllblZudXdUcndiRlVQ?oc=5",
+      "pubDate": "2026-11-30T16:52:22+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:52:22 GMT",
+      "category": "Crops",
+      "hours_ago": 8.94
+    },
+    {
+      "title": "Growing greens for the greater good",
+      "source": "Produce Grower -",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTU1xdzNqXzVoOS00V29IeU1EbjNsb3c1ZWZmNEJJVFhKcm1aNV9MaTc5akQ0MVJfTS1razNzbmpWajBrODJMWHBTNGI2MzRfYlJuNGwyUkFRVGltLXRVU3pNSjZpcHRFOTE4ZUpjdC10LWZDMExNbzBWWDQzWWMtMVNUZTNUNDhSQU03Mg?oc=5",
+      "pubDate": "2026-11-30T16:52:22+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:52:22 GMT",
+      "category": "Crops",
+      "hours_ago": 8.94
+    },
+    {
+      "title": "Agronomist urges growers to scout small grains for herbicide resistance",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUdvR3d1NWxDQTEwdU84aXhRaHROOU5CNEV6UE9VUFVsSkh6OUJKYWJGYWoxaldrRWI4ODVWRER3UWhXdWtUT01fTTQ4ek9CdzNhVlJfUGtNUHBxVHBVc1pGTS1CRjZrQzN5OU5Yc3pMTzdfN3o0bHNfZERsSndfZ3NmVlYtY0JjWmI1TEpHNVFZODRISWRTVFkwRDJxWi1IY3FwNTJjSHlJUQ?oc=5",
+      "pubDate": "2026-11-30T16:51:50+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:51:50 GMT",
+      "category": "AgTech",
+      "hours_ago": 8.95
+    },
+    {
+      "title": "Eight Semifinalists Compete for Grow Your Future Award",
+      "source": "iowafarmbureau.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeklxVkRXb0tHc2JaRndIWnFCbzl2ZXdIZWJsb09OMzVVLTZDOHhTa0gxQU9QamhzNUpkSVNnOUZybXpRcm9KTVZfeTN4cnI2OExXMXJEN2E0MUVTTDBmZEVvaHFFZFNrWWk2dFdZTVVHdmdrU1k2ckF6b2ZTVHZ6YjM5c01IYzFETjlISUF3d1EydEd4M25pVQ?oc=5",
+      "pubDate": "2026-11-30T16:50:28+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:50:28 GMT",
+      "category": "Crops",
+      "hours_ago": 8.97
+    },
+    {
+      "title": "2027 Young Farmer Conference Registration Open",
+      "source": "iowafarmbureau.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd0xnTUszRkdfOGstU1pJY2RwSXZpTHMxV0YxeUFEOFpocVdMSWhfRUZjc2w5Qkl0dHNqaUt5X2IycEd6RXM3S2t5V0pLQlJVMUJuT2tRQm41eXpTWXhQTFJ2c1dDbFRyQUZHb3FqSmpKbTJienc4MTlIT3U3NUgySTYyVXowM3N6b2E0dUFB?oc=5",
+      "pubDate": "2026-11-30T16:50:28+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:50:28 GMT",
+      "category": "Crops",
+      "hours_ago": 8.97
+    },
+    {
+      "title": "John Deere adds 'plant level crop intelligence' with acquisition of Orchard AI",
+      "source": "Michigan Farm News",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOR28zdlpSSldyUmpab1RoVTNHVnVPYlBhcE85LXRUaFNTTjMxUlRzNzNwNU1PNWpQa3oyVkhVQmwyUEdHU2tUVFdVU2pyVmNJY193dnJnMkZPOVpPMVo0bW1YVnpJSGpDOUN2aF9SOEFvbzIzXzhHWHQ1RC12RHdwR1c0dU9OWDJkMDk1REE5d05ZaWRQNENSR3RFMHpBbENiY1IyMTRRZjZhcmpSQ29uUndDbnpETjl1cWc?oc=5",
+      "pubDate": "2026-11-30T16:46:30+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:46:30 GMT",
+      "category": "AgTech",
+      "hours_ago": 9.04
+    },
+    {
+      "title": "Beyond the Fence Post: A new column from MSU Food Economist David L. Ortega",
+      "source": "Michigan Farm News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOX2hjX0phamJUNXFZM3c0czJxVUtGWU14UWowQVN4QnZqN1pfbTZJVFhpUnZRZHhPZTZrdUlrT3ExNk9KZzlrVHpwQmV0UVhFWlFSVmp5RFQ2eXFTRDdtcldZUW5nSHRySUNCX1NxSDBBMEVoSWFCekdGNy1ENWlUakU2RmV5a25hdERsdUdFbV9rSzI3cmUzdFZCY0ZneVJPZ2QyTUxoUngtZm5VeFBpaW9R?oc=5",
+      "pubDate": "2026-11-30T16:43:45+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:43:45 GMT",
+      "category": "Crops",
+      "hours_ago": 9.09
+    },
+    {
+      "title": "Arkansas Farmers and Ranchers Advocate for Agriculture in D.C.",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaDRHS3pTa0d4YjZzZURfbXFFNlpPQklwUWc3T2E3blNyeXVpa2JBSm8yX0JsWDh6cmlFNEtCT19aVnZ4cXFfbFk0cTlseThRU2ZHbjZvMUlzVDItZ1FBSXJwYlBYaGh0Ny1Ib0ltbk9VTTFacmFldHFrQVFHZUo4akVWclg2ektPTmhz?oc=5",
+      "pubDate": "2026-11-30T16:42:56+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:42:56 GMT",
+      "category": "Crops",
+      "hours_ago": 9.1
+    },
+    {
+      "title": "Ag leaders say farm bill passage is near the goal line",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeGxURkpGN25WS2JTYXRuYjFGMWpldzVJUWpWSk5UQ1ZIQ2ozRHM0NjF2SkpqWVota195UkNaRlprUjhTS1hLT2xZOFk1NWtzM3pvanVMaGVSWE9uRG5mUERvckNhR3FDalJHd09UNi1VamdvZGozcVhOMGtSRHVfWjdkN3l3RFRDbmE4a2lnb0EwNTA?oc=5",
+      "pubDate": "2026-11-30T16:38:17+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:38:17 GMT",
+      "category": "Crops",
+      "hours_ago": 9.18
+    },
+    {
+      "title": "How George Lucas’ sheep inspired an ICU nurse to change livestock management",
+      "source": "AgFunderNews",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWhuMUI4TVZscVVDUXpKRkZUUTZ2X2s1bWhNa2Y5aG9fc0dwSmpoTVFzVENoTTNhU1MxNjh6OGl6aEJ4ZFVJeUtmWEVmU3RVRDZTWHlXVHlZYUdnakdmX1FFSG1hcjhvX2VBblY1V2RRbUZhaHhtYVYtOUhNSlF4RF9iOGpncXVveDE1ZFZCc1I0a2xmaHQzam1zTWRhZU8wVWc?oc=5",
+      "pubDate": "2026-11-30T16:35:36+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:35:36 GMT",
+      "category": "Crops",
+      "hours_ago": 9.22
+    },
+    {
+      "title": "Ukraine is considering the possibility of exporting grain through Belarus to Baltic ports - Reuters",
+      "source": "Українські Національні Новини (УНН)",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaUl5R3BtNVNfdEtHX2xIbjZIY29CZmctZUZlQUtlV3ZuUW91ejhjMU1fWTlRUU9USV9SQlI2ZXNuOGplZGxJamMxaGl1SFFWQWFmdUdScWN1eVRtRXhRQ3VSMlhjaDlQYjZVVTBJVC1HbWZNMXIydUpNZWt4M0NOb0g2ZW52NWhSOW0xN2dNbjdtSmZKeS1PWkdmWDNIOXQwblEyZ0lCME0yZFFUQWI3WTAybUNMU0pjbWliZNIBuwFBVV95cUxQOXVOQmkwd01xVzYyMUdvb1RxQy1rQW9sQlJyVDduZGJIOWZJTGVnQzFMeXVDMklURDVVOGFSSnJmLTR0VDJFVnVGRzRHaWlHY3VTM1A5emJiZmVnLXMxTERRcGZtQ2NMWFMtWHFsSmZyZW0tUmhJb1U0a1ZWX2R2aDJQMG9PQzdEblRCQmFBV3U3ZEdjZHNmb01HTUNnVllRdDdMUHRvdGdqVERpcDFJd0ZwcVUwcDBzSlpN?oc=5",
+      "pubDate": "2026-11-30T16:31:49+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:31:49 GMT",
+      "category": "AgTech",
+      "hours_ago": 9.28
+    },
+    {
+      "title": "Congress Faces Year-End Push on Farm Bill and Government Funding",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNXdBWWcyNFhKRHM1S0dEbWhJS3RRQmJJVGgxN21UQk00azVsQ1JBaWp0V0pxV1BRNzRLMnUzQzVVeDJ6ZXBldHJWTE5HUlM3ZUhLZ2ZuSGJYODh4TnBXTGlzUHZhbUZHM21MamhYdTBnMmRhbHpjc3FVeWt4MzdqUHl4SXh2ZzZLNzhJSEFtNA?oc=5",
+      "pubDate": "2026-11-30T16:27:52+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:27:52 GMT",
+      "category": "Crops",
+      "hours_ago": 9.35
+    },
+    {
+      "title": "USDA, EPA Officials Address Food Safety, Agriculture Implications of Iowa Lead Ammo Blast",
+      "source": "Food Safety Magazine",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQTNTZndXdVFUSlI5bHFQNzlsOG1OZTJ6TjFkSl9KX2JWT3ZPeEJqaUtid09pbkZKSjVwZ0dDZFdUVE43eGJxenk4UVFibFVLbkZmNUU0Z2tPNllWOUhsMnlWbTZzTnIxcW43c1NkNEFPcFNNejctVnJMb0NfMFl3RXZGTHlCMmY3eWhRSExqZVdXTXp2eHUyRnJEQnRZN2NYN2xXaDlfV3I0SHEzZ0R0azZxR1VjYUVQU21xMnZSUndTakJoaFl1X2FB?oc=5",
+      "pubDate": "2026-11-30T16:24:26+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:24:26 GMT",
       "category": "Crops",
       "hours_ago": 9.41
     },
     {
-      "title": "Brighter Super finds a place for farming in Queensland strategy",
-      "source": "Agri Investor",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMWtHTzFOQ3Nza1Z6c0Y4bmZLb1ZTUkRvVGxsUEd2dm9MQTZXamFFNERhRks3YVZqQXl6R1dMOTlrQlc3YzRENDVzNGJybkhyemQ0SXkxRWp2TURFekxWakRJbDNLZENTdXF0bW50dXh6MUhpdjJIRjNVd0NNUlc0VkhZQzFOc2JKVHlrNmlPMXhYcW1tUkJFMA?oc=5",
-      "pubDate": "2026-11-30T01:01:15+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 01:01:15 GMT",
-      "category": "Crops",
-      "hours_ago": 10.44
-    },
-    {
-      "title": "On-Farm Forest Conservation Drives Negative Carbon Footprint in Transitional Arracacha Agriculture",
-      "source": "Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMnZCcVlMTElpNTJXSzNZczN1MlhMdHRJYWM5ZVl0RDJDNHRLdTZSWkF1TUlmWW5qSUNSME5WWGRxZDk0VUZwdlZ1U0FNaWNSMkxQbnN3ckRZdUM2RHFXMUkxWlB2UjdwSXZZOXhIUkxvNER4R2ZUWGJyVHFlY01RNFlhcFh1TDZWYVh0TVF3SjZHXzQ1WkZSQy13UVMxQTFmODY3MXdhdzBTSkllVUZjbkppV1piU2FjaFpRdmlpcmw?oc=5",
-      "pubDate": "2026-11-30T00:42:05+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 00:42:05 GMT",
-      "category": "Crops",
-      "hours_ago": 10.76
-    },
-    {
-      "title": "Drones widely used on northeast China's black soil farmlands",
-      "source": "Global Times",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FTmxGNUJPQTFzS2FRLUxlMEoxZEY5cXZoQll5YTItV1dWSDZaR0EwLVlsZ2JTdzUxVG4tNG9lS0xSQklYWE42ZzZmMDJDQUZ3TkZkSWg1VTBnamZuSGMwV2Zn?oc=5",
-      "pubDate": "2026-11-30T00:00:00+00:00",
-      "pubDateStr": "Mon, 30 Nov 2026 00:00:00 GMT",
+      "title": "Does Ukrainian wheat flour meet export markets' quality and safety requirements? Research findings",
+      "source": "Interfax-Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZRkJuSWlYaWNuTnFUNTVlS25FaVFGbkU0RGlReDJHUHFCSDF5cGVnNTc2SkhQcHZtVUtlREZfT0FnaE94NWN5MkVlRXpnc2wxTG16V1pJX193a3NocjRrX09UeFdBZk5DVzNuS3NUQXfSAXZBVV95cUxNSlJ1TmZ3M1pWMzFib21MTU1qQWlOYThjU1BGMEk1a3Y5OHlLbDN6SS05emtYSkZiSHp2STdHQUs3UzFIWktHRmJBV2ZWZ3FoM1VxLWlHdExpRjdIa29xRzBJamNTS3JhMnZhd0pQM3YyQVVZREN3?oc=5",
+      "pubDate": "2026-11-30T16:23:43+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:23:43 GMT",
       "category": "AgTech",
-      "hours_ago": 11.46
+      "hours_ago": 9.42
     },
     {
-      "title": "John Deere Eyes Smarter Farming",
-      "source": "KMAland.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRnFRSzBzVy1hS1VtZ0pzaGRDbDBZOTIwZGVHR1RpSE1iQ2ExRzRhS2loX3RUZ1VBMmxLd0hkaXZpQWVmTGdjVG1DcUtLUHczWGdFNmxmemJ1Y0txenRtREtBV1QyZzY2YkU4Ums0OWppcmVqY3BFZmMxYXZjeGpkVUYzbUlCNHpEaVR4RTM5RUVjUVQyQjljU2xvSGI0WC1CR2VjcFJ5bGJ5ZFV3?oc=5",
-      "pubDate": "2026-11-29T22:00:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 22:00:00 GMT",
-      "category": "Crops",
-      "hours_ago": 13.46
-    },
-    {
-      "title": "9th Annual Underground Innovations to Bring Innovative Farmers Together",
-      "source": "Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVHUtUzFVVW1DaTNOVmJmSnpJUDE2MUZMZVM3ZDVucHNudHZmaWRwY1dMb1pmQ1gtYjVSMDZSTXB6emFMZDFFb0paRVhxSmFTaXNkSkZHU0NzVUIyTHp4SUo4QXpQU2Z5OVJKMEhucGF5RE1peGpqajRHZ0NQTVFfbzM3d1Q0cF9nUGFaeUQ0SjJCSHV4WnNPZEdRT3FFTWFFLUtCWEJB?oc=5",
-      "pubDate": "2026-11-29T21:40:36+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 21:40:36 GMT",
+      "title": "USDA Sets Harvest Fuel Aid Payment Rates Ahead of January Payments",
+      "source": "DTN Progressive Farmer",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOakhyR3Q1OWM2R3pmZkV1UFNXVWt5NGx0cjAtLVpGMXZHcFNOSTFLNmo1XzF0TGtaYWJJQmJwdjZ2WjQ0Y18zUGFHcF90SnFPalVNak5vOHdGWHlYQ1ZqdmRXRm55bWQzN0RKVThic1dlazl1MTdZRnNYMHdUd1NpYXFSZUs0Ukk0S2RmVEdpVmRhcW94LUp3VEFHOVZLT2Z5VExIMk9MLXdKd1VSVnJwdEUwUE5NNmNNLWVqV1ln?oc=5",
+      "pubDate": "2026-11-30T16:16:00+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:16:00 GMT",
       "category": "AgTech",
-      "hours_ago": 13.78
+      "hours_ago": 9.55
     },
     {
-      "title": "Ohio Farm Bureau Partners with Ambrook",
-      "source": "Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrcUlpWExKbzctS2puaWFFVWhqSjh3T24yeVByTHV3NVQxVjV1OG9HaWtLWkJSR2dla1hRNjNTTXBVeWthTTZSQ1Z3QnVjdkJPVkNaU1BzczJyZXdBbkZodWRQTC1xZnh3WXRVa3FsaUowTmNnQ3owdHB3?oc=5",
-      "pubDate": "2026-11-29T21:26:53+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 21:26:53 GMT",
-      "category": "Crops",
-      "hours_ago": 14.01
-    },
-    {
-      "title": "Maryland State Fair & Agricultural Society, Inc. Welcomes Agriculture Education Programs Coordinator Peytin Hereth",
-      "source": "Morning Ag Clips",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeEdPSmgtY1o1QmJ4a1VjOUNPTmRTVEVtWk95M21NZjVaOXhkSmlrZ2lDQjNOeVhFUzZUak1rbEFyNW1UZFllNjRZUUxNZUhkYXBidHNVWWxtSDJwb2ZqbzFtazh5akJTWEc3WmpzUVNidlJQR1hsTWNwa0pkNHA1WWVnVTRCZ3lyanBvSVA1VFlfWlBHSXFKejVaXzBJZDJBMkFnUnBNUXFURl8xSF82bVphVWFiWGlHM3pxYVFucUZRTjBHemtOeEZtSnhOVXZjVl8tbHJzRTJoUQ?oc=5",
-      "pubDate": "2026-11-29T21:24:39+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 21:24:39 GMT",
+      "title": "USMCA brings needed certainty to grain and livestock sectors",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXhYeTlBeWJCeTVBeWpWMjluNjJzYjBlZ1U4MjctNS1adWhrSHFpS1ZfX0VFM1IwcnV3SkdNQVY2ZGJCTi1Lakw1QlBuX1hEaGsyNWRXaWtxNnJmMVpjazF6T296ZFZHM1N5TFE2MWtScDBoUjBnZVRVY0NGcmEtMEdLdlFFUmFoM3h4OTdTQ1huZ1NHX0o1SlZPVQ?oc=5",
+      "pubDate": "2026-11-30T16:11:42+00:00",
+      "pubDateStr": "Mon, 30 Nov 2026 16:11:42 GMT",
       "category": "AgTech",
-      "hours_ago": 14.05
-    },
-    {
-      "title": "Ohio State University Extension of Darke County hosts first Agriculture Career Panel and Career Fair",
-      "source": "My County Link",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdTJkWVdWRnZ6eURpT0xXN2VwWWhONm9wWTZEeExyTGpNX2E2R1dTNXNGd2ZhSnJ4SWJLcGloUGF6aXhma2VRallmckZkZmRTQ2pfRTJSUUs1Q0Zqd25lZ3RCX3hWVHRBWUotaUJQeUVLMlhELWktSkVLalpUOEd6YVJqSmlITnNZbTc3TE1ETGdsT3l0X2JQUWFSc01IODZIaFRkMVhMcC1DU3BYNFFmajJHbVVwUkliYjNWQWo4ZU5mWGtU?oc=5",
-      "pubDate": "2026-11-29T20:38:19+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 20:38:19 GMT",
-      "category": "AgTech",
-      "hours_ago": 14.82
-    },
-    {
-      "title": "Jeju Farming Ruined by El Nino Rain",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ1JFLWl2cE4yRGd3dzIxRkNEYU5aWDl3MTk2b203RFc4YUZnUEVKLURINTY4UmE1UTZlTENUN2wtSE9CVU5Yc1kxOEdZbVlTMU45V3hCR21maFRPYTk5eTBacVczNnRsczNMUXk4UmwybXNjRlI5MWNpSl9HNlZyNVBheEZ4MTVv?oc=5",
-      "pubDate": "2026-11-29T20:32:31+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 20:32:31 GMT",
-      "category": "AgTech",
-      "hours_ago": 14.92
-    },
-    {
-      "title": "South-Korea Precision Farming Market Size, Share,Trends, Growth Analysis Report, 2030",
-      "source": "MarketsandMarkets",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQczd5TUFEeWFSVDh0cldaUlBTcEI2UnU0dHNmMXNLTFN4cFkzQmpMWjlSTmJXd0haR093WWRrTUhKZEFHdDkzSkE4dmpHX3NOaWVoeXI1ZkZFN1BfbkZtbzJYS2JfV3puaXd3SXJ1cUVyMkRGbDJTUUl5dTBLai1rQmVBSnZQemJ3WEkxZlhZZE1QNS1XYWVDX3ZHaw?oc=5",
-      "pubDate": "2026-11-29T20:31:05+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 20:31:05 GMT",
-      "category": "AgTech",
-      "hours_ago": 14.94
-    },
-    {
-      "title": "From cornfields to cattle pastures, drought pressures Maryland agriculture",
-      "source": "Baltimore Sun",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNE1IRGRjRlAxX3R6dHVBcUZIWGFTbUpLZUMtdGl0X2lOZ2lDLXhNb1RUZkxZYUU3LU1IWFFvMXBCUmo5NVRiUjAxeWVqYUhQQWdzOEVjbHc1cDFwdW1xRmVtMVZhMnUyVHBILVJTbllDcjJydlZJUm5nUHF5SkRMYw?oc=5",
-      "pubDate": "2026-11-29T20:17:26+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 20:17:26 GMT",
-      "category": "Crops",
-      "hours_ago": 15.17
-    },
-    {
-      "title": "We must be concerned",
-      "source": "Ohio's Country Journal",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lUjZ0djFaNEFxOVRUcDVyaEkxWFlDMXlZOTk4aS1lMl9qR1lWUkl0dmVMbG4wSkU2S2I2UkZmT2ZDWm9VUHBydGl6ejEwTm5aZkZZcW9WTjU?oc=5",
-      "pubDate": "2026-11-29T20:00:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 20:00:00 GMT",
-      "category": "Crops",
-      "hours_ago": 15.46
-    },
-    {
-      "title": "Syria explores climate-resilient agriculture and sustainable water management",
-      "source": "Arab News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZU41YkhwZWVHcnZKUDlST2tRbVJqR2JpWV90bzJzcVZ6b1dYNnJSZmZsbzNELU5UX2hpVllpVnQxNlJac2tHNkNpYnpPU09mcmI5Um9QQ1B6VmRtUnRvZkZuS0VaQl91aHpBR01VbTc1WFZMT0FidjNXM3BEbVdkR2VQeUkyNHR0MlhycmtmeHdYYWNXRVgxdWtlc1c0Y2RPeGNQNUY4UXloN0NCTXB2cjR3OVBCUS03b19wSjQtQQ?oc=5",
-      "pubDate": "2026-11-29T19:19:23+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 19:19:23 GMT",
-      "category": "AgTech",
-      "hours_ago": 16.14
-    },
-    {
-      "title": "Young farmers wanted as rising land prices, drought confront Maine’s Christmas tree industry",
-      "source": "Bangor Daily News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmw5MGs0RGZPdGFQclJnSkV2bDBCTmhrZlI5S0VlZFRkcXZoMW9LaUJZNTV4aGcxS1BUaTNlZ2lkaV96WjFfUzdtcUMwQmViSC1WcmtPZWIxQ2ZoYi12TVk0OGhNRlZRMHJnbDRRMDdCTnRHdjFvUGdCT3l3QUVlbU1LWDczeEQwZTA5WlhPUHQ2SF9neWc?oc=5",
-      "pubDate": "2026-11-29T18:42:54+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 18:42:54 GMT",
-      "category": "AgTech",
-      "hours_ago": 16.74
-    },
-    {
-      "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
-      "source": "Crude Oil Prices Today | OilPrice.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQUUxWFNySVdXX0JKRnNYNHN3eVdMYXpROEhvREFJd0R3N21VZGdkTHBlWWpLS3YzTU51LXJxcEhxMFR3STQzOEdsV0V1VTJzSF8tNTQ2b3RmY1BQY3JXTWpqRE5uSDJ6cXNyRW9xWXBCTVJlbmNLSTZNa2Z2Vjk4b0p1ZS1qUEdQU1hEekNSamJHUnZXQTZUS3lWdjVmdFBwLTZRNXlsM0M3dU93N0xrVzJ0MHVoelZpSVHSAboBQVVfeXFMT0FFMVhTcklXV19CSkZzWDRzd3lXTGF6UThIb0RBSXdEdzdtVWRnZExwZVlqS0t2M01OdS1ycXBIcTBUd0k0MzhHbFdFdVUyc0hfLTU0Nm90ZmNQUGNyV01qakRObkgyenFzckVvcVlwQk1SZW5jS0k2TWtmdlY5OG9KdWUtalBHUFNYRHpDUmpiR1J2V0E2VEt5VnY1ZnRQcC02UTV5bDNDN3VPdzdMa1cydDB1aHpWaUlR?oc=5",
-      "pubDate": "2026-11-29T18:00:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 18:00:00 GMT",
-      "category": "Commodity Markets",
-      "hours_ago": 17.46
-    },
-    {
-      "title": "Kenya News Agency - KNA. . KALRO researcher Emily Gichuhi and other experts take farmers through the growth stages and benefits of four newly introduced climate-resilient rice varieties during a Rice Stakeholders Field Day at Village 5, Bura Irrigation Sch",
-      "source": "Facebook",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVVN1cGZTOFdBV1p3elc4SGRuUDlRcEZ1TFhMN1pXb2RyeFpKMGRKTG9BSTdHQlBqSzVlcHJYTC1tVTR3enZ5blBOZ2loSjhuOHBVSjlXcmFVeHZzMExlb1NRRlB4TEdSVlV3eWRZNExkLUhxS3ZVc1doSElqcWtOTkJlRDFKMGthUm9JNlNSdDBmVnFaTnZiUW5LS1hSREU4ejZJeXpnamM1WEljLUNrUDNrT3lZc2lobktVWkpSY2xLV3hHNXZhczBTQlB0bnI2UkdVLVBKWEVsU1MxaE9B?oc=5",
-      "pubDate": "2026-11-29T17:40:33+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 17:40:33 GMT",
-      "category": "Crops",
-      "hours_ago": 17.78
-    },
-    {
-      "title": "What Your Food Really Costs: Maryland Agriculture Secretary on Diesel, Tariffs, and the Farm Bill",
-      "source": "AOL.com",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN1J4blctYm1LTVl4c0NyVnFXdGIzbnpTUVd3UEVtTjREaXo0bnRXZGRsdEl0a0ZYSC01anMyMTNXTGlZLU8wWENDd0U3NWIxTlEySTA4VVFJNDJQaHpBSVJucGdwQi1fWWQxNzRSdmNPaXNPQXZBTGgxY0FlQnFoazZick9yeU5KM2c?oc=5",
-      "pubDate": "2026-11-29T17:19:33+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 17:19:33 GMT",
-      "category": "Trade",
-      "hours_ago": 18.13
-    },
-    {
-      "title": "Northeast Produce Companies Expand, Evolve and Embrace Change",
-      "source": "The Packer",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQY0hJV1VRTm1LUUVlLXhwV096NTZTN0xfN250LXFKaVl2bGdtWS0tMjlDaG9tcXdicjczZGEyV3hJNlVOWk1QTUlMX0F6RXFiT3FSSC03eno3UTd2SXY1TFpvWXpWMjE0THJnNUhpZmRKaURZRW9ua3NYaHNTUVdtOGIzVm1CUmFDS080MGV1bVZ6eG0tN0E?oc=5",
-      "pubDate": "2026-11-29T16:36:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 16:36:00 GMT",
-      "category": "Crops",
-      "hours_ago": 18.86
-    },
-    {
-      "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
-      "source": "Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXhoTmNVOEFnXzhDZVdxTzA3YVNOdGNiQ0pLTEQ0ak4tc19vSHphNTY3RTdQbW9FLWVWaEJhZzNXZUtFblliWHFwUTlrWERBcmhVaXRKenBET2RkSnQ1MS1jb2k5ZjBZVE5Yb29uOFcyLXM0MVplSlB6QXZFTUVadjN5eDg?oc=5",
-      "pubDate": "2026-11-29T16:00:02+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 16:00:02 GMT",
-      "category": "Crops",
-      "hours_ago": 19.46
-    },
-    {
-      "title": "Open Drone Data Analytics Library Bridges Practical Sharing Gaps in Agriculture",
-      "source": "Bioengineer.org",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYmlmZndCNFBzRWp4RENVOXhnUnpZcnV2eHRnY3dHQjN6eEhzMGJTUnZZblpsY3d5UUFaVWQ2Zml0ZXExUEFNOUxhVzhpX3dVSm5aT3FHSFVFbjkyWExOOW5UU0Q4b21qd3hKRGNGU2k3V25tVHdwUFV0T0ZCSG1EOU1rUGc4a21rY0h6cWY2LWlIakxzc0tFeXlWT1lRdlgyZXhISXp1TQ?oc=5",
-      "pubDate": "2026-11-29T15:28:56+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 15:28:56 GMT",
-      "category": "AgTech",
-      "hours_ago": 19.98
-    },
-    {
-      "title": "Cobalt Micronutrients Market To 2035: Legume Demand and Precision Farming Support Growth - News and Statistics",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRnU2U1JUVEp3YXVpQjliTVhncldoZ3dJMXowZzVpWWdndkh4Z0NSRG1kdFE4WmNiR0FWZ2pHWmZfTWdqQ2hEbHJPLTViSktPczRJUzNrY0pBUll5NF9tUlZGNnNZRkp5aURzLUtsSTN2SHZURkZabGo5b2Y5VTZoYk94cnZMT3p6WWZadjdlUkdmZ01mZklYaG5NUTVINTI3cl9tSF9ra1NvenhiWUo5eFVwNG84V0wtZHFyR1VVTVpZOHNaWUVrZkY5MUNDNHBWc2lYM05tRjFRQzlnZDFN?oc=5",
-      "pubDate": "2026-11-29T15:01:05+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 15:01:05 GMT",
-      "category": "Commodity Markets",
-      "hours_ago": 20.44
-    },
-    {
-      "title": "More Than 4,900 Acres of Minnesota Farmland Head to Auction in December 2026",
-      "source": "Successful Farming",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQR1BlS0FRU2o4S1hNcUtuYkdjODdIMGFCYkZ3ellUT1AyUGlvV3VsRERkOHVFRFFOQ1hyaEhqa3loV2ZMY0JMRzdwTkhrT3NuOTAtQkVna1otV09Ra3NFOHV4Q2RhNkJLazFQSkgxbWFkOGRYMy04VjVOMWp4OFlyYlJjNlk1aFhOR09ka1ZJV1BaMGVINGVJbEl1bVZ0aGpMc2tZOS12VDRRY1FtVVllSGNqZw?oc=5",
-      "pubDate": "2026-11-29T13:55:05+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 13:55:05 GMT",
-      "category": "Crops",
-      "hours_ago": 21.54
-    },
-    {
-      "title": "In Missouri, this couple will be the last in the family to farm the land",
-      "source": "Toledo Blade",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2JvaXlQWU9LTGg0S19POER0OTJqaDJqRy1VS3hMemQ3ZS1GemNFUXI3YlM5dGx5Rnd3bG5nZHRZY3lTLUxHTmFQUTlEQjM2czlsNWtpX0xNSTQtaXo2SENXVnRkdlcxMkhBLU5OMXh5N0ZqcGRSeVdaTjA5aEl6WDRoS1BVT0dTZTBSZjBnNHZSRWppemJTYWlYNmZ5TUlBUV9fTjM5WjladjJNOVNmVmxB?oc=5",
-      "pubDate": "2026-11-29T13:19:29+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 13:19:29 GMT",
-      "category": "Crops",
-      "hours_ago": 22.13
-    },
-    {
-      "title": "Shafaq News..Israeli restrictions disrupt farming in Syria’s Quneitra",
-      "source": "شفق نيوز",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTNyUEttSklfeTJUUVBHRFdESXdyVE8taDAwNzJ5dmEwTzdBSWNpSHU5VDNfTzM1dUR6eVFWRndiZFBWYnQ3MUNKSjlGWGhDVnBGQ3VLOE56ZFhnMEdqWG8zTDMwU3AwckpFY3p1b0Q4aUxfTEhyUzFONWx3VTZMMnkwX213bEZ3YnpnQg?oc=5",
-      "pubDate": "2026-11-29T13:11:57+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 13:11:57 GMT",
-      "category": "Crops",
-      "hours_ago": 22.26
-    },
-    {
-      "title": "John Deere’s Precision Agriculture and Equipment Ecosystem Strategy",
-      "source": "MarkHub24",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVDVKV2VFaW5hUldoMllteVdpckh2QzFFaWlKcmNxbk9HU1FLcjQ3V0tZX3pCTjZHS0FpT1dnN3RKd3BnTS1OY01Sb1NmejlnWUxla09nbE5udVBGWmtMcXl6OG95dmVWeFJtVWRtMlZjNlJWTEo1TDA2RzU1bFRvQ1IzcmpNS3pOSk1fbll2NlNRZ0w0MmtvcnlyckdBY1E?oc=5",
-      "pubDate": "2026-11-29T12:25:33+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 12:25:33 GMT",
-      "category": "AgTech",
-      "hours_ago": 23.03
-    },
-    {
-      "title": "Claas Ramps Up North American Focus",
-      "source": "Farm Equipment Publication",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORkVXX1A3ZncwUXJTalJaVmsyamRUdHRvaUxXOXFzN1hyeC1hWWkwRXZOODZkQU16aHotMUpkcDBsVGdPc05nR3ZHOFFpdlk1RFVvWUV4bVVybEdvM2htWk5hN1ZaVjY2bXBORGktWWM0c2FmRjF5b2NtOGJ6QllVSU9WQ3lrbC1U?oc=5",
-      "pubDate": "2026-11-29T12:00:00+00:00",
-      "pubDateStr": "Sun, 29 Nov 2026 12:00:00 GMT",
-      "category": "AgTech",
-      "hours_ago": 23.46
+      "hours_ago": 9.62
     }
   ]
 }
