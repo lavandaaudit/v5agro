@@ -1,0 +1,24 @@
+{
+ "updated_at": "2026-12-01T11:29:40+00:00",
+ "generator": "scripts/ndvi_sentinel.py",
+ "source": {
+  "name": "Copernicus Data Space Ecosystem · Sentinel-2 L2A",
+  "url": "https://dataspace.copernicus.eu",
+  "note": "NDVI=(B08-B04)/(B08+B04), хмари відсіяно по SCL; статистика по полігонам областей"
+ },
+ "window_km_note": "статистика по справжніх межах області",
+ "series_days": 180,
+ "interval_days": 10,
+ "composite_days": 12,
+ "status": "no_credentials",
+ "message": "Конвеєр Sentinel-2 NDVI встановлено, але не налаштовано доступ до Copernicus Data Space Ecosystem. Реальні значення з'являться після реєстрації та додавання GitHub Secrets.",
+ "regions": {},
+ "previews": {},
+ "errors": [],
+ "how_to": [
+  "1. Зареєструйтесь безкоштовно на https://dataspace.copernicus.eu (TиР — e-mail + пароль)",
+  "2. GitHub → Settings → Secrets and variables → Actions → New repository secret:",
+  "   SENTINEL_CDSE_USERNAME = ваш e-mail, SENTINEL_CDSE_PASSWORD = ваш пароль",
+  "3. Actions → 'Update NDVI (Sentinel-2)' → Run workflow — панель стане живою"
+ ]
+}

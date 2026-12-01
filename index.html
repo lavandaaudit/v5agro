@@ -397,6 +397,21 @@
                 </div>
             </div>
 
+            <!-- Row A2: СВІТОВІ АГРО-РИНКИ (World Bank Pink Sheet через GitHub Actions → data/market_prices.json) -->
+            <div class="panel-box world-markets-panel" id="world-markets-panel">
+                <div class="panel-header">
+                    <span class="icon-sub">💹</span>
+                    <div>
+                        <h3>СВІТОВІ АГРО-РИНКИ · ЗЕРНО · ОЛІЇ · ДОБРИВА · ПАЛЬНЕ</h3>
+                        <span class="header-micro-sub">Офіційні місячні ціни World Bank Pink Sheet + курс НБУ · дані готує GitHub Actions щогодини · серія 14 місяців</span>
+                    </div>
+                    <span class="badge-status-sat" style="margin-left:auto" id="wm-updated-badge">—</span>
+                </div>
+                <div class="wm-grid" id="wm-grid">
+                    <div class="wm-loading">⏳ Завантаження світових цін (World Bank Pink Sheet)…</div>
+                </div>
+            </div>
+
             <!-- Row B: Економічний калькулятор аграрія -->
             <div class="panel-box sit-economy-panel">
                 <div class="panel-header">
@@ -434,6 +449,21 @@
                 </div>
             </div>
 
+            <!-- Row E: METEOALARM — офіційні попередження (CAP-фід EUMETNET через GitHub Actions → data/weather_alerts.json) -->
+            <div class="panel-box meteoalarm-panel" id="meteoalarm-panel">
+                <div class="panel-header">
+                    <span class="icon-sub">🚨</span>
+                    <div>
+                        <h3>METEOALARM · ОФІЦІЙНІ ПОГОДНІ ПОПЕРЕДЖЕННЯ УКРАЇНИ</h3>
+                        <span class="header-micro-sub">CAP-фід EUMETNET/MeteoAlarm (Укргідрометцентр) · прострочені відфільтровано · оновлюється GitHub Actions щогодини</span>
+                    </div>
+                    <span class="badge-status-sat" style="margin-left:auto" id="ma-count-badge">—</span>
+                </div>
+                <div class="ma-list" id="ma-list">
+                    <div class="ma-loading">⏳ Завантаження офіційного фіду попереджень…</div>
+                </div>
+            </div>
+
             <!-- Row F: AI-РЕКОМЕНДАЦІЇ -->
             <div class="panel-box sit-recommendations-panel">
                 <div class="panel-header">
@@ -464,6 +494,7 @@
                     </div>
                 </div>
                 <div class="banner-status-cluster">
+                    <div class="ndvi-status-pill" id="ndvi-status-pill" title="Реальні дані Sentinel-2 L2A (Copernicus CDSE)">🛰️ NDVI SENTINEL-2: синхронізація…</div>
                     <div class="active-region-pill">
                         <span class="pill-lbl">ОБРАНИЙ РЕГІОН:</span>
                         <strong id="current-region-label">УКРАЇНА (ГЛОБАЛЬНО)</strong>

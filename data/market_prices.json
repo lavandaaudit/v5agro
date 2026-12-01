@@ -1,0 +1,797 @@
+{
+ "updated_at": "2026-12-01T11:24:27+00:00",
+ "generator": "scripts/market_prices.py",
+ "sources": {
+  "pink_sheet": {
+   "name": "World Bank Commodity Price Data (Pink Sheet)",
+   "url": "https://www.worldbank.org/en/research/commodity-markets",
+   "status": "ok",
+   "updated": "Updated on November 03, 2026"
+  },
+  "nbu": {
+   "name": "НБУ (bank.gov.ua)",
+   "url": "https://bank.gov.ua/",
+   "status": "ok"
+  }
+ },
+ "nbu": {
+  "usd": 45.07,
+  "date": "01.12.2026",
+  "eur": 49.17,
+  "pln": 10.99
+ },
+ "commodities": [
+  {
+   "id": "wheat_hrw",
+   "name_ua": "Пшениця HRW (США)",
+   "name_en": "Wheat US HRW",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 317.0,
+   "prev": 347.0,
+   "chg_pct": -8.65,
+   "yoy_pct": 37.35,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 233.8
+    },
+    {
+     "month": "2025-10",
+     "value": 230.8
+    },
+    {
+     "month": "2025-11",
+     "value": 245.9
+    },
+    {
+     "month": "2025-12",
+     "value": 242.8
+    },
+    {
+     "month": "2026-01",
+     "value": 249.9
+    },
+    {
+     "month": "2026-02",
+     "value": 257.6
+    },
+    {
+     "month": "2026-03",
+     "value": 276.0
+    },
+    {
+     "month": "2026-04",
+     "value": 282.0
+    },
+    {
+     "month": "2026-05",
+     "value": 303.0
+    },
+    {
+     "month": "2026-06",
+     "value": 286.0
+    },
+    {
+     "month": "2026-07",
+     "value": 310.0
+    },
+    {
+     "month": "2026-08",
+     "value": 330.0
+    },
+    {
+     "month": "2026-09",
+     "value": 347.0
+    },
+    {
+     "month": "2026-10",
+     "value": 317.0
+    }
+   ]
+  },
+  {
+   "id": "wheat_srw",
+   "name_ua": "Пшениця SRW (США)",
+   "name_en": "Wheat US SRW",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 260.3,
+   "prev": 278.6,
+   "chg_pct": -6.57,
+   "yoy_pct": 24.37,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 207.0
+    },
+    {
+     "month": "2025-10",
+     "value": 209.3
+    },
+    {
+     "month": "2025-11",
+     "value": 225.2
+    },
+    {
+     "month": "2025-12",
+     "value": 223.2
+    },
+    {
+     "month": "2026-01",
+     "value": 217.7
+    },
+    {
+     "month": "2026-02",
+     "value": 232.4
+    },
+    {
+     "month": "2026-03",
+     "value": 247.4
+    },
+    {
+     "month": "2026-04",
+     "value": 246.5
+    },
+    {
+     "month": "2026-05",
+     "value": 259.5
+    },
+    {
+     "month": "2026-06",
+     "value": 237.5
+    },
+    {
+     "month": "2026-07",
+     "value": 258.1
+    },
+    {
+     "month": "2026-08",
+     "value": 263.2
+    },
+    {
+     "month": "2026-09",
+     "value": 278.6
+    },
+    {
+     "month": "2026-10",
+     "value": 260.3
+    }
+   ]
+  },
+  {
+   "id": "maize",
+   "name_ua": "Кукурудза",
+   "name_en": "Maize",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 226.5,
+   "prev": 239.6,
+   "chg_pct": -5.47,
+   "yoy_pct": 14.34,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 197.4
+    },
+    {
+     "month": "2025-10",
+     "value": 198.1
+    },
+    {
+     "month": "2025-11",
+     "value": 202.0
+    },
+    {
+     "month": "2025-12",
+     "value": 205.7
+    },
+    {
+     "month": "2026-01",
+     "value": 204.5
+    },
+    {
+     "month": "2026-02",
+     "value": 209.6
+    },
+    {
+     "month": "2026-03",
+     "value": 212.7
+    },
+    {
+     "month": "2026-04",
+     "value": 214.0
+    },
+    {
+     "month": "2026-05",
+     "value": 216.2
+    },
+    {
+     "month": "2026-06",
+     "value": 197.1
+    },
+    {
+     "month": "2026-07",
+     "value": 213.4
+    },
+    {
+     "month": "2026-08",
+     "value": 224.0
+    },
+    {
+     "month": "2026-09",
+     "value": 239.6
+    },
+    {
+     "month": "2026-10",
+     "value": 226.5
+    }
+   ]
+  },
+  {
+   "id": "soybeans",
+   "name_ua": "Соєві боби",
+   "name_en": "Soybeans",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 515.0,
+   "prev": 524.0,
+   "chg_pct": -1.72,
+   "yoy_pct": 27.48,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 404.0
+    },
+    {
+     "month": "2025-10",
+     "value": 404.0
+    },
+    {
+     "month": "2025-11",
+     "value": 446.0
+    },
+    {
+     "month": "2025-12",
+     "value": 440.0
+    },
+    {
+     "month": "2026-01",
+     "value": 425.0
+    },
+    {
+     "month": "2026-02",
+     "value": 459.0
+    },
+    {
+     "month": "2026-03",
+     "value": 473.0
+    },
+    {
+     "month": "2026-04",
+     "value": 463.0
+    },
+    {
+     "month": "2026-05",
+     "value": 473.0
+    },
+    {
+     "month": "2026-06",
+     "value": 464.0
+    },
+    {
+     "month": "2026-07",
+     "value": 478.0
+    },
+    {
+     "month": "2026-08",
+     "value": 482.0
+    },
+    {
+     "month": "2026-09",
+     "value": 524.0
+    },
+    {
+     "month": "2026-10",
+     "value": 515.0
+    }
+   ]
+  },
+  {
+   "id": "soy_oil",
+   "name_ua": "Соєва олія",
+   "name_en": "Soybean oil",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 1546.0,
+   "prev": 1615.0,
+   "chg_pct": -4.27,
+   "yoy_pct": 36.57,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 1159.0
+    },
+    {
+     "month": "2025-10",
+     "value": 1132.0
+    },
+    {
+     "month": "2025-11",
+     "value": 1128.0
+    },
+    {
+     "month": "2025-12",
+     "value": 1116.0
+    },
+    {
+     "month": "2026-01",
+     "value": 1154.0
+    },
+    {
+     "month": "2026-02",
+     "value": 1282.0
+    },
+    {
+     "month": "2026-03",
+     "value": 1493.0
+    },
+    {
+     "month": "2026-04",
+     "value": 1643.0
+    },
+    {
+     "month": "2026-05",
+     "value": 1781.0
+    },
+    {
+     "month": "2026-06",
+     "value": 1740.0
+    },
+    {
+     "month": "2026-07",
+     "value": 1658.0
+    },
+    {
+     "month": "2026-08",
+     "value": 1639.0
+    },
+    {
+     "month": "2026-09",
+     "value": 1615.0
+    },
+    {
+     "month": "2026-10",
+     "value": 1546.0
+    }
+   ]
+  },
+  {
+   "id": "sun_oil",
+   "name_ua": "Соняшникова олія",
+   "name_en": "Sunflower oil",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 1413.0,
+   "prev": 1393.0,
+   "chg_pct": 1.44,
+   "yoy_pct": 3.67,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 1312.0
+    },
+    {
+     "month": "2025-10",
+     "value": 1363.0
+    },
+    {
+     "month": "2025-11",
+     "value": 1360.0
+    },
+    {
+     "month": "2025-12",
+     "value": 1352.0
+    },
+    {
+     "month": "2026-01",
+     "value": 1441.0
+    },
+    {
+     "month": "2026-02",
+     "value": 1445.0
+    },
+    {
+     "month": "2026-03",
+     "value": 1465.0
+    },
+    {
+     "month": "2026-04",
+     "value": 1485.0
+    },
+    {
+     "month": "2026-05",
+     "value": 1503.0
+    },
+    {
+     "month": "2026-06",
+     "value": 1508.0
+    },
+    {
+     "month": "2026-07",
+     "value": 1497.0
+    },
+    {
+     "month": "2026-08",
+     "value": 1484.0
+    },
+    {
+     "month": "2026-09",
+     "value": 1393.0
+    },
+    {
+     "month": "2026-10",
+     "value": 1413.0
+    }
+   ]
+  },
+  {
+   "id": "rape_oil",
+   "name_ua": "Ріпакова олія",
+   "name_en": "Rapeseed oil",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 1405.0,
+   "prev": 1442.0,
+   "chg_pct": -2.57,
+   "yoy_pct": 11.16,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 1268.0
+    },
+    {
+     "month": "2025-10",
+     "value": 1264.0
+    },
+    {
+     "month": "2025-11",
+     "value": 1259.0
+    },
+    {
+     "month": "2025-12",
+     "value": 1258.0
+    },
+    {
+     "month": "2026-01",
+     "value": 1223.0
+    },
+    {
+     "month": "2026-02",
+     "value": 1275.0
+    },
+    {
+     "month": "2026-03",
+     "value": 1304.0
+    },
+    {
+     "month": "2026-04",
+     "value": 1345.0
+    },
+    {
+     "month": "2026-05",
+     "value": 1488.0
+    },
+    {
+     "month": "2026-06",
+     "value": 1522.0
+    },
+    {
+     "month": "2026-07",
+     "value": 1488.0
+    },
+    {
+     "month": "2026-08",
+     "value": 1474.0
+    },
+    {
+     "month": "2026-09",
+     "value": 1442.0
+    },
+    {
+     "month": "2026-10",
+     "value": 1405.0
+    }
+   ]
+  },
+  {
+   "id": "urea",
+   "name_ua": "Карбамід (добриво)",
+   "name_en": "Urea",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 420.0,
+   "prev": 407.5,
+   "chg_pct": 3.07,
+   "yoy_pct": 6.49,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 461.1
+    },
+    {
+     "month": "2025-10",
+     "value": 394.4
+    },
+    {
+     "month": "2025-11",
+     "value": 409.3
+    },
+    {
+     "month": "2025-12",
+     "value": 392.5
+    },
+    {
+     "month": "2026-01",
+     "value": 415.4
+    },
+    {
+     "month": "2026-02",
+     "value": 472.0
+    },
+    {
+     "month": "2026-03",
+     "value": 725.6
+    },
+    {
+     "month": "2026-04",
+     "value": 856.9
+    },
+    {
+     "month": "2026-05",
+     "value": 770.5
+    },
+    {
+     "month": "2026-06",
+     "value": 453.1
+    },
+    {
+     "month": "2026-07",
+     "value": 400.0
+    },
+    {
+     "month": "2026-08",
+     "value": 390.0
+    },
+    {
+     "month": "2026-09",
+     "value": 407.5
+    },
+    {
+     "month": "2026-10",
+     "value": 420.0
+    }
+   ]
+  },
+  {
+   "id": "dap",
+   "name_ua": "DAP (добриво)",
+   "name_en": "DAP",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 803.1,
+   "prev": 800.6,
+   "chg_pct": 0.31,
+   "yoy_pct": 6.51,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 780.6
+    },
+    {
+     "month": "2025-10",
+     "value": 754.0
+    },
+    {
+     "month": "2025-11",
+     "value": 708.3
+    },
+    {
+     "month": "2025-12",
+     "value": 627.5
+    },
+    {
+     "month": "2026-01",
+     "value": 619.2
+    },
+    {
+     "month": "2026-02",
+     "value": 626.5
+    },
+    {
+     "month": "2026-03",
+     "value": 658.3
+    },
+    {
+     "month": "2026-04",
+     "value": 725.3
+    },
+    {
+     "month": "2026-05",
+     "value": 769.5
+    },
+    {
+     "month": "2026-06",
+     "value": 783.8
+    },
+    {
+     "month": "2026-07",
+     "value": 781.3
+    },
+    {
+     "month": "2026-08",
+     "value": 793.5
+    },
+    {
+     "month": "2026-09",
+     "value": 800.6
+    },
+    {
+     "month": "2026-10",
+     "value": 803.1
+    }
+   ]
+  },
+  {
+   "id": "potash",
+   "name_ua": "Калій хлористий",
+   "name_en": "Potassium chloride",
+   "unit": "$/mt",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 357.5,
+   "prev": 367.5,
+   "chg_pct": -2.72,
+   "yoy_pct": 1.56,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 352.5
+    },
+    {
+     "month": "2025-10",
+     "value": 352.0
+    },
+    {
+     "month": "2025-11",
+     "value": 353.8
+    },
+    {
+     "month": "2025-12",
+     "value": 358.3
+    },
+    {
+     "month": "2026-01",
+     "value": 366.0
+    },
+    {
+     "month": "2026-02",
+     "value": 372.5
+    },
+    {
+     "month": "2026-03",
+     "value": 380.6
+    },
+    {
+     "month": "2026-04",
+     "value": 401.3
+    },
+    {
+     "month": "2026-05",
+     "value": 405.0
+    },
+    {
+     "month": "2026-06",
+     "value": 402.5
+    },
+    {
+     "month": "2026-07",
+     "value": 396.5
+    },
+    {
+     "month": "2026-08",
+     "value": 386.9
+    },
+    {
+     "month": "2026-09",
+     "value": 367.5
+    },
+    {
+     "month": "2026-10",
+     "value": 357.5
+    }
+   ]
+  },
+  {
+   "id": "brent",
+   "name_ua": "Нафта Brent (дизель-фактор)",
+   "name_en": "Brent crude",
+   "unit": "$/bbl",
+   "source": "World Bank Pink Sheet",
+   "month": "2026-10",
+   "latest": 125.0,
+   "prev": 116.8,
+   "chg_pct": 7.02,
+   "yoy_pct": 93.2,
+   "series": [
+    {
+     "month": "2025-09",
+     "value": 68.0
+    },
+    {
+     "month": "2025-10",
+     "value": 64.7
+    },
+    {
+     "month": "2025-11",
+     "value": 63.6
+    },
+    {
+     "month": "2025-12",
+     "value": 62.7
+    },
+    {
+     "month": "2026-01",
+     "value": 66.8
+    },
+    {
+     "month": "2026-02",
+     "value": 71.1
+    },
+    {
+     "month": "2026-03",
+     "value": 103.7
+    },
+    {
+     "month": "2026-04",
+     "value": 120.4
+    },
+    {
+     "month": "2026-05",
+     "value": 107.5
+    },
+    {
+     "month": "2026-06",
+     "value": 85.4
+    },
+    {
+     "month": "2026-07",
+     "value": 83.4
+    },
+    {
+     "month": "2026-08",
+     "value": 90.9
+    },
+    {
+     "month": "2026-09",
+     "value": 116.8
+    },
+    {
+     "month": "2026-10",
+     "value": 125.0
+    }
+   ]
+  }
+ ],
+ "status": "ok",
+ "errors": []
+}

@@ -131,7 +131,10 @@ let globalState = {
     lastSensorData: {},
     sitSources: {},          // нові реальні джерела ситуативного центру: { nasa, air, flood, wb }
     _sitExtrasSig: '',       // регіон останнього збору нових джерел
-    _sitExtrasTs: 0          // час останнього збору (тротлінг 5 хв)
+    _sitExtrasTs: 0,         // час останнього збору (тротлінг 5 хв)
+    marketData: null,        // data/market_prices.json (World Bank Pink Sheet + НБУ — готує GitHub Actions)
+    weatherAlerts: null,     // data/weather_alerts.json (офіційний CAP-фід MeteoAlarm — готує GitHub Actions)
+    realNdvi: null           // data/ndvi/ndvi_regions.json (реальний Sentinel-2 L2A через CDSE)
 };
 
 // ==============================================================
@@ -147,6 +150,12 @@ document.addEventListener('DOMContentLoaded', async () => {
 
     // 2. Fetch and render 24h news feeds (Real Google News RSS)
     await fetchNewsFeeds();
+
+    // 2b. Дані, які готує GitHub Actions і кладе JSON у репо (без CORS):
+    //     світові ринки (WB Pink Sheet), MeteoAlarm, реальний Sentinel-2 NDVI
+    fetchWorldMarkets();
+    fetchWeatherAlerts();
+    fetchRealNdvi();
 
     // 3. Render tractor store catalog
     renderTractorCatalog('all');
@@ -196,6 +205,9 @@ async function refreshLiveData() {
     await fetchNewsFeeds();
     updatePrecisionSensors(globalState.currentRegion.lat, globalState.currentRegion.lng);
     fetchRegionsTelemetry(); // оновлення зведеної телеметрії 24 областей
+    fetchWorldMarkets();     // світові ціни (Actions → JSON у репо, без CORS)
+    fetchWeatherAlerts();    // офіційні попередження MeteoAlarm
+    fetchRealNdvi();         // реальний Sentinel-2 NDVI (CDSE)
 }
 
 // ==============================================================
@@ -345,6 +357,23 @@ function renderTicker() {
         `);
     }
 
+    // Світові агро-ціни (World Bank Pink Sheet — готує GitHub Actions → JSON у репо)
+    if (globalState.marketData?.commodities?.length) {
+        for (const id of ['wheat_hrw', 'maize', 'soybeans', 'sun_oil', 'urea']) {
+            const c = globalState.marketData.commodities.find(x => x.id === id);
+            if (!c) continue;
+            const cls = c.chg_pct == null ? 'ticker-diff-up' : (c.chg_pct >= 0 ? 'ticker-diff-up' : 'ticker-diff-down');
+            const mom = c.chg_pct == null ? '—' : `${c.chg_pct >= 0 ? '+' : ''}${c.chg_pct.toFixed(1)}% MoM`;
+            items.push(`
+                <div class="ticker-item">
+                    <span>💹 ${c.name_ua}:</span>
+                    <strong>${c.latest} ${unitUa(c.unit)}</strong>
+                    <span class="${cls}">(${mom} · ${c.month}, World Bank)</span>
+                </div>
+            `);
+        }
+    }
+
     // Render twice for infinite smooth scrolling
     const joined = items.join('');
     tickerContainer.innerHTML = joined + joined;
@@ -355,6 +384,210 @@ function renderTicker() {
 // Тікер і Агро-індекс далі живуть на тому самому live API НБУ.
 
 // ==============================================================
+// 5b. SERVER-PIPELINE DATA: СВІТОВІ РИНКИ · METEOALARM · РЕАЛЬНИЙ NDVI
+//     Ці дані готує GitHub Actions (scripts/market_prices.py,
+//     weather_alerts.py, ndvi_sentinel.py) і кладе JSON у репозиторій —
+//     тому браузер читає їх БЕЗ CORS-блокування. Це знімає обмеження
+//     з коментаря вище («біржові котирування не показуємо») — тепер
+//     показуємо офіційні ціни World Bank Pink Sheet.
+//     Симуляція заборонена: джерело впало → чесний статус «дані недоступні».
+// ==============================================================
+
+const MARKET_UNIT_UA = { '$/mt': '$/т', '$/bbl': '$/бар', '$/kg': '$/кг' };
+
+function unitUa(unit) { return MARKET_UNIT_UA[unit] || unit || ''; }
+
+// Універсальний спарклайн (SVG) для реальних серій даних
+function sparkSVG(values, color, w = 120, h = 34) {
+    if (!values || values.length < 2) return '';
+    const min = Math.min(...values), max = Math.max(...values);
+    const span = (max - min) || 1;
+    const stepX = w / (values.length - 1);
+    const pts = values.map((v, i) =>
+        `${(i * stepX).toFixed(1)},${(h - 3 - ((v - min) / span) * (h - 6)).toFixed(1)}`);
+    return `<svg class="spark-svg" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true">
+        <polyline points="${pts.join(' ')}" fill="none" stroke="${color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.9"/>
+    </svg>`;
+}
+
+// --- СВІТОВІ РИНКИ (World Bank Pink Sheet → data/market_prices.json) ---
+async function fetchWorldMarkets() {
+    try {
+        const res = await fetch('data/market_prices.json?ts=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        globalState.marketData = await res.json();
+        renderWorldMarkets();
+        renderTicker(); // тікер доповнюється світовими цінами
+        console.log('[MARKETS] World Bank Pink Sheet:', globalState.marketData.commodities?.length || 0, 'товарів, status', globalState.marketData.status);
+    } catch (e) {
+        console.warn('[MARKETS] недоступно:', e.message);
+        const grid = document.getElementById('wm-grid');
+        if (grid) grid.innerHTML = '<div class="wm-loading">⚠️ Світові ціни тимчасово недоступні — джерело не відповіло. Тільки курс НБУ.</div>';
+    }
+}
+
+function renderWorldMarkets() {
+    const grid = document.getElementById('wm-grid');
+    const badge = document.getElementById('wm-updated-badge');
+    const md = globalState.marketData;
+    if (!grid || !md) return;
+    const list = md.commodities || [];
+    if (!list.length) {
+        grid.innerHTML = '<div class="wm-loading">⚠️ Світові ціни тимчасово недоступні (World Bank не відповів) — показуємо тільки курс НБУ.</div>';
+        if (badge) badge.textContent = 'OFFLINE';
+        return;
+    }
+    if (badge) {
+        const nbuDate = md.nbu?.date ? ` · НБУ ${md.nbu.date}` : '';
+        badge.textContent = `WB ${list[0]?.month || ''}${nbuDate}`;
+    }
+    grid.innerHTML = list.map(c => {
+        const up = c.chg_pct != null && c.chg_pct >= 0;
+        const cls = c.chg_pct == null ? '' : (up ? 'up' : 'down');
+        const mom = c.chg_pct == null ? '—' : `${up ? '+' : ''}${c.chg_pct.toFixed(1)}%`;
+        const yoy = c.yoy_pct == null ? '' : `<span class="wm-yoy">р/р ${c.yoy_pct >= 0 ? '+' : ''}${c.yoy_pct.toFixed(1)}%</span>`;
+        const color = c.chg_pct == null ? 'var(--text-muted)' : (up ? '#10b981' : '#e1251b');
+        const vals = (c.series || []).map(p => p.value);
+        return `
+        <div class="wm-card">
+            <div class="wm-name">${c.name_ua}</div>
+            <div class="wm-value-row">
+                <span class="wm-value">${c.latest}</span>
+                <span class="wm-unit">${unitUa(c.unit)}</span>
+                <span class="wm-chg ${cls}">${mom} MoM</span>
+            </div>
+            ${sparkSVG(vals, color)}
+            <div class="wm-meta"><span>${c.month} · World Bank</span>${yoy}</div>
+        </div>`;
+    }).join('') + nbuMarketCard();
+}
+
+function nbuMarketCard() {
+    const n = globalState.marketData?.nbu;
+    if (!n) return '';
+    return `
+    <div class="wm-card wm-card-nbu">
+        <div class="wm-name">Курс НБУ (офіційний)</div>
+        <div class="wm-value-row">
+            <span class="wm-value">${n.usd ?? '—'}</span>
+            <span class="wm-unit">₴/USD</span>
+            <span class="wm-chg up">${n.date || ''}</span>
+        </div>
+        <div class="wm-meta"><span>EUR ${n.eur ?? '—'} ₴ · PLN ${n.pln ?? '—'} ₴</span><span>bank.gov.ua</span></div>
+    </div>`;
+}
+
+// --- METEOALARM (офіційний CAP-фід → data/weather_alerts.json) ---
+async function fetchWeatherAlerts() {
+    try {
+        const res = await fetch('data/weather_alerts.json?ts=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        globalState.weatherAlerts = await res.json();
+    } catch (e) {
+        globalState.weatherAlerts = { status: 'error', errors: [e.message], count: 0, warnings: [] };
+    }
+    renderMeteoAlarmPanel();
+}
+
+function fmtAlertTime(iso) {
+    if (!iso) return '—';
+    try { return new Date(iso).toLocaleString('uk-UA', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }); }
+    catch { return iso; }
+}
+
+function renderMeteoAlarmPanel() {
+    const list = document.getElementById('ma-list');
+    const badge = document.getElementById('ma-count-badge');
+    const wa = globalState.weatherAlerts;
+    if (!list || !wa) return;
+    if (wa.status === 'error') {
+        list.innerHTML = `<div class="ma-empty warn">⚠️ Фід MeteoAlarm зараз недоступний (${(wa.errors || [])[0] || 'мережева помилка'}). Попередження не показуємо — жодних неперевірених даних.</div>`;
+        if (badge) badge.textContent = 'OFFLINE';
+        return;
+    }
+    const items = wa.warnings || [];
+    if (badge) badge.textContent = items.length ? `${items.length} АКТИВНИХ` : '0 — ЯСНО';
+    if (!items.length) {
+        list.innerHTML = `<div class="ma-empty ok">✅ Активних попереджень MeteoAlarm для України немає (стан на ${fmtAlertTime(wa.updated_at)}). Джерело: офіційний CAP-фід EUMETNET.</div>`;
+        return;
+    }
+    list.innerHTML = items.map(w => `
+        <div class="ma-item" style="--ma-color:${w.color}">
+            <span class="ma-chip" title="${w.level_ua}"></span>
+            <div class="ma-body">
+                <div class="ma-title">${w.event_ua} <span class="ma-area">${w.area_ua}${w.areas_count > 1 ? ` +${w.areas_count - 1}` : ''}</span></div>
+                <div class="ma-meta">${w.level_ua} · до ${fmtAlertTime(w.expires)} · ${w.hint_ua}</div>
+            </div>
+            <a class="ma-link" href="https://meteoalarm.org" target="_blank" rel="noopener">meteoalarm.org ↗</a>
+        </div>
+    `).join('');
+}
+
+// --- РЕАЛЬНИЙ SENTINEL-2 NDVI (CDSE → data/ndvi/ndvi_regions.json) ---
+async function fetchRealNdvi() {
+    try {
+        const res = await fetch('data/ndvi/ndvi_regions.json?ts=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        globalState.realNdvi = await res.json();
+    } catch (e) {
+        console.warn('[NDVI] реальні дані недоступні:', e.message);
+        globalState.realNdvi = null;
+    }
+    updateNdviStatusPill();
+    if (openDashKey) refreshOpenDashboard(); // відкритий дашборд області → одразу з реальними значеннями
+    if (typeof computeAndDisplayAgroIndex === 'function' && globalState.realNdvi?.status === 'live') {
+        try { computeAndDisplayAgroIndex(); } catch (e) { /* перерахунок за розкладом */ }
+    }
+}
+
+function updateNdviStatusPill() {
+    const pill = document.getElementById('ndvi-status-pill');
+    if (!pill) return;
+    const d = globalState.realNdvi;
+    if (d?.status === 'live') {
+        const cnt = Object.keys(d.regions || {}).length;
+        const any = Object.values(d.regions || {})[0];
+        pill.textContent = `🛰️ SENTINEL-2 NDVI LIVE · ${cnt} обл. · до ${any?.composite_to || '—'}`;
+        pill.className = 'ndvi-status-pill live';
+        pill.title = 'Реальні дані Sentinel-2 L2A · Copernicus Data Space Ecosystem';
+    } else if (d?.status === 'no_credentials') {
+        pill.textContent = '🛰️ NDVI: підключіть CDSE (Secrets → SENTINEL_CDSE_*)';
+        pill.className = 'ndvi-status-pill setup';
+        pill.title = d.message || '';
+    } else {
+        pill.textContent = '🛰️ NDVI: дані недоступні';
+        pill.className = 'ndvi-status-pill error';
+        pill.title = (d?.errors || [])[0] || '';
+    }
+}
+
+// Реальні значення по області (Sentinel-2 CDSE) з чесним фолбеком на довідкові SAT_REGIONS
+function getSatRegionData(code) {
+    const stat = SAT_REGIONS[code] || SAT_REGIONS.all;
+    const real = globalState.realNdvi?.status === 'live' ? (globalState.realNdvi.regions?.[code] ?? null) : null;
+    if (real && real.ndvi != null) {
+        return {
+            ndvi: real.ndvi,
+            ndwi: real.ndwi ?? stat.ndwi,
+            ci: real.cire ?? stat.ci,
+            real: true,
+            realDate: real.composite_to || null,
+            validPct: real.valid_pct ?? null,
+            series: real.series || [],
+            name: stat.name
+        };
+    }
+    return { ndvi: stat.ndvi, ndwi: stat.ndwi, ci: stat.ci, real: false, realDate: null, validPct: null, series: [], name: stat.name };
+}
+
+function getSatNdvi(code) { return getSatRegionData(code || currentSatRegion)?.ndvi ?? null; }
+
+function ndviSparkSVG(series) {
+    if (!series || series.length < 3) return '';
+    return sparkSVG(series.map(p => p.ndvi), '#10b981', 220, 44);
+}
+
+// ==============================================================
 
 // 6. 24-HOUR LIVE NEWS ENGINE (UA & EN, NO STUBS)
 //    EN-стрічка: автопереклад заголовків українською (Google Translate,
@@ -363,7 +596,10 @@ function renderTicker() {
 
 async function fetchNewsFeeds() {
     try {
-        const res = await fetch('data/news_feed.json');
+        // Cache-buster: без нього браузер може віддавати закешовану копію
+        // news_feed.json (GitHub Pages віддає Cache-Control: max-age=600),
+        // і щойно опубліковані новини не з'являються до hard reload.
+        const res = await fetch('data/news_feed.json?ts=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         globalState.newsData = data;
@@ -797,7 +1033,8 @@ function fmtTempVal(v) {
 
 // ---- Метрики супутника Sentinel-2 L2A (детерміновані від NDVI регіону) ----
 function computeSatMetrics(code) {
-    const r = SAT_REGIONS[code] || SAT_REGIONS.all;
+    // Реальні значення Sentinel-2 (CDSE) з чесним фолбеком на довідкові
+    const r = getSatRegionData(code);
     const t = regionTelemetry[code];
     const ndvi = r.ndvi, ndwi = r.ndwi, ci = r.ci;
     const canopy = Math.min(96, Math.round(ndvi * 122));
@@ -811,7 +1048,8 @@ function computeSatMetrics(code) {
     else if (ndvi >= 0.50) { phase = 'Слабка вегетація';  phaseClass = 'warn'; }
     else                   { phase = 'Стрес рослин';      phaseClass = 'bad'; }
     const ndviClass = ndvi >= 0.75 ? 'good' : (ndvi >= 0.55 ? 'warn' : 'bad');
-    return { ndvi, ndwi, ci, canopy, biomass, lai, clouds, phase, phaseClass, ndviClass };
+    return { ndvi, ndwi, ci, canopy, biomass, lai, clouds, phase, phaseClass, ndviClass,
+             real: r.real, realDate: r.realDate, validPct: r.validPct, series: r.series, regionName: r.name };
 }
 
 function ndviQualityLabel(ndvi) {
@@ -907,7 +1145,10 @@ function renderOblastDashHTML(code) {
             <div class="od-sec">
                 <div class="od-sec-title">🛰️ Супутниковий моніторинг <span class="od-sec-tag">SENTINEL-2 L2A</span></div>
                 <div class="od-grid">${satTiles}</div>
-                <div class="od-pass">🛰️ Sentinel-2 · довідковий NDVI поточного сезону · Фаза рослин: ${s.phase}</div>
+                ${s.real
+                    ? `<div class="od-pass real">🛰️ <b>РЕАЛЬНИЙ Sentinel-2 L2A</b> · Copernicus CDSE · композит до ${s.realDate || '—'} · валідні пікселі ${s.validPct ?? '—'}% · Фаза: ${s.phase}</div>`
+                      + (ndviSparkSVG(s.series) ? `<div class="od-ndvi-spark"><span class="od-spark-lbl">Динаміка NDVI · 180 днів (10-денні інтервали, Sentinel-2)</span>${ndviSparkSVG(s.series)}</div>` : '')
+                    : `<div class="od-pass">🛰️ Sentinel-2 · довідковий NDVI (реальні дані CDSE ще не підключені) · Фаза рослин: ${s.phase}</div>`}
             </div>
 
             <div class="od-sec">
@@ -2072,7 +2313,7 @@ function computeAndDisplayAgroIndex() {
     // Жодних Math.random(). Відсутні дані → компонент «—» і вага перерозподіляється між рештою.
     const s = globalState.lastSensorData || {};
     const src = globalState.sitSources || {};
-    const ndvi = SAT_REGIONS[currentSatRegion]?.ndvi ?? null;
+    const ndvi = getSatNdvi(currentSatRegion); // реальний Sentinel-2 з фолбеком
 
     // 1. Агроклімат — реальні показники Open-Meteo (температура, вологість, VPD)
     let climateScore = null;
@@ -2259,7 +2500,8 @@ function renderAiSituationReport(comps, composite) {
     const s = globalState.lastSensorData || {};
     const src = globalState.sitSources || {};
     const region = globalState.currentRegion?.name || 'УКРАЇНА';
-    const ndvi = SAT_REGIONS[currentSatRegion]?.ndvi ?? null;
+    const ndviInfo = getSatRegionData(currentSatRegion);
+    const ndvi = ndviInfo.ndvi;
     const cells = [];
 
     // 🌡️ Агроклімат
@@ -2364,8 +2606,9 @@ function renderAiSituationReport(comps, composite) {
     // 🌾 NDVI
     if (ndvi != null) {
         cells.push({
-            icon: '🌾', title: 'Вегетація (NDVI)', source: 'Sentinel-2 довідковий',
-            values: `NDVI ${ndvi.toFixed(2)} · зона: ${currentSatRegion === 'all' ? 'вся Україна' : (SAT_REGIONS[currentSatRegion]?.name || '—')}`,
+            icon: '🌾', title: 'Вегетація (NDVI)',
+            source: ndviInfo.real ? `Sentinel-2 L2A · CDSE (реальний, композит до ${ndviInfo.realDate})` : 'Sentinel-2 довідковий',
+            values: `NDVI ${ndvi.toFixed(2)} · зона: ${currentSatRegion === 'all' ? 'вся Україна' : (ndviInfo.regionName || '—')}${ndviInfo.real && ndviInfo.validPct != null ? ` · валідні ${ndviInfo.validPct}%` : ''}`,
             verdict: ndvi >= 0.7 ? 'Щільний рослинний покрив — зона у фазі активної вегетації.'
                 : ndvi >= 0.5 ? 'Помірний покрив: культури на початку вегетації або після збирання.'
                 : 'Розріджений покрив: поза вегетацією або стрес посівів.'
@@ -3024,21 +3267,22 @@ function generateAIRecommendations() {
         }
     }
 
-    const ndvi = SAT_REGIONS[currentSatRegion]?.ndvi ?? null;
+    const ndvi = getSatNdvi(currentSatRegion); // реальний Sentinel-2 з фолбеком
+    const ndviSrc = getSatRegionData(currentSatRegion);
     if (ndvi != null) {
         if (ndvi >= 0.7) {
             recs.push({
                 priority: 'info',
                 title: '🌾 Щільний рослинний покрив',
                 desc: `NDVI ${ndvi.toFixed(2)} — зона у фазі активної вегетації. Сприятливий період для моніторингу врожайності та планування збирання.`,
-                sources: `Sentinel-2 · NDVI ${ndvi.toFixed(2)}`
+                sources: `${ndviSrc.real ? 'Sentinel-2 L2A · CDSE (реальний)' : 'Sentinel-2 довідковий'} · NDVI ${ndvi.toFixed(2)}`
             });
         } else if (ndvi < 0.4) {
             recs.push({
                 priority: 'info',
                 title: '🌾 Розріджений рослинний покрив',
                 desc: `NDVI ${ndvi.toFixed(2)} — поза активною вегетацією або стрес посівів. Перевірте причину (збирання завершено, посуха, хвороби).`,
-                sources: `Sentinel-2 · NDVI ${ndvi.toFixed(2)}`
+                sources: `${ndviSrc.real ? 'Sentinel-2 L2A · CDSE (реальний)' : 'Sentinel-2 довідковий'} · NDVI ${ndvi.toFixed(2)}`
             });
         }
     }
