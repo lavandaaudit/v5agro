@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-02T15:35:45+00:00",
+ "updated_at": "2026-12-03T08:19:41+00:00",
  "generator": "scripts/market_prices.py",
  "sources": {
   "pink_sheet": {
    "name": "World Bank Commodity Price Data (Pink Sheet)",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
    "status": "ok",
-   "updated": "Updated on November 03, 2026"
+   "updated": "Updated on December 02, 2026"
   },
   "nbu": {
    "name": "НБУ (bank.gov.ua)",
@@ -27,16 +27,12 @@
    "name_en": "Wheat US HRW",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 317.0,
-   "prev": 347.0,
-   "chg_pct": -8.65,
-   "yoy_pct": 37.35,
+   "month": "2026-11",
+   "latest": 281.0,
+   "prev": 317.0,
+   "chg_pct": -11.36,
+   "yoy_pct": 14.27,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 233.8
-    },
     {
      "month": "2025-10",
      "value": 230.8
@@ -88,6 +84,10 @@
     {
      "month": "2026-10",
      "value": 317.0
+    },
+    {
+     "month": "2026-11",
+     "value": 281.0
     }
    ]
   },
@@ -97,16 +97,12 @@
    "name_en": "Wheat US SRW",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 260.3,
-   "prev": 278.6,
-   "chg_pct": -6.57,
-   "yoy_pct": 24.37,
+   "month": "2026-11",
+   "latest": 239.4,
+   "prev": 260.3,
+   "chg_pct": -8.03,
+   "yoy_pct": 6.31,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 207.0
-    },
     {
      "month": "2025-10",
      "value": 209.3
@@ -158,6 +154,10 @@
     {
      "month": "2026-10",
      "value": 260.3
+    },
+    {
+     "month": "2026-11",
+     "value": 239.4
     }
    ]
   },
@@ -167,16 +167,12 @@
    "name_en": "Maize",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 226.5,
-   "prev": 239.6,
-   "chg_pct": -5.47,
-   "yoy_pct": 14.34,
+   "month": "2026-11",
+   "latest": 211.8,
+   "prev": 220.3,
+   "chg_pct": -3.86,
+   "yoy_pct": 4.85,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 197.4
-    },
     {
      "month": "2025-10",
      "value": 198.1
@@ -227,7 +223,11 @@
     },
     {
      "month": "2026-10",
-     "value": 226.5
+     "value": 220.3
+    },
+    {
+     "month": "2026-11",
+     "value": 211.8
     }
    ]
   },
@@ -237,16 +237,12 @@
    "name_en": "Soybeans",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 515.0,
-   "prev": 524.0,
-   "chg_pct": -1.72,
-   "yoy_pct": 27.48,
+   "month": "2026-11",
+   "latest": 508.0,
+   "prev": 515.0,
+   "chg_pct": -1.36,
+   "yoy_pct": 13.9,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 404.0
-    },
     {
      "month": "2025-10",
      "value": 404.0
@@ -298,6 +294,10 @@
     {
      "month": "2026-10",
      "value": 515.0
+    },
+    {
+     "month": "2026-11",
+     "value": 508.0
     }
    ]
   },
@@ -307,16 +307,12 @@
    "name_en": "Soybean oil",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 1546.0,
-   "prev": 1615.0,
-   "chg_pct": -4.27,
-   "yoy_pct": 36.57,
+   "month": "2026-11",
+   "latest": 1420.0,
+   "prev": 1546.0,
+   "chg_pct": -8.15,
+   "yoy_pct": 25.89,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 1159.0
-    },
     {
      "month": "2025-10",
      "value": 1132.0
@@ -368,6 +364,10 @@
     {
      "month": "2026-10",
      "value": 1546.0
+    },
+    {
+     "month": "2026-11",
+     "value": 1420.0
     }
    ]
   },
@@ -377,16 +377,12 @@
    "name_en": "Sunflower oil",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 1413.0,
-   "prev": 1393.0,
-   "chg_pct": 1.44,
-   "yoy_pct": 3.67,
+   "month": "2026-11",
+   "latest": 1463.0,
+   "prev": 1428.0,
+   "chg_pct": 2.45,
+   "yoy_pct": 7.57,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 1312.0
-    },
     {
      "month": "2025-10",
      "value": 1363.0
@@ -437,7 +433,11 @@
     },
     {
      "month": "2026-10",
-     "value": 1413.0
+     "value": 1428.0
+    },
+    {
+     "month": "2026-11",
+     "value": 1463.0
     }
    ]
   },
@@ -447,16 +447,12 @@
    "name_en": "Rapeseed oil",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 1405.0,
-   "prev": 1442.0,
-   "chg_pct": -2.57,
-   "yoy_pct": 11.16,
+   "month": "2026-11",
+   "latest": 1433.0,
+   "prev": 1422.0,
+   "chg_pct": 0.77,
+   "yoy_pct": 13.82,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 1268.0
-    },
     {
      "month": "2025-10",
      "value": 1264.0
@@ -507,7 +503,11 @@
     },
     {
      "month": "2026-10",
-     "value": 1405.0
+     "value": 1422.0
+    },
+    {
+     "month": "2026-11",
+     "value": 1433.0
     }
    ]
   },
@@ -517,16 +517,12 @@
    "name_en": "Urea",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 420.0,
-   "prev": 407.5,
-   "chg_pct": 3.07,
-   "yoy_pct": 6.49,
+   "month": "2026-11",
+   "latest": 414.4,
+   "prev": 420.0,
+   "chg_pct": -1.33,
+   "yoy_pct": 1.25,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 461.1
-    },
     {
      "month": "2025-10",
      "value": 394.4
@@ -578,6 +574,10 @@
     {
      "month": "2026-10",
      "value": 420.0
+    },
+    {
+     "month": "2026-11",
+     "value": 414.4
     }
    ]
   },
@@ -587,16 +587,12 @@
    "name_en": "DAP",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 803.1,
-   "prev": 800.6,
-   "chg_pct": 0.31,
-   "yoy_pct": 6.51,
+   "month": "2026-11",
+   "latest": 779.8,
+   "prev": 803.1,
+   "chg_pct": -2.9,
+   "yoy_pct": 10.09,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 780.6
-    },
     {
      "month": "2025-10",
      "value": 754.0
@@ -648,6 +644,10 @@
     {
      "month": "2026-10",
      "value": 803.1
+    },
+    {
+     "month": "2026-11",
+     "value": 779.8
     }
    ]
   },
@@ -657,16 +657,12 @@
    "name_en": "Potassium chloride",
    "unit": "$/mt",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 357.5,
-   "prev": 367.5,
-   "chg_pct": -2.72,
-   "yoy_pct": 1.56,
+   "month": "2026-11",
+   "latest": 354.3,
+   "prev": 357.5,
+   "chg_pct": -0.9,
+   "yoy_pct": 0.14,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 352.5
-    },
     {
      "month": "2025-10",
      "value": 352.0
@@ -718,6 +714,10 @@
     {
      "month": "2026-10",
      "value": 357.5
+    },
+    {
+     "month": "2026-11",
+     "value": 354.3
     }
    ]
   },
@@ -727,16 +727,12 @@
    "name_en": "Brent crude",
    "unit": "$/bbl",
    "source": "World Bank Pink Sheet",
-   "month": "2026-10",
-   "latest": 125.0,
-   "prev": 116.8,
-   "chg_pct": 7.02,
-   "yoy_pct": 93.2,
+   "month": "2026-11",
+   "latest": 95.3,
+   "prev": 125.0,
+   "chg_pct": -23.76,
+   "yoy_pct": 49.84,
    "series": [
-    {
-     "month": "2025-09",
-     "value": 68.0
-    },
     {
      "month": "2025-10",
      "value": 64.7
@@ -788,6 +784,10 @@
     {
      "month": "2026-10",
      "value": 125.0
+    },
+    {
+     "month": "2026-11",
+     "value": 95.3
     }
    ]
   }
