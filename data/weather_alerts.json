@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-03T18:02:50+00:00",
+ "updated_at": "2026-12-04T09:37:51+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 6,
+ "count": 4,
  "max_severity": "Moderate",
  "warnings": [
   {
@@ -73,40 +73,6 @@
    "areas_count": 10,
    "effective": "2026-12-03T10:41:23+00:00",
    "expires": "2026-12-04T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261203125538.QK8K0aanA7IQY0X8L8Bt",
-   "event_en": "Roadway icing warning",
-   "event_ua": "Roadway icing warning",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Autonomous Republic of Crimea, Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Donetsk oblast, Ivano-Frankivsk oblast, Kharkiv oblast, Kherson oblast, Khmelnytskyi oblast, Kirovohrad oblast, Kyiv oblast and city, Luhansk oblast, Lviv oblast, Mykolaiv oblast, Odessa oblast, Poltava oblast, Rivne oblast, Sumy oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast, Zaporizhia oblast, Zhytomyr oblast",
-   "area_ua": "Крим",
-   "areas_count": 25,
-   "effective": "2026-12-03T12:55:38+00:00",
-   "expires": "2026-12-04T09:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261203125605.QK8K0aanA7IQY0X8L8Bt",
-   "event_en": "Roadway icing warning",
-   "event_ua": "Roadway icing warning",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Autonomous Republic of Crimea, Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Donetsk oblast, Ivano-Frankivsk oblast, Kharkiv oblast, Kherson oblast, Khmelnytskyi oblast, Kirovohrad oblast, Kyiv oblast and city, Luhansk oblast, Lviv oblast, Mykolaiv oblast, Odessa oblast, Poltava oblast, Rivne oblast, Sumy oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast, Zaporizhia oblast, Zhytomyr oblast",
-   "area_ua": "Крим",
-   "areas_count": 25,
-   "effective": "2026-12-03T12:56:05+00:00",
-   "expires": "2026-12-04T09:00:00+00:00",
    "certainty": "Likely",
    "urgency": "Future",
    "link": ""
