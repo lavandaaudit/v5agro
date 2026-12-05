@@ -1,31 +1,14 @@
 {
- "updated_at": "2026-12-04T18:58:02+00:00",
+ "updated_at": "2026-12-05T01:44:06+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 4,
+ "count": 3,
  "max_severity": "Moderate",
  "warnings": [
-  {
-   "id": "2.49.0.0.804.0.GB.261204101822.0U4b2S0s8xCI5cbM8sdx",
-   "event_en": "Wind warning",
-   "event_ua": "Пориви вітру",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Port of Chornomorsk, Port of Odessa, Port of Pivdenny",
-   "area_ua": "Port of Chornomorsk",
-   "areas_count": 3,
-   "effective": "2026-12-04T10:18:22+00:00",
-   "expires": "2026-12-05T00:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
   {
    "id": "2.49.0.0.804.0.GB.261204101822.3mcWdbbqLa6Zmdwf62YT",
    "event_en": "Wave height warning",
