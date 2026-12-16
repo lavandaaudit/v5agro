@@ -1,31 +1,14 @@
 {
- "updated_at": "2026-12-16T17:53:58+00:00",
+ "updated_at": "2026-12-16T23:57:33+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 3,
+ "count": 2,
  "max_severity": "Moderate",
  "warnings": [
-  {
-   "id": "2.49.0.0.804.0.GB.261216111410.aK6CjRAHI94N04FzHli9",
-   "event_en": "Roadway icing warning",
-   "event_ua": "Roadway icing warning",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Chernivtsi oblast, Ivano-Frankivsk oblast, Khmelnytskyi oblast, Lviv oblast, Rivne oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast, Zhytomyr oblast",
-   "area_ua": "Буковина",
-   "areas_count": 10,
-   "effective": "2026-12-16T11:14:10+00:00",
-   "expires": "2026-12-16T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
   {
    "id": "2.49.0.0.804.0.GB.261216111410.F76cYYDp08ipcj002WAx",
    "event_en": "Fog warning",
