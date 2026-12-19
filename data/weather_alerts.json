@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-19T00:24:39+00:00",
+ "updated_at": "2026-12-19T06:05:20+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 9,
+ "count": 8,
  "max_severity": "Moderate",
  "warnings": [
   {
@@ -56,23 +56,6 @@
    "areas_count": 6,
    "effective": "2026-12-18T10:18:27+00:00",
    "expires": "2026-12-19T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261218101827.mOT9lCS0O5k0zoaO2XFd",
-   "event_en": "Visibility warning",
-   "event_ua": "Visibility warning",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Danube Delta, Dnieper-Bug estuary, Dniester estuary, Karkinitsky gulf, Open sea of Northwestern area of Black sea, Zmiinyi Island",
-   "area_ua": "Морські зони",
-   "areas_count": 6,
-   "effective": "2026-12-18T10:18:27+00:00",
-   "expires": "2026-12-19T06:00:00+00:00",
    "certainty": "Likely",
    "urgency": "Future",
    "link": ""
