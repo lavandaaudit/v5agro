@@ -1,48 +1,14 @@
 {
- "updated_at": "2026-12-21T14:56:33+00:00",
+ "updated_at": "2026-12-21T22:31:18+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 7,
+ "count": 5,
  "max_severity": "Moderate",
  "warnings": [
-  {
-   "id": "2.49.0.0.804.0.GB.261221112208.NjJk2GG9yKu930P9I093",
-   "event_en": "Wave height warning",
-   "event_ua": "Хвилювання моря",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Port of Pivdenny",
-   "area_ua": "Port of Pivdenny",
-   "areas_count": 1,
-   "effective": "2026-12-21T11:22:08+00:00",
-   "expires": "2026-12-21T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261221112208.2ylTWF68oGVSPWGZp7em",
-   "event_en": "Wave height warning",
-   "event_ua": "Хвилювання моря",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Danube Delta, Karkinitsky gulf, Open sea of Crimean area of Black sea, Open sea of Northwestern area of Black sea, Southern Crimean area, Western Crimean area, Zmiinyi Island",
-   "area_ua": "Морські зони",
-   "areas_count": 7,
-   "effective": "2026-12-21T11:22:08+00:00",
-   "expires": "2026-12-21T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
   {
    "id": "2.49.0.0.804.0.GB.261221112208.4pEnuflFOu3hP1S0T5Yc",
    "event_en": "Wind warning",
