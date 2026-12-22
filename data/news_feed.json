@@ -1,9 +1,90 @@
 {
-  "updated_at": "2026-12-22T11:23:41.950811+00:00",
+  "updated_at": "2026-12-22T19:11:56.080295+00:00",
   "period": "24h",
   "ua_count": 19,
   "en_count": 80,
   "ua": [
+    {
+      "title": "Податки для аграріїв у 2027 році: на які послаблення чекати фермерам",
+      "source": "Факти ICTV",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOFFzcnZVR0FaS2VFWjRxbTRicE1yb25oYV9xemtqd0xTNGNrTm5nZ2hMTW5zNjhVNlhabjZNY0pDRkkwT2xTUFBsU2ViZC1pRjh4LTlKa1VUenlDamZYYnFVbTFmdktkWkptdnpsME9ZVVZLLU1kQmRYYnE1THNhYW5OaDZTTHpwM2liLXFkY1o2MDdCUEp3R0hqckVUSElrUDd2SDU4ZUtHeG1ldm5sTktsUHIyYXBBY0JaMVNDOTNCX1nSAcgBQVVfeXFMTjY2RmpMV2s2NWh2Qnk2OGc4VEtxWHNTdlBYVHZLdVEwZ3BKNXJrbVJUSVlnSi1OR2hzYjBfMHdfOUY3Q096MG5Obkh2akozX1NCcXhQNjJSWWlyREJleVp3eTRuMGVXYmZTczhtWHVqUTJGZHRBdkxEZHRxaHZBNElpZDN4NFBkaHVOYlRsU1Y5NnFuMHkyMXVQSnlCT0laRDNlQmhqb0pzUFpaZk4xVVd5SDZKTDBXZWhYSl82ZUZsd1B0MmlHTFc?oc=5",
+      "pubDate": "2026-12-22T18:45:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 18:45:00 GMT",
+      "category": "Фінанси та Держпідтримка",
+      "hours_ago": 0.45
+    },
+    {
+      "title": "Молдова може відкрити ринок для українського зерна без ліцензій із 2027 року",
+      "source": "Delo.ua",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUU5LakpXQ1ZsM0xXNWFzcW5PN2x2YW9BUllYamZkMHFoRXpuWlBFQWFtbUx2TlJybndBb2wxU1ppQVNFdHRybXVaTEk1YUNwRTN6ajE3eHd1NFp4emlkREx0TUU3aXQ1X015Tm03ZFUxUjFJYk1uTHVyNXZGbTJZcFZZSGhFQVpiTEhWcVhaS2dTSEJfVGFBeVNya0J4TGJlamd1R0ktWk5tZw?oc=5",
+      "pubDate": "2026-12-22T16:41:37+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:41:37 GMT",
+      "category": "Агро Ринок",
+      "hours_ago": 2.51
+    },
+    {
+      "title": "Кіровоградщина посіла сьоме місце в Україні за обсягом зібраного зерна: підсумки 2026 року",
+      "source": "Суспільне | Новини",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZ29LbjVBSHJFUF9PamlrNkxlNXpkQzNtUVg0SnIwUmlDX25MUWVaM2xrVHgyeFY1SGlQTUJ3cFBFcTVvcmVHdmduTkxlODBFYjdXMV9RX3FsRWt3SmdHLVBtTVpCOV95SGp4bENGS29ES05pUUpUSm9oQnUzeWNPc1k3VGd2Q256eENlbnJGbUhFWF9FbVQ2QUg4UmI1Q3VfTnNUNGprS3pVbXY0TTNoUjdYQW9hLTkzZDBaVzNCaVM0QVJGZnRmaENKZGl3WXPSAdQBQVVfeXFMTmwtZG1PSk5nREloejlvb0VoR3g4QjFuRjdOQjRRaWxxNW84WFFpemd3blUxVFdCR2NnNGhOdnRfUkI0T0R1TmtfMnVWNjEzVS14T3NXcHlkOG5LODlEN3JYZHh0S0hxbkk1eXcxal9xbVJkU19HV182dWpwdVRVajl6d2lTWENQOXFveFhsSkVYazNFdnJhYWM5WHkyYUFvdTlYTmZRYllLa0ZscnhfRlZ4b2ctbjFRSThxa1pqUmlISEVrb2N6QkdFczE1dW1WZ05rZDk?oc=5",
+      "pubDate": "2026-12-22T16:38:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:38:00 GMT",
+      "category": "АПК України",
+      "hours_ago": 2.57
+    },
+    {
+      "title": "Україна нарощує експорт усіх основних олійних культур",
+      "source": "AgroPortal.ua",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPanZoZ2xoVF85a0k3ZW0yalExeF83QmgzbVdmV0wtWDdaWmxQamRPZGNSX2xaSmg1Vl9adDBOeldPU2dpemtBbWQ5a0daN0pVRXpER2lZYzJiVzg1d2VjdWo5Y25Jdk12Q2tDNE9ESkF5VXpHQU1BSjVKM25IYzh6UV9mXzVzVkxmWDlXd2o5MFc3WnRLSk5J?oc=5",
+      "pubDate": "2026-12-22T16:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:00:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 3.2
+    },
+    {
+      "title": "Як Україна підтримує аграрний експорт попри російські атаки на порти",
+      "source": "Новини аграрного бізнесу",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNWdrWjV6M1RvQm4xcU9qbDY1ZHZLRS14dGNZVEFfRjNLSnZBdThydGUzaUZKcWlBRHk1RE8zMHBCZVF3YnpLSkNyX1lENXdIUWJXUnJVbV9OQ1pNb1ZCVHUyU2R4Uy1fN25WRkpTZ3dNaElLV0NXMUlRWi1rMm9FY19LY0Y0YTF5SkJLMWJqa1Q5dmFackhzZ25jVC0?oc=5",
+      "pubDate": "2026-12-22T15:04:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:04:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 4.13
+    },
+    {
+      "title": "Україна експортувала 1,181 млн тонн зернових у грудні",
+      "source": "Ukrainian Shipping Magazine",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1MlFwVS0zUjFKNE84NlAyUGZHQUdST2FWLXNPZUg2WWd6TTctaVBINmY3YnUwZFMwOG90alpjRWQ3VUVLLUhrRGVtYVBEeDZMNW9WQWpja3NRdkZ2YXNJVDlVRWY3a1dLbFVvekdkcWdjZnBiVE94SFJvZWY?oc=5",
+      "pubDate": "2026-12-22T14:53:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:53:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 4.32
+    },
+    {
+      "title": "Програма 5-7-9: аграрії за тиждень взяли 350 млн грн",
+      "source": "Ukr.net",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HQTRKMkdGOFpGa3JRWEFYRDI2Y1ZYYVh3MEUyUm0xUVQ3YjNSR1BvekZCOXIwVWtGclRnY3BWLVZ6RWVRRFdMZEp1d0lSVUI5V2UtUTNjYXVsbHY1RDItbHJyUmpTclhx?oc=5",
+      "pubDate": "2026-12-22T14:30:58+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:30:58 GMT",
+      "category": "АПК України",
+      "hours_ago": 4.68
+    },
+    {
+      "title": "Український експорт скоротився до $35,4 млрд: машини та устаткування випередили металургійну продукцію",
+      "source": "Борг.Експерт",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVkFlNEJlQ0owbDFkSDdHUUdCVXh2bkRiYUswaDBUUGlRUmgwd1RSb3pzc1pJd1dPUktPZks4a2ZZOElFSnlTT2RPeTQwOTFIcnRKelQza2w2Tm14MFFKRGpqMUFlZ1FMa1ZCRWhWcXdCU1kwdFU4Z1dBWmVTdlZVZy1YMVRIcUNUT2VlSUxhSm5EQzhuZEt6QVc0cC1FNnllMi1YaFE0OW1ESXJLZU9WOXRfUC00LU1kZEJQSXdFQS0wbXlzNTlsUjExVHI?oc=5",
+      "pubDate": "2026-12-22T14:18:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:18:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 4.9
+    },
+    {
+      "title": "Український експорт отримав 11,56 млрд грн державної підтримки",
+      "source": "Агрополіт",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcHZIUEU5T1hqVWMtMy1yNUNJSTA4SFdORUIyZENJMUItbVZLMk03b3ZGeFRjTDNpX1NvZ3hMUExoSzgyWURpV1RTQTN6N2RabFZZRlUxUE5BcFRqb1lZVThqb2FET0swdEU1cl9raG5RVC1BMTk3OFdrOURjd3V2YTJwWnBTQzk0cmZTdi1JTEhSbDNPalZIaHpYNNIBowFBVV95cUxOSWFBeHYtbzJXa2VBWlVFWFNTS0lHdTlJZ3hMM054a1Z0aGRMc2VKNS1ESUNHQlNkTGpMZU9Ub2VoQmhEaHhrMU1QUmZkZkV0YjMzSm5KTTdiUldtMnllSXUwNWlnWUxuN0NKWU5raVA1NmRmUDZtV0FsXzlIS3NjWWZnZ1dfT1FTRkFYLXBlU0ZqZWpQc1NORlM3djRoSG9VRllZ?oc=5",
+      "pubDate": "2026-12-22T12:05:27+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:05:27 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 7.11
+    },
     {
       "title": "ЄС передає аграріям 2 872 рукави для зберігання зерна",
       "source": "Газета МИГ",
@@ -11,16 +92,25 @@
       "pubDate": "2026-12-22T09:56:13+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 09:56:13 GMT",
       "category": "Фінанси та Держпідтримка",
-      "hours_ago": 1.46
+      "hours_ago": 9.26
     },
     {
-      "title": "Експорт кукурудзи у грудні йде на рекорд сезону",
-      "source": "AgroPortal.ua",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT1pVdWl0aFdOSlFXM0NtWndfNnhpZGowbHJZelppQjZ0VGViRkkxbWlEZEl4d0dxbGx2OXRsOTczc3VMUkk2bVUyQXhHZFdZOFBLNTJSWjQ5eVdmTG9CZGlhWWRKYzlKVVBnZ3o5T3B5aWZPT2FETDdOWmhyTkl0WFlGSzFLbHZ4bnc?oc=5",
-      "pubDate": "2026-12-22T09:51:48+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 09:51:48 GMT",
+      "title": "Українські аграрії обмолотили понад 80% площ кукурудзи",
+      "source": "Ukr.net",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMdkRWUXNjUDRta2lNMWI5dlN5LTlzemFmTkcwTmM0TzQybFhBYmdSalBON2tjUGNUX3RURUJMT1pwQjhyNWozVUVWOTlTVHJiMVRNZU9tOHhMczAwM0pxLWU5V2ozbXU3Tmtyag?oc=5",
+      "pubDate": "2026-12-22T09:55:59+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 09:55:59 GMT",
+      "category": "Агро Ринок",
+      "hours_ago": 9.27
+    },
+    {
+      "title": "Скільки втрачають аграрії через закриття чорноморського експорту? Міністр приголомшив цифрами",
+      "source": "BlackSeaNews",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwbEs0c1FBR3A4enRvY0FGVjJvNHBNU1V6TVJpVVYtRFFsUUlnUkZyX0dtcmtJaFdrQXAzWEZqRk5oYmJPcWtLVHllZVlBRlF4VnfSAVdBVV95cUxQUVBGekZLOVVXNlFQUHBpWTkwV0tJOThyekFEOGJkdi1wN001WjlUelQ5U3o3Ty03elY5YVJfa3ppYVptOWs0UEhlSVFTQlM5LXdmcWhTT2c?oc=5",
+      "pubDate": "2026-12-22T09:20:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 09:20:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 1.53
+      "hours_ago": 9.87
     },
     {
       "title": "Безповоротна допомога аграріям можлива не раніше III кварталу 2027 року – Висоцький",
@@ -29,34 +119,34 @@
       "pubDate": "2026-12-22T09:17:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 09:17:00 GMT",
       "category": "АПК України",
-      "hours_ago": 2.11
+      "hours_ago": 9.92
     },
     {
-      "title": "Рада підтримала податкові пільги для аграріїв деокупованих територій",
-      "source": "Фінансовий клуб",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkw2ekNzYTJkTVNZWmJNY01TQTVodzhmNVByckRhQ19TM2p4TlVDWUg5QzBHQ25tUWxOQTZ5MEgxbzZ5M3hkb2RQdjM3a0RqS1ZJbUVWRkxMcGI5cEZadmlnSWJ1TlJSVnExMElnLVl3S3pGblZVU044RXpod1h3WTBidTdTLThiZTNGTnV6bEdZVlNnYXhNWHcyZU9BbFhU?oc=5",
-      "pubDate": "2026-12-22T09:07:00+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 09:07:00 GMT",
-      "category": "Фінанси та Держпідтримка",
-      "hours_ago": 2.28
+      "title": "Україна з початку грудня наростила експорт сої",
+      "source": "Пропозиція",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGtwLW5YeVFwYmk5MThzUDJZbnJDd2tNckdyQl9WbFdaYm0wMDlocFhUR2VXN3lUcm95SDhaZWg1TW42RGg1Z0xlbGlWd3dyMW9PVWZHdDhwbnNBSU15YTZrNVJULUloZnJlYW9ybF91YlpoRHJDcjBXOWVmVnN2WTlwNnM1RXc?oc=5",
+      "pubDate": "2026-12-22T09:05:12+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 09:05:12 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 10.11
     },
     {
       "title": "Україна нарощує експорт сої",
-      "source": "a7d.com.ua",
+      "source": "Аграрний тиждень",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWZmptd3JuampzWnZjV3FmNzRMTW4yeTBTbVZ5ZXcxUWk4MUlXdmJDU1NPcnV2dkhERjFOdE9jSnhRSkhGUEM0dTJCTHB6LWkxOGx0UjRnSU5Ec2U5R0R2X1BFYzhwSG9aZ1RBX0lsQWxkTjNjeWluNQ?oc=5",
       "pubDate": "2026-12-22T07:45:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 07:45:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 3.64
+      "hours_ago": 11.45
     },
     {
-      "title": "Аграрії Молдови вимагають продовжити ліцензування українського зерна",
-      "source": "AgroPortal.ua",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTWFBTXVWeGNRTldLVTItZUI3dWVOazBZVGk3Y0NxSU1uVVloaWpMR19RaVI3TEZDajdYYXZydnpjYjl1cU1SWG1UUTVSV204bUR1dVBiU2hCdXYzSEZWa2F3NGJlc09BR1dHWXNoemYxSUlib3JGcTNvNktDUkY1RktDZU1fMzFyRlpFSzhJT2FyM3FzMEEyVC05aGl6aFRaU1FDYw?oc=5",
-      "pubDate": "2026-12-22T07:41:19+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 07:41:19 GMT",
-      "category": "АПК України",
-      "hours_ago": 3.71
+      "title": "Експорт кукурудзи перевищив 3,5 млн тонн",
+      "source": "Аграрний тиждень",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdGw4RDFwZmhKWUJRTHNDVTZXT1J6VVQtdF9NT0Q3LVBhRThhek5JYlZYazkzcnZCQms5TGFXVVZPaUYxT05ZZm1xSXBQeEt5S0tTck0tNXB4aDZRbFZNNmo5ZFoyRGFwbElDdVZiWXFMQ2xiM2tZTUFyeFdERXRIcjBCQno?oc=5",
+      "pubDate": "2026-12-22T07:45:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 07:45:00 GMT",
+      "category": "Експорт та Логістика",
+      "hours_ago": 11.45
     },
     {
       "title": "Україна наростила залізничний експорт зерна у першій половині грудня",
@@ -65,7 +155,7 @@
       "pubDate": "2026-12-22T07:05:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 07:05:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 4.31
+      "hours_ago": 12.12
     },
     {
       "title": "Аграрний сектор посилює позиції в експорті України: чому скорочується переробка сировини",
@@ -74,7 +164,7 @@
       "pubDate": "2026-12-22T06:31:25+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 06:31:25 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 4.87
+      "hours_ago": 12.68
     },
     {
       "title": "Експорт зброї може приносити Україні $1,35 млрд щороку. Що гальмує угоди?",
@@ -83,100 +173,496 @@
       "pubDate": "2026-12-22T00:52:14+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 00:52:14 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 10.52
-    },
-    {
-      "title": "Україна має намір створити державний флот для експорту зерна",
-      "source": "AgroPortal.ua",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeW9uUlI1bmlIYTZJdjhwWDV5WkQ0RU8zWDBMaXZLeU1iQXBqOThkajVuamx3cWJEbTJDQnJ6ekh6TG1CRzhJem9sWkhoNE5Rb0dLV1FJS1ZKaWZvOUNITVVjalJSMk1uT0ZnU2laWHpGVUVWRGFxbjlzQWZqbUxSMzNjN3B1YkJRZ0pCY3RWYVpjVGJEYXY2N1Z0ZGhhMHVC?oc=5",
-      "pubDate": "2026-12-21T20:27:13+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:27:13 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 14.94
-    },
-    {
-      "title": "Україна планує створити державний флот для експорту зерна та іншої агропродукції",
-      "source": "Борг.Експерт",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaXRtbF93ZUNkUDBYYlhDYVRGbGtlUHlxSFlpWEhRRTNGT0U4N3FnQ1l6OUc1dDNIc2Q2NDdfUUp0c3BkNlBRN3BPVlRwSmhTRXU4WHZ4LXZxdWUweThwakdma1FIUmdyWXJUQlRGZTZsa0Z0a1ZJNm1DTjVrZGV0NEpGZEtRVzlDRGFwOG9FRF9VQUlxN0xxM0QwczdXWTFFTDBxVXNFaXpMQ19jTnZGV19Naw?oc=5",
-      "pubDate": "2026-12-21T18:08:49+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:08:49 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 17.25
-    },
-    {
-      "title": "Держава може відібрати землю під фортифікації",
-      "source": "Радіо ТРЕК",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVm83WkhLVWhuZHh1OHJrMEtLZ2dSazhBWkU2QVdFQ2dNOVhfdFJ3LXZERkdncGhONW5jc2lyZVV5ODVncm5OdjdlUDRFX0FiRXBlNldGRURIUEJPZDloUzh6d3Zhd0JwdV9fUDFVai1yUmg3QnM1eTlWcml3NnU4TEgtUERfeXM1UjdLanZ6T0pDdUE20gGTAUFVX3lxTE5DWFNfMFlVc3ZQUFRjWE14ZmFVSWxYazlIMTVuakJacEFydzFPNk5TVGpCTndidkVYUWpzSEZXNmFWbEVIMjVRcGtsQjE0VlpCaGVVSnZoNjhKcFlScEpsYU9tcndmNEd3WGhnbXNzTnFESzR5d1BwYnVMekVoZXAxYU1DUmI2Qm5iMDFGRjlKTmFCVQ?oc=5",
-      "pubDate": "2026-12-21T18:00:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:00:00 GMT",
-      "category": "АПК України",
-      "hours_ago": 17.39
-    },
-    {
-      "title": "Аграрії Молдови вимагають продовжити обмеження на імпорт українського зерна через дешевшу логістику до дунайських портів",
-      "source": "Бессарабія ІНФОРМ",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOVVvWDhranhHS1I1X3RhNXJPLUxCbDNQZDBnOEpZNlZIS0JzQTF0VGhWMWM1OVZ4YWVFZUhQNTRqb0NnYlJZOEVVTXJhSVE4NHhwY3dxTnlyRzBXeDVCSldma1VJLXhHQWVDSjFfZllfTnNGTnk4dkhyTlJSNDMxRzBpTTUzbjdGTHBmV1pWVnBtb3RkWDRVektTbTNhVXV3YWNYN1lfa0ZueGYzd2tzYW1Hc2Q2dXNtelYtQWpkYVE3MnlWcUZSNFQ0R0RTRTF1ak16aWtib001b2xISHhOY0JCeU0tSng4ejk0R0Q3NzNDcXdRWHJn?oc=5",
-      "pubDate": "2026-12-21T16:04:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 16:04:00 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 19.33
-    },
-    {
-      "title": "Як Україна вибирає квоти на експорт молочних продуктів до ЄС",
-      "source": "AgroTimes",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNWxDS1E2bi1STUhWVWhNMVl0VTFSNllCdmpMbl83Z1VsdmVheXR3dmZqVkhwdEtjZjA1dkcwR3I3WUtqaDlwMEJENEVMZmR5eHFUNjg3UGZYMXJkTEhJNXVZUVBtSmhfRnNNZ2ttbXhuNngtZkFxak9WTlFnMThUbW44b3BwU1NrSXVSRUhSb0dGcFYxZS1uVnd2V0p6Zng1SExj?oc=5",
-      "pubDate": "2026-12-21T15:40:08+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 15:40:08 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 19.73
-    },
-    {
-      "title": "Україна наростила залізничні перевезення зерна через західні прикордонні переходи",
-      "source": "УкрАгроКонсалт",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSG1NNmFQeVlNS05MNHFFTU5rLWNhMUdHdW0zaHVjZWhmVVpoakZxaUxpVTZsa0wzc3BzS0lGUGRVSWdpX3pLVDBZdnJVWWRfc1dDZWI3cnFJTWNWcGFnZVY3cFpUMDREak40V3FXX3hhSExJRm4yVTJzWjl1OTl1Y2hQb0VsTkI3b3Rkb2M5ZzFjN1RaN1lsZmxVOG1jRlR5Z2ZWMVZrTXFKUFc4eFJIZmxUak5WdDUyRmc?oc=5",
-      "pubDate": "2026-12-21T15:28:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 15:28:00 GMT",
-      "category": "Агро Ринок",
-      "hours_ago": 19.93
-    },
-    {
-      "title": "Від зерна до машин: що Україна експортувала на $35,4 млрд",
-      "source": "Delo.ua",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOak56LUV4SnRoQ2FPZnRrdFZzbnYyd3lfZVNTUEZlVWpjd2J6NmxmX1ZCeUdGVC1qVkpTWXZxd25Fc3oyNDVzOGNhLU8xYkVqUkIyaXduMV9hWjYwRTh2dXNjNmZvdlFpNndYLWM0WmxrNm1LV1g3YWIwbkZIdFFlVFRmS2hJdkRRMmIxUUVzRVIyMkE?oc=5",
-      "pubDate": "2026-12-21T14:13:46+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 14:13:46 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 21.17
-    },
-    {
-      "title": "Мінагрополітики ініціює обговорення умов купівлі сільгоспземлі громадянами ЄС",
-      "source": "Kurkul.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQckhRSE5Ha29rTlBHX1doVW1jVGdDNFp0bGFsVjJycFdSc1V0bGZOXzhKUmZUWWd6R29aNEdrZm91c0xUcWVwT2tyTWhiZktfZkdGZDVoOUZMMVRvVkx5bEl0WGgwVkU2WWJiT2lYNFhNc0dObDQtTTVNOXpCMjZYX3JQcnAwdFZCN21tZ01HRHNORjFQT2x3MEFDaTl5RlBXZHBOZEdIZGxyb2otaUE4QVZR0gG6AUFVX3lxTE9lM3N3OGY2RTFKOU02RGttU3ZhUk1NMlluZ1laYzllUzM1N3NRT0s1N0t5XzRtNlhaZHlnMVU5Q1paNFVEcXpLQUdRaFVuQ1pKQ0dJd2lQakZhVjJ1TWlIa0YwVTFZZXlqcUtSUkI5UGhfVWV2TWYzLXM3QVBfZUlibWZRakdyZ215Y3NyMHl6UklrMVdUbHNsRnc0YWRxLXpCaXk2LWtjVjIzdkZRMUQ1MWNZRnVuY2Fmdw?oc=5",
-      "pubDate": "2026-12-21T13:34:43+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 13:34:43 GMT",
-      "category": "Фінанси та Держпідтримка",
-      "hours_ago": 21.82
-    },
-    {
-      "title": "Україна у грудні наростила фізичний експорт пшениці, але втратила у виручці",
-      "source": "Пропозиція",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN19WYndKRWZGcU9KTGVVRU5URkFXNVFhdDZDX2M5TkRmbUpGdlEwc2xvNlI3THFQV09YbFhlUTlyVmhNdDNiZngzS0t6M0oxUlc2RHc4Y2RlTmg3TkgyNEU3YjhsbWpjTDQzUS1LYm44S3ZZRlU5SThNYWF1VXJGdFVLWGVkTlVjVkVUYWpzYjJDV3N4OEIyaUhVa2NWSlQ2OGd4YWhlXzBTMFB1SDhN?oc=5",
-      "pubDate": "2026-12-21T13:05:20+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 13:05:20 GMT",
-      "category": "Експорт та Логістика",
-      "hours_ago": 22.31
-    },
-    {
-      "title": "Індія 10 років поспіль збирає рекордний урожай зернових",
-      "source": "AgroPortal.ua",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdi1VVFFlV1Bna2NycTQxYXJjVV9XTXhtVzNIVktMMklSSGdwTjl0UHBfbV9QWDZtcDYxN3hDanNnSklGbmNYUkY3Sm1zTWpkMkFVUGgtSWt1RVdnMFdHYzc2NnNOQmdHVVZOcG5fdWVrTS1BVXpPT2NFX01XRjVlRko0aWpBMkNOTDFQZTlaNVpLQ2pT?oc=5",
-      "pubDate": "2026-12-21T11:39:10+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 11:39:10 GMT",
-      "category": "Виробництво та Поля",
-      "hours_ago": 23.74
+      "hours_ago": 18.33
     }
   ],
   "en": [
+    {
+      "title": "Farm Groups Raise Concerns Over Proposed Union Pacific-Norfolk Southern Merger",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNck1UT3BOLWMzTmdhb0V4S1JaQXpZVG9yQ3B4RG5KR01xeDBJRW04QWVZdDFDVEJlNkQ0cUVwVmhTdzVpQkhWRkg0MHdtNmpMek16UGpiQndSMHpBbVlOUWkxZ3h3NlpaWEgzUHY5V29PNTZJX0ZLMngzWEdacUtPTVpWRDBVRFBBTFd5VlhRLU9fZ0t6d1N4WDF1ZlZJMGhlU1E?oc=5",
+      "pubDate": "2026-12-22T19:03:13+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 19:03:13 GMT",
+      "category": "AgTech",
+      "hours_ago": 0.15
+    },
+    {
+      "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+      "source": "FreightWaves",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDVvOTl5WnU2TGttRmlfQmRFRndSb2F3QkZJS0MyNmUwVHBKQjlpdVQzdUlIZ211NEgtVjhscnp1Y09kWjRKSlNpbC1KYVgySUc4NHhLWklibW1zQ3hlYlQ4ZWwyeG5MSlJ1WjYza3VGS0lmRFpleUJjSnQta2JlVjljVDBsY19zSWlrdmY0bm8xdXJTdk1LOHZ5UUZtRUduTWMxNUhoYw?oc=5",
+      "pubDate": "2026-12-22T18:30:28+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 18:30:28 GMT",
+      "category": "Trade",
+      "hours_ago": 0.69
+    },
+    {
+      "title": "Keith Dietzschold receives Missouri Farm Bureau agriculture award",
+      "source": "KTTN",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYjNEU25Zb25uWHIwTzVsaUxEVkJUdTNraVJMVU1STXJzNTUydG5ZZ0tRUDZfQmNRNGYwU0p1ZzVOWDFsTWVEbU1OSHdiQlB2UV9nNkhpMTFkQXd4c3JNV0lEdUNMQkhtblpONXpMME54clJrcmVoY0tXRDlNV3pzZ285WkxxYXRBeVVoTTlDcUE?oc=5",
+      "pubDate": "2026-12-22T18:03:19+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 18:03:19 GMT",
+      "category": "Crops",
+      "hours_ago": 1.14
+    },
+    {
+      "title": "Agriculture Doesn't Just Have an Aging Problem. It Has an Access Problem.",
+      "source": "CSRwire",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY3Ftcjg5SlVoWVlIUHhrZ054YmlTZGtfbzlESGZqbUUtYmR6elNEQTAwQWt0akdyT1dGeThpOEJMTkpRTXJiMEZ4NlN5VHVoYy1jY0JmNThKMElTcEVvWkJpWmtpeGZ3YmFuNmExXzZEbTNKSEZUZ0Z2cnNsb1g2SnR5OHF6dXl5dS1CdC1sLTdNTF9CMmdaRll6M1FqbXpj?oc=5",
+      "pubDate": "2026-12-22T18:01:26+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 18:01:26 GMT",
+      "category": "Crops",
+      "hours_ago": 1.18
+    },
+    {
+      "title": "Farm Bill Includes New Opportunities for Farmers as Financial Challenges Remain",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVzlzWDhaNkhJQ1B6WlBxMW9iWFNfN0JQWGNjOFl5SE1aSHhmcElGRVBNVURJVXBmdTF3UDZRR08zc1FjMGFGTXRKckd5MVBPZW9xX0NJNEUzYURDOUlDZXdRT0J2d18wdVBLLTl6Z1RadVczV2ZoRldqaEJXS0RJaTFDZzRJVmUwdXlXdnZDQ1NZcUhhUVhkUF92N2RMSkRXcm1R?oc=5",
+      "pubDate": "2026-12-22T17:52:28+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 17:52:28 GMT",
+      "category": "AgTech",
+      "hours_ago": 1.32
+    },
+    {
+      "title": "Congress uses farm bill to advance hot-button policies",
+      "source": "Capital Press",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmtaWktaTVpKOWNMTlNLTDFVYlg3Y0dOWUVhRjh6Y2h6OFMyZHljdE45VjNVc19ZdGVnWk8tTFduSGpLdmUyUlFZYlc0OFZMa0tQZ09wY2d6UC1zY2ZXd2JfMWxiUF8ycHl2OGlHd1p4dkxCZTB3OVRabXphR2xrNzdFUjVieWFuQlJxeTNSZU1xRUc4T1E?oc=5",
+      "pubDate": "2026-12-22T17:48:52+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 17:48:52 GMT",
+      "category": "Crops",
+      "hours_ago": 1.38
+    },
+    {
+      "title": "We Taught Brazil to No-Till — Now They’re Kicking Our Butt with Their Soybean Exports",
+      "source": "No-Till Farmer",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNS0NyWGhfbmpwbzljNEcyNGJsOGNVY1RZV2FvZkpGdjdzQmpHNzEwcHZHWXpGd2tGbTU2YkNpQlFibE9Mb1lSWVNYU0psUUU5NkZON2FnZlA4ZWZCc3Z1OVlHdnhWM2tRQW91WGtRSHBUVEx3Ni02d1lsOWE4ZVJhNnlCc1NDcDUxUDNiYTZPeWFkXzhNV2ltZm04LXFybzZEVXBSdWRSR1U5MUszNW9LZHhpaE9wbXJRNGl4eTlFZVA5d0R4RFJWajdTN2FzUWdrSHpXc21kUnBzNHNfWTZrYXpR?oc=5",
+      "pubDate": "2026-12-22T17:21:06+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 17:21:06 GMT",
+      "category": "Crops",
+      "hours_ago": 1.85
+    },
+    {
+      "title": "John Deere Precision Upgrades Help Farmers Modernize Existing Equipment and Cut Input Costs",
+      "source": "Oklahoma Farm Report",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQemRSd1I3RjMtZ2JIb01zczVHbjRhTWJBWVo5M2V6Z21kOVc3NHE5SW9STzJxc0JGUDc5dGtsdzhQbDdhMjM0YjZTQ1RKMTRMY1ZpQnZhWmtBb2tSOVkzY0ZGUXM4anlJeVZwaFg4RmRWaVpsczNlMG5ScFAyWHUzNHpGc0JJTjU5WFpIRFRIdGV0a3FCNmVYMmV3aVdUb1Q0by1kVTl3N0g0cWQ5Q0lsdVV6OUxsNHp1RkpnQWlPcUlxTEJmejMza3BiNVBEN2FPWURQRXN5cW5ac28tRmhv?oc=5",
+      "pubDate": "2026-12-22T17:09:49+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 17:09:49 GMT",
+      "category": "Crops",
+      "hours_ago": 2.04
+    },
+    {
+      "title": "Firm to Farm: The 2026 Farm Bill — A Missed Opportunity for Meaningful Agricultural Reform",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQb1VfSlFfTWM3Vy1PVEYzRUpBVGpsdjFRNVF6cER3YklZV3RjTkdxUjc3ZFpuNEV4dHhkRDZ5TzJkdDVWQ05qa2RPTmo4RkJ2c0NxZU53RW54QkE1aFpEV0RKNEdxS3lQb1RRZG1BQ01Hd0dILTZ1ZGNxWDdMT1ZSMlZjZWJXekV0cXpUUFNjbWNxaVlpeGQwUVN1MTk?oc=5",
+      "pubDate": "2026-12-22T17:07:42+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 17:07:42 GMT",
+      "category": "Crops",
+      "hours_ago": 2.07
+    },
+    {
+      "title": "The Elon Musk of Agriculture? Meet the Farmer Building the Future With AI",
+      "source": "AgWeb",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONHprTm55ckptWWYtTHdVaThpLUZYLTNVcVhRbnBVbW5neGdKOVp2Szd2dnFEamkxTzJwTFBJUVVhbXpyWnQ4Q3E1TWtLQVlRZ1pNRlUyaml0TjR4OHNsOTZHdUd5VGdZYnZGN3BTUnFLZXQ3eFlzYXVBa0R6bDJCMzlNOTlOZHFaRmY0YkloUTE2a3owdWZpeXlFcmx2QW1x?oc=5",
+      "pubDate": "2026-12-22T16:55:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:55:00 GMT",
+      "category": "AgTech",
+      "hours_ago": 2.28
+    },
+    {
+      "title": "Syngenta Says Farmers Lack Evidence of Damages From Pesticide Loyalty Programs",
+      "source": "DTN Progressive Farmer",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPV3FlUU52THFDNzVUMDE0aXFaS1Z2ZFJraHZpbWp6X1B3TXpHT1REQkxxV3U3VXFxM3BvbnZCSHVNTFZ6MGRUdjJEdGJKWXAzallBaEhGY0IyYmxVV19XX2NDQUFuY1pYQU01WG5rSEZCTXJDU2IzSzlYQXJhTlBKVFNwUU1Mci1GYmp6QXNvN3BqbEJVZ085cFhkcklFWEtwQzN3?oc=5",
+      "pubDate": "2026-12-22T16:54:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:54:00 GMT",
+      "category": "Crops",
+      "hours_ago": 2.3
+    },
+    {
+      "title": "Simple trick can fool the AI cameras guiding farm robots",
+      "source": "Phys.org",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoQW5JMzlQY2xyOG9qVmRYSDVDc2UxaHA1bE9KeEl6UXRjbkZ2dmJidFMzek4wZGtBY211alI3OFo4QTZ5UXpUZUdTNnM0R3RFZ0tGZ2FHZDdqMlM5U2ZSY2xFMHZSRjA5UVl2WVRFczFnZw?oc=5",
+      "pubDate": "2026-12-22T16:30:02+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:30:02 GMT",
+      "category": "AgTech",
+      "hours_ago": 2.7
+    },
+    {
+      "title": "India shares proposals with Russia, Ukraine to protect Black Sea shipping, grain exports, energy infrastru",
+      "source": "The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQYm52SE1rS0xsQkwydkszaTVGZkRMN25UZVFmdHdTV0Rvb1RZT1FMbVphQjlqT29RaUUwb3pPckdLeUEwRGk4V2VoRnZoVWdaQWZKRzBwbWh3ZUp5QUNSQUtOWlpQY2ZqUjZjMHYxU2FKU2tpOGNsYXp1YTdpNFo0VGhqT2Rxd0E5U2hibm9rdXU5NWRzcDNNaHpfUlBKbHlrdGFZV3FTQk8zQnY2YU00OXJyeU1OQWNGdTZESjlYLWFEMnhDNm8zSkhXelBMUFVCaDBGUmd6NC12VUh5OHIzT21vQm1nUGl6QTE5VHltdjAzNUg4d2s2cS1LVG56c0xfOVhITWFjdXBiQjd2Zi1hS2ViYzc5ZXFn0gGeAkFVX3lxTE9HRGRHc3RQeEd2WEhzWDJROUEwWEo1Sm9sT3U5cEJLaG1IVXJjYWJkYWp6bWxCVlcwZ09KVW5vUGNpMnRlU1lkZ3ZROGctb1prQkRKRi1lbkhabXpXTFctcFE4aktsd3R2dFUxX2dSQi1lak1rdE9QQk5KdmIzekNfUVF6aFNIRHZNRUVYSUhjT1p3OVc2Vm81R1lYdW5MZUY1SG9MQ3h1aGhWZ0twT0FJN0xFVVotUVUtZU5TeTc3SlJNemRKeDVXZ3VIWVRNdmVSejkyazNteE5fNXplMzlEWHJMdEpieW4yS1ZPNlRDTHVRM1BDYzJDQ0JfdnRvNGVIVVdPY2hwWkdPNk9lUExwdUVGLWJOSGs1b2FQdlE?oc=5",
+      "pubDate": "2026-12-22T16:24:23+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:24:23 GMT",
+      "category": "AgTech",
+      "hours_ago": 2.79
+    },
+    {
+      "title": "Water infrastructure bill advances key agricultural priorities",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdmo3d3JCY1hHbnRtUlJxcEhCY3dacTQzYnVCOFFjaV8xZWpuSk94Y0Ntd3c4NGVyeWRRSHVIMTBhMkl5UE1SNXVlYWVIb0J3bnJHRWJaUER4cnhHc1NHU2lBcUZfcHFhSURnVmdNdGgzWEpvY1JyUDMyckF5RU1LNWZIT2Y0QVdNNUJaMlNiYjdRdmo5aFRmSDNrTWxkUQ?oc=5",
+      "pubDate": "2026-12-22T16:09:05+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:09:05 GMT",
+      "category": "Crops",
+      "hours_ago": 3.05
+    },
+    {
+      "title": "WIU Looks Toward New Opportunities After Cancelling Ag Mech Farm Expo",
+      "source": "Radio Monmouth, IL",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcGhnY0c3UzVna0NDMng2TEt4Njdoa1ItdldrclhkTEZCbHJyTDIybUdpRG5BNlNsYkExaUJ5UEI4MXBmVzYtQ0xtY3gydnBEb3prVEVIM0VFTnpyYmNUa2MyNjhZQk5YeW90eGl3UFY1S0k3ekp2VFR1ZzJSZDAxWkoxclVibmVpaWJwV0JQb25vYkNSQVI1ZTZ3Uk1PUmc?oc=5",
+      "pubDate": "2026-12-22T16:06:27+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:06:27 GMT",
+      "category": "Crops",
+      "hours_ago": 3.09
+    },
+    {
+      "title": "Lower Commodity Prices Weigh on American Agricultural Exports",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYXlGRWN5OGs0cTlfZ3FlYl9wOENhcjgxem1sTjJxNVBsR2x2bmItdkFjWGMzdG01THQ5enZHS1ppWFhfM0Q1ZmFUUWZ4Q052LUpzekFFWUVwaHpFa2Z2cm03eDU3MkFsZUlkcjBvWDZiX2JBRUJ6N2hFRlJfeUwzOEZtTDFmdHRhbjRJ?oc=5",
+      "pubDate": "2026-12-22T16:01:23+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:01:23 GMT",
+      "category": "Trade",
+      "hours_ago": 3.18
+    },
+    {
+      "title": "USDA Announces State Organic Certification Cost Share Application Deadline, Proposes Mandatory Dairy Manufacturing Cost Survey",
+      "source": "USDA (.gov)",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRFp2a1lVQS1EMDA5UHNqNWFIQlZrT2VtR1IxdTNTQVFaQ0J1SEUzaGE2Q1gxNlFKMmQwbnJ6QThUZWNiOUtBMHNMNHBLVUFiMXJMZDRnVWpfeDVpLTA3R1dSbE9Uel9sT0xfdWlma1RTTy1ZTjRpWjZndlFnRmRqeF93VVFHMWR3MVVGdWpJLU5DSlZ5YU4tY0Q3YWZ4SVRfeWR5OFY1X1d5V0JpSEotRE9RYVdpTDIyZzlWenZnbV9MQWRXMEZYRVBWV05kYzVxcDVGVk9KVGUzM25ORjI3U3VtT29GNTJCY3lFdTVVVVVGSXp6?oc=5",
+      "pubDate": "2026-12-22T16:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:00:00 GMT",
+      "category": "AgTech",
+      "hours_ago": 3.2
+    },
+    {
+      "title": "The Untold Story of Black Farm Boys",
+      "source": "Capital B News",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91WUVOdTJwdTJ4TGg5alo5SHRWUnhiU3V0X3RzNGhmd2VuWVdnN2d6czVpOEU4ZkJMaVh5WU5LajZIYUNOcnhhR2dBcmo4ZjI0VjJaa1Zpb3luZTZ6QjE1bElOZEV1c2tSajFQXzhCd19Fdw?oc=5",
+      "pubDate": "2026-12-22T16:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 16:00:00 GMT",
+      "category": "Crops",
+      "hours_ago": 3.2
+    },
+    {
+      "title": "$755 Million in Improper Payments Occurred in Federal Crop Insurance Program in 2025",
+      "source": "Successful Farming",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONnJweFNYZFhZVmV5UFZwcjhfV240eE9QUnRrdnVWeldPbnlUNl9CS2oxZjJEcXdnZUFoLXZENDd4dUI4akxwTG9XYU5OTFlQTnlpODM4eU5zNFIwU0lEMjhONEctbHVRSzA2ZUhzQlIxSUFCUXJuYjNHLU1hQmo5N1M5aFlZV2w5UlZjSzZCSFh0eVJoT3VsLUVYZkxfVGdZUlk0anJMbllIdV9kaEhwZUFwMkpRbzg5WHAyeGRDRk5TUmRxemk0Sk0tb0Y?oc=5",
+      "pubDate": "2026-12-22T15:48:23+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:48:23 GMT",
+      "category": "Crops",
+      "hours_ago": 3.39
+    },
+    {
+      "title": "Jace Dunagan Expands Local Agriculture With New Guthrie Market Featuring Oklahoma-Grown Products",
+      "source": "Oklahoma Farm Report",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOajFHLVFQSlQ5a3JZVDFxdmk5Vmp0bDRsT21hMzN6c3N0ZGJsb0xOYVBGSENyZTF4OU9IS084M1hQeXFNYWctVlZSZGdiS25LT3JnTUZZcnVNeDVkVlNFajlBVmxIc21icGtUUHg0d0V0OTYxUmltVFYxLTlLSGlNeFN2NXR6dExmcEVQSGdVU2ZNNEZrZXJzcVpVc0daZzUwT2dsVWV3eG9RQnRuYVNCNG9UOFlCZ0hYTFJqSUpvenhWR29DREkza3BmZlE0QXRSbFRrS2JlSk1ma0NnWk9FTw?oc=5",
+      "pubDate": "2026-12-22T15:34:07+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:34:07 GMT",
+      "category": "Commodity Markets",
+      "hours_ago": 3.63
+    },
+    {
+      "title": "USDA seeks public input on potential changes to agricultural report release schedules",
+      "source": "The Fence Post",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeHhCV1lLYUpDdFNxWDV6c2taRUtUcmo5b2JmU0FEcjB4Y1V0aS1xWlpPLTh2RXZXeFVQTFdYbzZWUlhjR2ZiSHNZZEZhLS03clY3dXVFMTFxcWJFR1d0bGh4R0RzZ2t6XzJsa3pWREIwcG5YaTVObXJrNUZhUmgwM2RtN3N5enl1eTg0LVZZbkQ0dVhhQ0MtY2JfRzhBZXVFVi1RVXhmeTlNY0ZuVmdwZ09FOHRMaFhsNG9MVA?oc=5",
+      "pubDate": "2026-12-22T15:32:04+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:32:04 GMT",
+      "category": "Crops",
+      "hours_ago": 3.66
+    },
+    {
+      "title": "Trump Accounts: How the $1,000 federal benefit could help American farm families",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU2xudXN6TndkWUh3QkV5blpvTzJ6c2VZbmY5QTdJT2lUVmxrQjRPSWNYMG9hVFRfb210a1BGcWppN2tmREdCdEdfVjhLeVg0WURRSDBjc0tIOXlZVlJ3eDQyZzc1NlpYeVA3TDRCMU1TeGliX19UeEhyRFJ6VkNEMUlZZ2tpbEpmN3ppRUd2RE1MV3dwN1MwNUl6RFdIcXpidXF6ZUE0bjh0dmZyekxyOUVPTFM?oc=5",
+      "pubDate": "2026-12-22T15:11:53+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:11:53 GMT",
+      "category": "Crops",
+      "hours_ago": 4.0
+    },
+    {
+      "title": "Small farms dominate in number, but large farms drive U.S. agricultural production",
+      "source": "Rural Radio Network",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTkNqQ2tSVmNOUDl0bzNwZ19iWHkzNTl4Um1MbURodFVuNlBHd0tSc3V1MGxjQ3UyM1NWYjczcU9OOFpscmo3VnZyVTYzU3E3eW1LbU0yaklpXzREcmM5YUpWLWlSck1hVXBIbzA0Vk1SWWlORmZuZXNqOHlubGJFUUNYT3hWQ2c5NXE5MmU5b29jMXVSTGdDRWZoR0pCXzdpUkRrVm5FbXBBYXlvWUFKeTE4ZVU?oc=5",
+      "pubDate": "2026-12-22T15:09:18+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:09:18 GMT",
+      "category": "Crops",
+      "hours_ago": 4.04
+    },
+    {
+      "title": "Bayer, Monsanto accused of misleading farmers about seed treatments",
+      "source": "Brownfield Ag News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZGp4Um54UVdJcGNvQlc4QkwyYlpSTVh1MU1ocTREaUhLRFliNnRHREtPUHE0aUFMSlZlaVNrbHJkQW5TQTFFaHpSTEoxRXBreVBkcXVheVVGRDRWTjZBYm1zc2FPV2ZDVHpUMmJhY3Nxc0FVcFJhOEM4cFNiOV9Gbmw5SDZTNHh4VFY2NU5faVE1N2JORWVaWGlTbG1YZWYwQkxJ?oc=5",
+      "pubDate": "2026-12-22T15:06:58+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:06:58 GMT",
+      "category": "Crops",
+      "hours_ago": 4.08
+    },
+    {
+      "title": "EPA ends mandatory DEF engine derates: What changes for tractors and farm equipment",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEsyaERfU0FqNTRRSDZhVnE2TVJWd3hwNWtqOVhuUlhmYkRMSEpVMVJyOW5SY3owbmNieElDcmR5dEtYUUJIbkZZMk16OFBLSG83OVozRFExaWdmT2pqNU51VkhFX3JnaU9qQlJiUzlIWWYtMmRLN251eWRzeWtxS0FPcHBZTHlSdW80TFp0WUd5RVlYUlpNcGxaYWZtMVhHYkpCN0dJeVZuR013c2lZTFhWQ0x5d19YR0d4bTdB?oc=5",
+      "pubDate": "2026-12-22T15:03:25+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 15:03:25 GMT",
+      "category": "AgTech",
+      "hours_ago": 4.14
+    },
+    {
+      "title": "Can a new standard save 'regenerative' farming from meaninglessness?",
+      "source": "Canada's National Observer",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUxOQjkwNEstX2M0WmlVdE9zTWdkT3U0UzdhaTZlaFplQ2RRWW8tWm9mdjFCNGRTbjN1TDBFZGg0UUJKT0RIQjRmU2V0MTJmLWNESzRFbjJzTlhRcEFXYmdiSGxDcFRyTGluNjJPX1RMcXNWZ08xX0V2a1FNS2NqaUZyOA?oc=5",
+      "pubDate": "2026-12-22T14:51:54+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:51:54 GMT",
+      "category": "Crops",
+      "hours_ago": 4.33
+    },
+    {
+      "title": "Penn Wharton Social Security forecast: What benefit cuts could mean for farmers",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONkVDbW5BS3MyZ1dHei1oaXE5WmgyWVJNUmFHMzJhRTlFU3RHcXl6OGJkRVU1SW9ES19QaE9TcndqYmIxb0MyOVZmclZnc2NyeHNScTdTejdjc3FYQVAxaVBSbGVyVW5aQjZ4bmdjLW5fYng5aGhFT2hRRFBCaFZGWDAxRTU4d0QyMGkwMU03U3dxa2xCUi01ZjNCQVg1UngxYmpaV0xjSGgtZDN3aWY0R0ctdUg?oc=5",
+      "pubDate": "2026-12-22T14:36:44+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:36:44 GMT",
+      "category": "Crops",
+      "hours_ago": 4.59
+    },
+    {
+      "title": "Ibach named to key position at USDA",
+      "source": "World Grain",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYzI4c0dTemNjc19lcmRjUnUxb2RxRWdXS0VuaU1GV0RhWllxenk0MFlMU3htRFhfNmNuTW5uR0dONEE4aW0xWFNTenAtWWx2dHVNanhkcXNxWlpfWTJPU2pGNDZGNEI5QVluRjdwOWliUEluR21OMVdGeTNmTVVtR19SSGw?oc=5",
+      "pubDate": "2026-12-22T14:31:58+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:31:58 GMT",
+      "category": "AgTech",
+      "hours_ago": 4.67
+    },
+    {
+      "title": "Richard Matoian Discusses California Pistachio Outlook for 2027",
+      "source": "AgNet West",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQanNiOThta3FGS0J0eWVBMEdZdEZITnZxTjVKNm5xWWtzUU9GWUVTRUFxZGdsV1R4YXdaWFJhWkdjOS0xcHBlTDBTc2k4eU5Tc3E4cHFkWDFCaDUzZW5TMVBWaERPZC1FMDAwZmxlWV85MlRGODYwRGRidGI2Ul9JNXI2SjhEOHFl?oc=5",
+      "pubDate": "2026-12-22T14:30:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:30:00 GMT",
+      "category": "AgTech",
+      "hours_ago": 4.7
+    },
+    {
+      "title": "Food industry welcomes 2026 Farm Bill, but SNAP concerns remain",
+      "source": "FoodNavigator.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZ1BJV3Y1SU55YTMzb1hyX3ZnSlV1S01BN0lkR3otZE9zd3hHM0lVQXpmaE4zT215WnVoSHhNUlB3TTU5ZU9xM2Q2bkVKbVVUWWVEOGxHQlZYTl8zZXpERVNtSnU3OFc0YktWTWZnZTZrZDQteWl6ZXZrTFhGTjZqbHJGSGJFRkQzdTZ2OTNmZjAzRkxscG9FbzBjaGpkaGs?oc=5",
+      "pubDate": "2026-12-22T14:29:16+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:29:16 GMT",
+      "category": "AgTech",
+      "hours_ago": 4.71
+    },
+    {
+      "title": "Is your field robot available in 2027? Get it listed in our Buyers’ Guide",
+      "source": "Future Farming",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNHpkUWRVRjZRMFp4d0lva0NDN2ZiQzBqcnExN3ptY25hMTZiQ1Q1T3FqUGhVb0gyaHF0SGdYV3pHYWVVRmdrQ0NzeTdHbktGX2hnUGdKcE9OR0k3RzcyWjdHdjFzUWtRbDB4TjU5Rm1IUHViOTRxb3VoTUZBU1d1M1R5U0pidWZsRFVqWWJ0aG5sM2pVaG5NMldRZEZ2NEdJd3ZKeDIyX2R4WTdxeXZpTjVzc1NpdHphM0tIUmVoTG1tRWtGYlg5STNJMllfdEM1dWlLZGc0cnRrdw?oc=5",
+      "pubDate": "2026-12-22T14:17:10+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:17:10 GMT",
+      "category": "AgTech",
+      "hours_ago": 4.91
+    },
+    {
+      "title": "Italy urges stronger EU protection of food excellence after US Farm Bill",
+      "source": "Decode39",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNjBJZ3ItTE9MOC1SSjlGWUNmckNDMUR1RnhQWmVqVjhyZ3NBNDd3UDJQa2RLQnZBVzA0WVYwbzRpcU1pSTNPWVJMWDB1Vk9sbkZyR09jSVAydHprOFhwbnEzVl9jallnY1pPTzFneEhfWnZWbFFNemN0czgxUG9zSEoxNUlKd0ZadHBiQ1VQRU9SR1pvelZDZU15Z2w2ZjNvS1E?oc=5",
+      "pubDate": "2026-12-22T14:16:08+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:16:08 GMT",
+      "category": "Crops",
+      "hours_ago": 4.93
+    },
+    {
+      "title": "Oklahoma Farm Bureau President Outlines 2027 Priorities, Water Legislation and Smelter Concerns",
+      "source": "Oklahoma Farm Report",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ2dSb3A1OWZ0WWxSaFVtM010ZnktVUd5WmhacFZ0SFUySEEyTy1yS3UxWlBwXzh3REZlcnJ5NzVnSDEtVWZxM3hpOEtaR2hWbjllTkplWEZMdDVUX0pCbTlnVG1wMmR1dHl3VG8tTGhTd2phaDgzUmVTYmdzVkhjcTlnQ3pwWkxWYk0wT2daSFIxVG9XbHZRY0xPaGdmYURZTXh2bFZ4Sm9KOE1ad3lwZDFLYnlNTUVOU1VaSTQtSjJiOWtsSVdBMGY4al9WZUxlcDhxRG5iVUtielZscmc?oc=5",
+      "pubDate": "2026-12-22T14:04:11+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:04:11 GMT",
+      "category": "Crops",
+      "hours_ago": 5.13
+    },
+    {
+      "title": "Higher Interest Rates May Become Agriculture’s New Normal",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRGQ3S1FPQmk3RGhRVk5ueVZpLTVGY2FHdjFFOTJmRFlxWndJVDNHVlp6OGFibTV4YjBLcmVkN0ZxWEE1MWcyUXdsa0o1Z2JwRm1DdTdLWktMV3I4enduSE9ZTzNMUy0xT0prdTZRMTJFRDNDdjNwS0IxY0lmQ1NfOE5CMU0?oc=5",
+      "pubDate": "2026-12-22T14:01:26+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:01:26 GMT",
+      "category": "Crops",
+      "hours_ago": 5.18
+    },
+    {
+      "title": "Illinois Agriculture in the Classroom Names 2026 Teacher, Administrator and Volunteers of the Year",
+      "source": "Radio Monmouth, IL",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaWlhdm5Cb1Ntb1I3dHg4SE50WThSd3NSa2l1amFEVFVZZ1M5UXdvMTEyblpvOWVWN05kSHNoajIwNllVX29IR0xQX1hiQWVLSHJ2ZjZxS2xua2dQYzU5WGd2Sm1hVXVYX0FodTUyWWZKYTJNc0M0dzlhRWpvVnRCWUVXdGVKTGNHclVoXzdxWmF2U1RHRV94NmN6ZlhnN2lheXJjcTNmUVJiblU2UTlZV25sWWdxU3otazdJYXlleVhES2ZG?oc=5",
+      "pubDate": "2026-12-22T14:01:18+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:01:18 GMT",
+      "category": "Crops",
+      "hours_ago": 5.18
+    },
+    {
+      "title": "How Early Colonists Learned the Importance of Soil Conservation",
+      "source": "AgNet West",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQVpZZHRXdUFtRkRxVFI0V2ZseWlWOWFNOTRUUm5aTGFGX3cwcDhTRU5jeVpQNUxObWJLZkdldUJBWUJ1ZGxrVlB2bHY3SGVDN1lfMF9xY24tRllYUVprajJ0MHpoeFA5dDdld0pSWGVBU1FwelVMbjZnUjdfRmZ1bQ?oc=5",
+      "pubDate": "2026-12-22T14:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 14:00:00 GMT",
+      "category": "Crops",
+      "hours_ago": 5.2
+    },
+    {
+      "title": "Missouri Farm Bureau honors Wagner, Dietzschold for service to agriculture",
+      "source": "KMZU.com",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOajZURFk2VTBFWkRYWHNDRE5kUXBvbFYxMnZSc2N0ZGZsdzA1dTFhSHRfNGduRF9zNW9jUVdpNEZWUEVrREtkaXotaGpiSXJPcXpxUV84U0RDY182NjJDUzU2WnNkLTJLd29uWHFrOTY4clNySUJwbjlyVVZIMjdhQXRFSE1QLU00U1dpcVYtb0UxeGcyaFRveHlZbFJhWHkzemxIb0xsUlQ3d180eHJUbWVHd2NNajUtbVoxdjhzVmNMX3kwSjJCbU04dHBvMDJKdjU1TG1kZEVfTVFfRTRNVlRJSQ?oc=5",
+      "pubDate": "2026-12-22T13:42:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 13:42:00 GMT",
+      "category": "Crops",
+      "hours_ago": 5.5
+    },
+    {
+      "title": "USDA audits JBS, National Beef amid record beef imports",
+      "source": "Farm Progress",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcWFXaV9vRXRVbkJ2ak9wa25qLUVsV2YzaThRbEdTbkRGZzJkS2VELW5OWlpUX0VZNlpuQkJSNlZnV3ZBZ1RjSm95OF9feEUwSVE5RTFQd2dDYTNZV3RIRTBMV2dkVXdSYUtCR2VDZ0FPc0ZuWUpqOF9yQlAtNnlaNFFiWlZMeGVuaEJmWnhyaTFKc0JQTGdkTHJLa2M?oc=5",
+      "pubDate": "2026-12-22T13:22:15+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 13:22:15 GMT",
+      "category": "Trade",
+      "hours_ago": 5.83
+    },
+    {
+      "title": "California agriculture considers new definition for small-scale farming",
+      "source": "AGDAILY",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1hNcmdPMF9sRFVXM0drNnUzNXBpNEp5dGVqM0xxUGFYOFBxNVQxODJwR3VKR3FhZzlpdjBHcllGeXBZVnY5TFRONk12R29SaDFqOWFpZmJPRDJKLXdicmZkekxwbjczTmtmc2F5SUU5S2VCWWNtRnNFMVA4VDRtRWhxZnBTTDNsV1Q4T19JLWwySTVIZi0tVWNoWGxXdy1PbUVv?oc=5",
+      "pubDate": "2026-12-22T13:00:07+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 13:00:07 GMT",
+      "category": "AgTech",
+      "hours_ago": 6.2
+    },
+    {
+      "title": "What the new federal farm bill means for Montana",
+      "source": "Bozeman Daily Chronicle",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOTlzdjgwSTl1YlZ5VmN2bjdQVHZxMGEzQ3RBbERySmxwSTRpanh4TDZjanlEYk1ieVlvS1k5MWEzR0hwV0NxZm8xaGw2M3JyYlhxekl4UEY1b1VLcXpZQV9uelVzeXdXZDhRVUxhRVJQUUdrVHZqZzRvaG9QQ3BjaE0xWFpwZUVjRTdGSVkzZUE2cVp5eEdwWF9seG9tcF94dlJNeHBjQU5nYUdxSlBrLTZ5YWF0aUp6bXgwdzEzRlV3YklYT3lMV0l6VHNkdjdraWg4QVhSaXEtU2dMV1dsWXJFSQ?oc=5",
+      "pubDate": "2026-12-22T13:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 13:00:00 GMT",
+      "category": "AgTech",
+      "hours_ago": 6.2
+    },
+    {
+      "title": "State Agriculture Leaders Congratulate House and Senate Agriculture Leadership for 120th Congress, Remain Committed to Collaboration",
+      "source": "American Ag Network",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTFB3cnlaTHh4YlFyRE5GOEg3TXFjRDgzLThxTXNBZWpRcUdGMVNDdXhxUDlUSFpYRm5NWTluVklLbEdSZUpnSXZwTzh0LWpHMUk0S0JRMUtxZzV3OTVpVDlUTzFkT2VJZi1oWjVQbFU3U1BiMWxuZjNYYno5T1ZhUk04SXdiNFBaVDNkQ3VCMTNpSmNqMXI2dGF2aFZSQ0x1OUtnUjg2Q0ZVdHNGMGFVVDg4TkpjT3lXMjFPRW1SbWxPRkpRTGptOGdpcEFrdDZ4NG8teFEzcWk2N3cxY1VGTTNMYmF4ZEJvT3lhNE1SQm9RRE1wX3VydFB6aTU5VHlKUGkxNmVxbm0?oc=5",
+      "pubDate": "2026-12-22T12:42:06+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:42:06 GMT",
+      "category": "AgTech",
+      "hours_ago": 6.5
+    },
+    {
+      "title": "National Sorghum Producers Welcomes Atticus as New Industry Partner",
+      "source": "American Ag Network",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQnVzanhFdi1vS0NDMkEteGlhdDgtdmtma2hobFM2OWhlNVYwODNoTFNlY3JZUGJKX25laWtTanpZQkc4eVUwY2RDdVdHY0M3OEtBWDgta1ZDMENaLXpONGFScEk2RGFhcEpsb3N5VUNlc1BJVjNtUFFOcmpiclFXdGxPdkF1N1plMzV5cy1VdG1odWVKcjEzMy1ocm9OUE0ta2xNbnhMTWxxZEhuNWhWZWR5VQ?oc=5",
+      "pubDate": "2026-12-22T12:42:06+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:42:06 GMT",
+      "category": "Crops",
+      "hours_ago": 6.5
+    },
+    {
+      "title": "A stronger dollar and weaker corn exports threaten farm profitability in 2027",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3JKSEpNeDk4cDFQNEtvUWZPRFh2S05rUVpWcXdid3ZpN2phYVpPY3RJUzJiWUdXNHFSUS1jNWgtN25ydVMyQzM1NGdEM2l1dnFwQV9CS2pIVXNNQnZiNHN0NW9DZXJ4WmVLVTVkeHNZcVluZE43R0lPYlg0X2RzZWNIaWYwMTV2blpTS2Z0SUV2RGNMbmlRV0hqTFA1RHltdFFUN1VEbHhwcko5ZFVFQk1RTQ?oc=5",
+      "pubDate": "2026-12-22T12:40:51+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:40:51 GMT",
+      "category": "Crops",
+      "hours_ago": 6.52
+    },
+    {
+      "title": "Sulfur Prices Still Delaying Farm Purchases and Idling Domestic Production",
+      "source": "DTN Progressive Farmer",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3dwWHZ5OHdhLUlRVkVIeTl6Z0paWTZxeUhfc21RMHBYMEdyc2JiSUhrc0FEdTBOOWdJVTljZFFjdEEzRW9ndlZkcjVreEVLSFBYSkVfZExNM3JiSlA4elZfLWw3Q2RSdUpjcVJGV1NkQ09ERkhobzhvM1FmM1dyS2VpcFVMNlI4bTVFSHdrMGtNUmtSZVhtZzhwV08wZGRTYy1xUmFxZw?oc=5",
+      "pubDate": "2026-12-22T12:25:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:25:00 GMT",
+      "category": "Commodity Markets",
+      "hours_ago": 6.78
+    },
+    {
+      "title": "3 Big Things Today, Dec. 22, 2026",
+      "source": "Successful Farming",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JTFFMUVdYTjBEcWpCQThkN3BGSDdUSEt0R2g1azVPdkhHOXVxaHdyWGxvS2xWTkRHdl9JT1pvWjNkSVZvYWZWaDBnZWtvVnNrVGNRQmpiMFVDdmY0dXpuR3FXNmRzLXJnajNibjRUMFBkeEZWUWc?oc=5",
+      "pubDate": "2026-12-22T12:23:37+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:23:37 GMT",
+      "category": "Crops",
+      "hours_ago": 6.81
+    },
+    {
+      "title": "When Robots Go to Work on the Farm | Newswise",
+      "source": "Newswise",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rdVNqdHByTEJtb0d6VVVFYkxaYlVJd0pFdG1hSUp0N2pvM2tjWW9YMTltSDNXMFdLTl9PSUd0TUNXdlczWkFIU0JrTG5laE9xWGFTbHJWYUV2ZzRfYzFTX1J1Tk1rOF8zNHhsdzA1SUg4MUZreG930gF3QVVfeXFMT2t1U2p0cHJMQm1vR3pVVUViTFpiVUl3SkV0bWFJSnQ3am8za2NZb1gxOW1IM1cwV0tOX09JR3RNQ1d2VzNaQUhTQmtMbmVoT3FYYVNsclZhRXZnNF9jMVNfUnVOTWs4XzM0eGx3MDVJSDgxRmt4b3c?oc=5",
+      "pubDate": "2026-12-22T12:15:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:15:00 GMT",
+      "category": "AgTech",
+      "hours_ago": 6.95
+    },
+    {
+      "title": "Higher Crop Prices May Not Restore Farm Profitability",
+      "source": "RFD-TV",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcURtYUtJakp3RGR0YmNQU1RKZkNrQlYxMkNfYUFLVm8zdUNIcEdKZ1VSSThsUEJEcFRBcUNEZVg0VzVWQkNyQ1pORzNTa01KOGR6dkFSYjg3U3o4ZnFURWphRE9KWXNsWGk0T0xSREVVWGpLUDJlUmtPNjY2aGNObA?oc=5",
+      "pubDate": "2026-12-22T12:01:08+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:01:08 GMT",
+      "category": "Crops",
+      "hours_ago": 7.18
+    },
+    {
+      "title": "The First Nineties Baby to Hold Statewide Office Is an Old-School Populist",
+      "source": "Texas Monthly",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSDRXbVhMYTVPQWk3VEtGODZrUjhiNE5VcV9yOTlYV3ZZd1IwdktLSnp5a1NjZFZ2bldOQThrMFdZTDV1SnhsM1ZzY19MbmdBQTZTRHVGZ0xPRkphWFVvV0hZNWwzR1VPVkVHNng0U2pvbUF4dThPS1QtZDQzc3EwQmtFLXNUdlhNdjFJdGhkNmV2N1U?oc=5",
+      "pubDate": "2026-12-22T12:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "category": "Crops",
+      "hours_ago": 7.2
+    },
+    {
+      "title": "Could a Stronger U.S. Dollar Be Costing Corn Farmers 40¢ a Bushel?",
+      "source": "Successful Farming",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSndvN3lkUEVQejFWQi1zQ2w2a3pjWFoyLTh2b3NnRHpvaDJKU09tamZYT2Yzd0JiaVVhVzQxYnNUR1pudzVOank4bVZSa3Z3Wk9Hb2ZpTEF4XzdmZUotbFZDS1g4NkM0Z3Zhay1jdy0zdTNTeTNwQmdPWEdhaG5neEw4WDFvMDNHcW9PTzhZcDZteDRhcE1VdjJsbFJRZUFsWkxOQUlCaw?oc=5",
+      "pubDate": "2026-12-22T12:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "category": "Crops",
+      "hours_ago": 7.2
+    },
+    {
+      "title": "Corn deficits, Brazil's export surge and the forces shaping grain markets in 2027",
+      "source": "AgroLatam",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRXhVNHdfaTB1ME5fSDgxU3h5bTFIY2RHbndQUVNUbXdOMWVqTkRyTDB0dXg4Rnl1dTl0dHZ0WW1BS1I0ODZJa1R6NkZna3U1WkJuR1llc3VqZVpFeDhLVDNibmQzQWtQR3lQTnVSNktOUzdjWlRoOEJkU01icExsdjBUN0ltb2FKYkxjZ2pXTFVveDRyNXJDQWwzWmhTY19ZYnNnVnhhNTZHLXhhODEwRTlTYWxndw?oc=5",
+      "pubDate": "2026-12-22T11:38:21+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 11:38:21 GMT",
+      "category": "AgTech",
+      "hours_ago": 7.56
+    },
+    {
+      "title": "ADM partners with American Farmland Trust on transition planning resources",
+      "source": "Agweek",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYkdxSy1UNmQ4X0ktcjZwTG04cmdOR1RCVDZXYmhPSnhxWDdxTEpmcXEwbkVLRnFFYi12Q1hiRFRFTmxXR3RpOFBhdWNoSnEtdGJzMExwNjA4ZFViSmJBOHVvb0I0dnh0UmZlSTNHZ0JkX185d1BUamRuN3JNeGt3NEpIdXpBUy1CbHo3bDFDODBUM1JUU19LZW9pSmIwOTJtT0tFMVc4bjVDNy1LYXZPMQ?oc=5",
+      "pubDate": "2026-12-22T11:32:56+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 11:32:56 GMT",
+      "category": "Crops",
+      "hours_ago": 7.65
+    },
+    {
+      "title": "Wagner, Dietzschold Receive MOFB Outstanding Service to Agriculture Awards",
+      "source": "Morning Ag Clips",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmc4ZDctVlloY1A3WkpVQUlYd3gyeVJBSjBkbmU0VXdDQ1NSMkhUZEdxczJkY1V2amF5UFhZY0RGdjFBMEJZVU1ocmpjMVQ1aXJZa040V040NmJWWlRaY1p0cXA2TGptaTNhemdUaGtqRFpkdHd6bU5DbkFLbURTY2ZmeGEyUWJnZGswLWlaVWRLbDg1V0lHQ29QcWJFdTNmeHkySGN3TEI?oc=5",
+      "pubDate": "2026-12-22T11:29:10+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 11:29:10 GMT",
+      "category": "Crops",
+      "hours_ago": 7.71
+    },
+    {
+      "title": "Farm bill heads to president's desk after years of delays, bringing potential financial relief to Texas",
+      "source": "KXXV",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWV2WXNZcEJoSUc4SHVVMER1aEJNSUNDSFpEaFl6UUgwTWRuQ2JldzJWcTRYQ2JOZlpva0w1XzZNR0pSLVoyelFrSHRqLTlCUnQ1NWdGSy0tRjRPc0FxVi1YY0xxY1pLMWpSNVN1WENTT21EaXVyb0tvWlZYTnQzaFJZY0lxYmhIYXQtNjMyaVI1VlUyZTlIbkhVU0RuSGRPTWVyRnV0OUdaME1jakl2MkN3YnVKcHZCNVFyTmlYM0Rha0hmY2kyMzlGNnYyMGEyOHZQaw?oc=5",
+      "pubDate": "2026-12-22T11:21:50+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 11:21:50 GMT",
+      "category": "Crops",
+      "hours_ago": 7.84
+    },
+    {
+      "title": "Kansas Farmer Develops New Approach to Calculating Farmland Rent",
+      "source": "DTN Progressive Farmer",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTlN3UFltVTFCM2ZIaHpGVDdIR3Bucnd0UmR0YWpGRFBGOHFzaEl0cW5LaTRRdktFTFVPY0VDTUp2UnBmSHhOSDJrYWZPdGQyVU1TSXpGVWloSFZWVU1IZkl5T0FJZHJycnFDdmR6N1BWdlZyWlRQenc2TDVhOC0zb3NoUmVyZThNZThhek1mX3JUeDRZMnNxSm1BMDNpZ3p1QU1TSGhoYmxfNnN6VkhKZENjbXVnQTA?oc=5",
+      "pubDate": "2026-12-22T11:00:00+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 11:00:00 GMT",
+      "category": "Crops",
+      "hours_ago": 8.2
+    },
     {
       "title": "5 Ways to Clean Up Your Farm Data Before Spring Planting",
       "source": "Successful Farming",
@@ -184,34 +670,25 @@
       "pubDate": "2026-12-22T11:00:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 11:00:00 GMT",
       "category": "Crops",
-      "hours_ago": 0.39
+      "hours_ago": 8.2
     },
     {
       "title": "Advancing Europe’s agricultural knowledge and innovation for climate-smart farming",
       "source": "Open Access Government",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbk9YREI3aFBFVG1aMlZqSF9ndkxVWmhwd0gxclUxS3VBa2dIV2RCYVYza3A3TWVWOGw5X0IzTlJKMW1telhYMGltSmdINjN6OHBEcVY0ZENxcGV3cWlCcmV0OEZPWWVGbUVBX1I4OElBTWdPM0dDbk00aS1ERG0xN1ZoZmE3dkF2ZDFEeXJqTTFqUjdlekdGZkVXY1FMeUwtMVRZWG1yUlZjbkFiMERIWHItelY3Ry1ObFBrLUk0eXRpa1dkQk9VcERvY1ZPQ3M?oc=5",
-      "pubDate": "2026-12-22T10:40:02+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 10:40:02 GMT",
+      "pubDate": "2026-12-22T10:41:06+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 10:41:06 GMT",
       "category": "AgTech",
-      "hours_ago": 0.73
-    },
-    {
-      "title": "Farm bill heads to president's desk after years of delays, bringing potential financial relief to Texas",
-      "source": "KXXV",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWV2WXNZcEJoSUc4SHVVMER1aEJNSUNDSFpEaFl6UUgwTWRuQ2JldzJWcTRYQ2JOZlpva0w1XzZNR0pSLVoyelFrSHRqLTlCUnQ1NWdGSy0tRjRPc0FxVi1YY0xxY1pLMWpSNVN1WENTT21EaXVyb0tvWlZYTnQzaFJZY0lxYmhIYXQtNjMyaVI1VlUyZTlIbkhVU0RuSGRPTWVyRnV0OUdaME1jakl2MkN3YnVKcHZCNVFyTmlYM0Rha0hmY2kyMzlGNnYyMGEyOHZQaw?oc=5",
-      "pubDate": "2026-12-22T10:36:19+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 10:36:19 GMT",
-      "category": "Crops",
-      "hours_ago": 0.79
+      "hours_ago": 8.51
     },
     {
       "title": "Schumer outlines proposal for fertilizer reserve during visit to farm in Canastota",
-      "source": "WRVO Public Media",
+      "source": "WRVO",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMFhSNFBCSGlDbDQwMFJobG1kTVp2cVRnc0NjVXlpc2pSamd0QU9Rdlc5bHFPa1UzcjJxUUtoUWpMRGRIeXJLdGY2ZHZzbXFXc2hOWVU0ekh2XzNQeldxcXc3ajF5SXdRRzBTTXQzRWI1UElyWU1hdTBYX1lCZVViUDFId3VvQW90Tk5ZMEhsLUlVeW1kaEswSXF4cXdVZE15MWJjYjNXRVRmSC1kbzAyY3FnX3c?oc=5",
       "pubDate": "2026-12-22T10:13:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 10:13:00 GMT",
       "category": "Crops",
-      "hours_ago": 1.18
+      "hours_ago": 8.98
     },
     {
       "title": "Stratham preserves 91 acres at historic Stuart Farm for future generations",
@@ -220,16 +697,7 @@
       "pubDate": "2026-12-22T10:05:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 10:05:00 GMT",
       "category": "Crops",
-      "hours_ago": 1.31
-    },
-    {
-      "title": "Fact brief: Are some foreign entities banned from owning farmland in South Dakota?",
-      "source": "South Dakota News Watch",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV0tZTHpyd0tMX3JpbHFfa1pwREhaQk5lZ1VDYnZJWnRPMlJhM3lXbngxWXQwTFVNcVZ5Wk0wNklSSVgwcXJ6UkJLNVZWMmZ2ZEdOWWNrS25GZlpPenNCeG4xbHl1cFliREN4WkZiYXNEMm9ES2ZqbXY4eW1nMDVqU2h5a2hFX3BON2JTeQ?oc=5",
-      "pubDate": "2026-12-22T10:04:24+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 10:04:24 GMT",
-      "category": "Crops",
-      "hours_ago": 1.32
+      "hours_ago": 9.12
     },
     {
       "title": "Illinois Agriculture in the Classroom recognizes educators",
@@ -238,7 +706,7 @@
       "pubDate": "2026-12-22T10:04:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 10:04:00 GMT",
       "category": "AgTech",
-      "hours_ago": 1.33
+      "hours_ago": 9.13
     },
     {
       "title": "Missouri farmers, politicians react to passage of latest Farm Bill",
@@ -247,7 +715,7 @@
       "pubDate": "2026-12-22T10:00:27+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 10:00:27 GMT",
       "category": "Crops",
-      "hours_ago": 1.39
+      "hours_ago": 9.19
     },
     {
       "title": "Eastern Ohio farming co-op looks to acorns as an alternative flour source",
@@ -256,7 +724,7 @@
       "pubDate": "2026-12-22T10:00:00+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 10:00:00 GMT",
       "category": "Crops",
-      "hours_ago": 1.39
+      "hours_ago": 9.2
     },
     {
       "title": "Yemen’s humanitarian crisis deepens as crops fail, farmers’ livelihoods erode",
@@ -265,7 +733,7 @@
       "pubDate": "2026-12-22T09:37:25+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 09:37:25 GMT",
       "category": "AgTech",
-      "hours_ago": 1.77
+      "hours_ago": 9.58
     },
     {
       "title": "Kentucky Agricultural Finance Corp. Approves Loans",
@@ -274,34 +742,16 @@
       "pubDate": "2026-12-22T09:08:37+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 09:08:37 GMT",
       "category": "Crops",
-      "hours_ago": 2.25
+      "hours_ago": 10.06
     },
     {
-      "title": "Top hits from Warren Buffett",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3UXlVUmNSYmVnRFFjdDhJSEZnM0RIaDdTalpTeHBJbnhmUDBtNU43M0RjUHFHSnhCbU1Qa1pLZ1lSREh1c0lucGhzZlNXLVVUdFU3T2cxelNoMVlSd1RXMEVXdG1RVUxTM3NNZEprMnVhWE9vRm16NWYzZw?oc=5",
-      "pubDate": "2026-12-22T08:04:52+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 08:04:52 GMT",
+      "title": "Corn Prices Steady in Global Market, 22 Dec 2026: EUR 0.25/kg FOB",
+      "source": "CMB News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdUN0QlFwdVg4ZmZiS0NMTUVtcVc4ek4wZWNxNXJPNFNzV0NpY2xIWHJOaFBTM3VJeUttQk9CTXIwNjBpVFpGY1prVUFUM1BzbVZ5SWxNWFlLTTJ6MGdQUVZIbF9XSGd4TUZ3c2N0WkFrdDN0Tk9QQVlzRTQ5bVNGaExRd3hPcXNFTWItWlZYSzdORmVXNERoNVdQcw?oc=5",
+      "pubDate": "2026-12-22T09:04:57+00:00",
+      "pubDateStr": "Tue, 22 Dec 2026 09:04:57 GMT",
       "category": "Crops",
-      "hours_ago": 3.31
-    },
-    {
-      "title": "11 ways to use artificial intelligence on the farm",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRVdyaEhIaVlZV2VoMFJpamFpVVpvVTM5RW9DdVdMa3owcWVRYkM5QTQ1T3VQWGZ6c3JhQ0RWRVNfN08wd1k3NlV2WWJ5aTNrWnZnZDZDZ0ZlSGkyZFFwdlhobTFVMy1kNFBnMEZKazRUeWZ4eGNrWUZTc2NQWVZSQ0F3RVRMQlFQTEVwRjF5SWwtOUVN?oc=5",
-      "pubDate": "2026-12-22T08:04:52+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 08:04:52 GMT",
-      "category": "Crops",
-      "hours_ago": 3.31
-    },
-    {
-      "title": "Precision conservation: Turn marginal acres into profit, habitat",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmREaHg5bVdzMEJrd1ZUdXVtclBpZVNyZHliVFYxb3Zub216OFo5blVMSmlNNEtrdmVLTFp2Mm5KZm5UYXJuT3EzODVITi1kNTVneFhISXR4VHQ0SWJBX1lsWnh0aDJFZ2xxR3QxRDhFQXdzTXpxX2ZydVlpbjh2NWF6c3VWVEF1elpvVGRhTDI1dzdHSFdCbEtTZkN4QVhPNk00TEFmTzd2aHJnTzllMXVYU3FJOW5kOG5qdWlBWWM?oc=5",
-      "pubDate": "2026-12-22T08:04:52+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 08:04:52 GMT",
-      "category": "Crops",
-      "hours_ago": 3.31
+      "hours_ago": 10.12
     },
     {
       "title": "First Farm Bill Since 2018",
@@ -310,16 +760,7 @@
       "pubDate": "2026-12-22T08:02:25+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 08:02:25 GMT",
       "category": "Crops",
-      "hours_ago": 3.35
-    },
-    {
-      "title": "Ag Lenders Expect More Stress and Ohio's Brown to Lead Senate Ag Committee",
-      "source": "AG INFORMATION NETWORK OF THE WEST",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWUJTekw5WkNqSmo4S3JUcE95Y0tpVE14QmpOaHFmRTJJc3Z5WV8yVUJXN3JPajRqUGtxN2JTZU04czd4cUJEOEY1TWZiMHpLdXdLcjRzVG5YTGFyN1VJZ19QN1g5WTRYWmlIVU9HSUROZW1HY2pyak9yQ0lYa0VNVU80RlY2M1JocWgzQUdnbTBrYmxEUTZIYjZuaGFFOVpxUFZDSDQwVDFwblo3VC1TSHFIWC1NcUh6UEk1dzB6VjNxRVNld25YXzdpcnEyNVE?oc=5",
-      "pubDate": "2026-12-22T08:02:22+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 08:02:22 GMT",
-      "category": "Crops",
-      "hours_ago": 3.36
+      "hours_ago": 11.16
     },
     {
       "title": "Brink family earns Minnesota conservation honor",
@@ -328,7 +769,7 @@
       "pubDate": "2026-12-22T08:01:22+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 08:01:22 GMT",
       "category": "Crops",
-      "hours_ago": 3.37
+      "hours_ago": 11.18
     },
     {
       "title": "Agrivoltaics: The good, the bad and the ugly",
@@ -337,25 +778,7 @@
       "pubDate": "2026-12-22T08:00:30+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 08:00:30 GMT",
       "category": "AgTech",
-      "hours_ago": 3.39
-    },
-    {
-      "title": "COMMENTARY: Five charts that defined agricultural markets in 2026: Karen Braun",
-      "source": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY0VrN3lQbzAwTS1pTVloZ1hZVml5OC1WN1A1VGt6cTRZUzRMZ3QtemI2Ny1NSEw5VmRXYnRKems3a3QwYkxmQU8yY2tqSTlmYjNBdjYzRzRiMThYSjN3UDRMeUYwTl9XMzcxZ2FvdlRxckxXRFQwbVE4TEl4SmFKRlQ5Y01HbzRQMTJqTjFyV3hHVGR5UDZMeXBHODRMWlVIZVYxN29UcFlTWVZvX3BFanhDTnNZUGxXVkRDejNuQzJTY3RhV09wdXRuTQ?oc=5",
-      "pubDate": "2026-12-22T07:08:03+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 07:08:03 GMT",
-      "category": "Commodity Markets",
-      "hours_ago": 4.26
-    },
-    {
-      "title": "How does USDA discourage crop insurance fraud?",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcmtHWXVRZHFxU0NzczljV1VsQmlPRklYbW0ybE1maldTYk1lWDhBTkdKdHNraTdiS3A5NVVzSVZ1aFZxaFRSUzVxYXhNcHlhZ1VOaENKVzRQTjJKNmc1cFNBQW81bUI3by1ZRzkzRVI5b2hucjFmZ1J1bzY5SUUtb2ZVMU16Z0FBcmdTSTdsaXkzcW8?oc=5",
-      "pubDate": "2026-12-22T07:05:17+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 07:05:17 GMT",
-      "category": "Crops",
-      "hours_ago": 4.31
+      "hours_ago": 11.19
     },
     {
       "title": "SovEcon slashes Ukraine’s grain export forecast by 8.2 million tonnes",
@@ -364,7 +787,7 @@
       "pubDate": "2026-12-22T07:02:18+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 07:02:18 GMT",
       "category": "AgTech",
-      "hours_ago": 4.36
+      "hours_ago": 12.16
     },
     {
       "title": "1946 – 2026 Watching Steinbach Grow: Steinbach is also the ‘Tractor City’",
@@ -373,7 +796,7 @@
       "pubDate": "2026-12-22T06:59:39+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 06:59:39 GMT",
       "category": "AgTech",
-      "hours_ago": 4.4
+      "hours_ago": 12.2
     },
     {
       "title": "California Farm Bureau Celebrates Farm Bill Passage",
@@ -382,25 +805,7 @@
       "pubDate": "2026-12-22T02:38:33+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 02:38:33 GMT",
       "category": "Crops",
-      "hours_ago": 8.75
-    },
-    {
-      "title": "Texas A&M AgriLife receives $1.5 million to fight invasive thrips",
-      "source": "AgriLife Today",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYWFVck1VVGhYY2FuOFlaRmw3RFA3S0duRUZhaXZjWVI4c2RlZHVPWS1ZQll0M2NpM3psWDJsSGFfMVdRNmY3eDdJTkhfZlVRbFo0OTVjcTU4RHczbnFiX0Y0OEF3NUN3SVNoRG5BdXJmc0NjYlJuVEJ3ZGo2bWl2MElZQjJ0VTFDZU94RTZ3VTA1ejl4elFRRkFfYVVQaHNSckduZUhNY2dzQQ?oc=5",
-      "pubDate": "2026-12-22T01:17:03+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 01:17:03 GMT",
-      "category": "Crops",
-      "hours_ago": 10.11
-    },
-    {
-      "title": "Rural Issues: As data centers and renewables expand, agriculture must have a seat at the table",
-      "source": "Agri News",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaGtyLU4yZzR1aEotY1hHWEhyQU1zejczT0N5NDM5ZFB4bGR5R2RJdm55akdyRHk0TVhnbll5ZDJqbnN2OU1ROVg4ZTJIZkVhQWFXLU9hLU4yYXp3Vy1CR1Zycy1fZDdrSUlBWmZDOG9FZXNPQUpLNy1sckxNaWdaTWxhVTdSaWhfelhaX0lhZE95dGp3el9jb24yanBOVnFHNktWZ1ZPaXhUSG1zYjZiMGpjeS1rQ25nYnJCMU13RlhKOHhmR0c0WExzWk4zajR2NW5lTWhSNEpPN3pmNXM2bDhjOEpzVFUy?oc=5",
-      "pubDate": "2026-12-22T00:52:03+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 00:52:03 GMT",
-      "category": "Crops",
-      "hours_ago": 10.53
+      "hours_ago": 16.56
     },
     {
       "title": "California opens $38M farm-to-school grant round; growers can seek up to $200K",
@@ -409,7 +814,7 @@
       "pubDate": "2026-12-22T00:47:36+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 00:47:36 GMT",
       "category": "Crops",
-      "hours_ago": 10.6
+      "hours_ago": 18.41
     },
     {
       "title": "Farm bill: What it means for Central Valley growers",
@@ -418,25 +823,7 @@
       "pubDate": "2026-12-22T00:36:48+00:00",
       "pubDateStr": "Tue, 22 Dec 2026 00:36:48 GMT",
       "category": "Crops",
-      "hours_ago": 10.78
-    },
-    {
-      "title": "USDA Lowers Broiler and Turkey Production Forecasts for 2026 and 2027",
-      "source": "AgNet West",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85OGJ6d3pLa09kbEtqdXVpUXN1a1hTa0lRLXlSV0JQeURqbzVtaE16U21fQXRIVzNwMVB5OE5nVGp1WHJzQ1BiRF9rWnRGcDdoWUZpLXFRXzNTRDQ1MmhJT20zYUJqV1FaOTl3SkgtLWk?oc=5",
-      "pubDate": "2026-12-22T00:00:00+00:00",
-      "pubDateStr": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "category": "Crops",
-      "hours_ago": 11.39
-    },
-    {
-      "title": "2026 Farm Bill heads to Trump, bringing new certainty for Texas Panhandle producers",
-      "source": "KVII",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNUVB0alFJY3FlRmI1aEd6VzktRUM1aXdlbDdEalg0alU5RnIyZVFtVDViaUxSMmFMZU13aXk1cGFIcUFGLV84dmFPc2NncE5yTUc2RGN5b1dMZjZSd3ExYXpqaUVURUpsSW5HLURyNlh6M3d3TDVvV1g1aVdMUFJCS0luVGVTR1ppMnVfV0hyUWlmNUd4UGhaNTBkUlpjbGdDMHNMVVhJanhFcUlUemtOZmtfQkl2OWtEUGRBRW1PVjA4bVVUUVl1cVk3SUt4aGhtNnFKZl82WHBFSnVkbkdMajUzVk9vXy0yUzZPV3pldV9HR0FNZUhfSC03N1lZZUkyaHExTHBLeEF3dElZXy1ETWhPcTVJZ0pFRkx6NTJ1LWVMaldhWnY2cG80ekY5bnJzTUU0S2RRRWY?oc=5",
-      "pubDate": "2026-12-21T23:51:29+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 23:51:29 GMT",
-      "category": "AgTech",
-      "hours_ago": 11.54
+      "hours_ago": 18.59
     },
     {
       "title": "California Workshops Help Small-Scale Farmers Prepare for Potential El Niño Flooding",
@@ -445,7 +832,16 @@
       "pubDate": "2026-12-21T23:30:00+00:00",
       "pubDateStr": "Mon, 21 Dec 2026 23:30:00 GMT",
       "category": "Crops",
-      "hours_ago": 11.89
+      "hours_ago": 19.7
+    },
+    {
+      "title": "Trump Is Paying Farmers $8 Billion for a Diesel Spike His War Helped Cause",
+      "source": "Reason Magazine",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5OEFBUnpKRGY1cHFkVGp3c1IyR29JWXVlR2o4TlFkTlR6enlxbmN4OHBLVmxLZVdaN1lpNVhJX3pMMVJHcmFHTEFBajBWTXBZcVFOZHNPTl9SQUJLb25iUVZmSHBaYlNUNTBSWHY2bnA?oc=5",
+      "pubDate": "2026-12-21T23:09:08+00:00",
+      "pubDateStr": "Mon, 21 Dec 2026 23:09:08 GMT",
+      "category": "Crops",
+      "hours_ago": 20.05
     },
     {
       "title": "EPA Ends DEF Derate Requirements for New Diesel Engines, Including Farm Equipment",
@@ -453,44 +849,8 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc2RUZHNTWUs0OFBtQk1LcU9JSVhqeXd4NnAtaXk1NjF1UDh2ODROWVFBc1JBbDNNb2VsRjkybHhOREZ2UW1wN1k5UXZHWkhWSFlVNFJ3RHlzcjRtWXB3OUUwTXdCd1Q5RlRLM3B5NGJ0bTVfRDFsbktHbHB1SjZfMUdVWUNXRmVYYzJuQllHanlBclhJYkowdWZvY1lKUkd5dkJRQTJCY0hrbUV3bUlNdkxtVERoXzVw?oc=5",
       "pubDate": "2026-12-21T23:08:38+00:00",
       "pubDateStr": "Mon, 21 Dec 2026 23:08:38 GMT",
-      "category": "AgTech",
-      "hours_ago": 12.25
-    },
-    {
-      "title": "Howard Dahl says Grand Farm’s roots in innovation echo a family legacy",
-      "source": "WDAY Radio",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS0s1a29oVTNET3N5c3VMZ3VleVp0QUtTUEUydVl1TkpKUE1qamliOEdZci00SzlKY2pkaHVQR3NzWnpOeUo2eVllQ2hQTXNUTEdGdU8xelNaUmd0ODl5dkM3R3ZydnpKajlPekY4VGcxWnYwaHhydUF1ajBWRVg1Y0lqSGpiV0FEUG1YQVpFT0VJZ2VrazdJVDllSHBYd0I2dG93OTBwb2pBLVZBOTRPVjdFX3JZT1huWHc?oc=5",
-      "pubDate": "2026-12-21T23:06:28+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 23:06:28 GMT",
-      "category": "AgTech",
-      "hours_ago": 12.29
-    },
-    {
-      "title": "Congress passes farm bill, including delay to SNAP cuts",
-      "source": "AspenTimes.com",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBZdkxRQzRHZnZCWDdQa0RGVGxoRjVZOXoyakpyYTRXS3lxdlNIc0VDR0c1U1ZsSkRId3c2V2ItNkdPNG1PTi0wRnBmRks0b0hZUmtqQ1FXR3VjUXNRMG5tekNEb01vMElGZWN6cTZINkQ2V1gyMXNzU01GWEwzdw?oc=5",
-      "pubDate": "2026-12-21T22:52:39+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 22:52:39 GMT",
       "category": "Crops",
-      "hours_ago": 12.52
-    },
-    {
-      "title": "Ag Groups Line Up Behind Ibach as He Takes Over USDA Trade Post",
-      "source": "American Ag Network",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQ1hPUnFoQkFSbzhRVWhLZmo3NnBUSlo1TFBDdnhtT2FjUE5mOENEWkZHeUhjQVg5Nk54R3ozWVowRVY3MjBmSW9MNzBuRV9Tc3dOb0RWRU11RVJGc1FnOU94Q3pEdTVrZDdaN2tFLVR6anVzNWVySVI0OGVIYUVOUm5oVFh2RHdIaGdLSE94RmE2QmdHaEY5N3ZYWGN1UGJkTU1sdE1sc2VnNWR6LWc?oc=5",
-      "pubDate": "2026-12-21T21:47:05+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 21:47:05 GMT",
-      "category": "Trade",
-      "hours_ago": 13.61
-    },
-    {
-      "title": "Congress Passes WRDA 2026: What It Means For Agriculture",
-      "source": "The Scoop -",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbUI0aWdMNF9SY2RnSlozOFZmXzVaQ2lEQW5rMlNleTVqVHJTQUZDaGc1SVZlLWMxN0t4c2V2OWdjY0ktbHNRc2VoTlZMOEQwMDlqSk5NUm10bFp4bWZqSlpaUmdUbjRSSnExOFNyc0dTdzJZOUdLY1BWSkRMRW16VDEwMEhjSlZtVk5ndkQ4cFNxSnVDaEVMNWEzVG9TRUI2SjFZNw?oc=5",
-      "pubDate": "2026-12-21T21:37:49+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 21:37:49 GMT",
-      "category": "Crops",
-      "hours_ago": 13.76
+      "hours_ago": 20.06
     },
     {
       "title": "SEEAG Reaches New Milestones in Agricultural Education in 2026",
@@ -499,25 +859,7 @@
       "pubDate": "2026-12-21T21:36:01+00:00",
       "pubDateStr": "Mon, 21 Dec 2026 21:36:01 GMT",
       "category": "Crops",
-      "hours_ago": 13.79
-    },
-    {
-      "title": "Fertilizer Costs Push Farmers to Rethink Nutrient Management Ahead of 2027",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcjYwa0NORFNfVkJfNThDaFlkR3VUay1kUEVFVlZkdjR1N3I3ck5ZS1BGdk92YTNGbGtRekZqRjlualo1WVUtZDBXbTBqMnBGLTJKRXFsMWhaelJyTDlqdDRqdVBpenNvWkp2Z1FBOG9KbnhOSDR5R1pvQmJvUDA3NFZEeVY0UUtaTFJ2bEd1VE8tV05jcjdYR3dHUDE?oc=5",
-      "pubDate": "2026-12-21T21:30:16+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 21:30:16 GMT",
-      "category": "Crops",
-      "hours_ago": 13.89
-    },
-    {
-      "title": "Equipment Dealers Warn Trump Tariffs Could Hurt Farmers",
-      "source": "Farms.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1psN3luYjZ6SWpMZVpwMnZWcWlPRFljX2o5Y1dxRkVfQ2k2alU2VS1kSHZpc3Vpb3hmNjZYWFVGNGUtTnhhQkNkcy1UeWhFT29zcVJvc3l3aERzNUN0cFRXOXBLOGVlaUVmV0hYQmdhdEFCWWM2NjBjOGlmQjkwRVBFUkE0VVJicTZxNmlrYkwxVklJc2VzWjJTczNnLVhaYVAyN3dn?oc=5",
-      "pubDate": "2026-12-21T21:23:25+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 21:23:25 GMT",
-      "category": "Trade",
-      "hours_ago": 14.0
+      "hours_ago": 21.6
     },
     {
       "title": "MSU receives $1.4 million to advance agricultural innovation worldwide",
@@ -526,7 +868,7 @@
       "pubDate": "2026-12-21T21:19:08+00:00",
       "pubDateStr": "Mon, 21 Dec 2026 21:19:08 GMT",
       "category": "AgTech",
-      "hours_ago": 14.08
+      "hours_ago": 21.88
     },
     {
       "title": "Farm Bureau Congratulates New Leaders of Farm Credit Administration, USDA and CFTC",
@@ -535,7 +877,7 @@
       "pubDate": "2026-12-21T21:15:00+00:00",
       "pubDateStr": "Mon, 21 Dec 2026 21:15:00 GMT",
       "category": "Crops",
-      "hours_ago": 14.14
+      "hours_ago": 21.95
     },
     {
       "title": "Senate passes 5-year farm bill, delays SNAP cost shift",
@@ -544,16 +886,7 @@
       "pubDate": "2026-12-21T21:12:10+00:00",
       "pubDateStr": "Mon, 21 Dec 2026 21:12:10 GMT",
       "category": "Crops",
-      "hours_ago": 14.19
-    },
-    {
-      "title": "Caledonia Farmers Elevator members back merger with Indianapolis-based coop",
-      "source": "Crain's Grand Rapids Business",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmUxcHVyOHRyNWFGdVZjLTdfR1daX3ZGM3VHZDBhVGFHaWxua244YnpIRzRZbjhmRndxTGYtdnBEeXItMnJPU2d2X0pFZnNTdVVIWWJuUnJHR0xzSUlHTW5jblVJal9ieGY0WV8zME1xUkZwb1VfZlhxOU81UWd4SW8tdE93OEJ2Snl3QnFkUnBnZ1N2RGpmRUpJa25NV25tRGdacGxGckVQWThhZEI3NHZ4ODQ?oc=5",
-      "pubDate": "2026-12-21T21:06:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 21:06:00 GMT",
-      "category": "AgTech",
-      "hours_ago": 14.29
+      "hours_ago": 22.0
     },
     {
       "title": "PTBAF: Ethan Fisher finds his own way in world of agriculture",
@@ -562,340 +895,7 @@
       "pubDate": "2026-12-21T20:47:00+00:00",
       "pubDateStr": "Mon, 21 Dec 2026 20:47:00 GMT",
       "category": "Crops",
-      "hours_ago": 14.61
-    },
-    {
-      "title": "AHC Applauds Farm Bill Passage, Highlighting Major Wins for Equine Health, Research, and Agriculture",
-      "source": "EquiManagement",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeXI3S2tLV1kwRjE4UDNfem9NengyTElTV19Qd0Y0ejlQa3ZZaEltMnlDX1dlZnBUdFh4R3ZscFNYaFFiNll5cXpvbC1ST1ZtMk5kdVg0ZWJuVDVhZlNqcW5Sa0swb2Z1VTkyTXpXUHRfSzFtemhqQzBzT1VzRWJxYnZiS05wUnE1cGNDVjNWd2Q2ejdWSDFDejdMUl9mQ0RkbVZZYjVOai1hRkdkWDNZbEpuRFh3U0phWlJvWm03UmZDTFY3bUpibTZB?oc=5",
-      "pubDate": "2026-12-21T20:34:32+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:34:32 GMT",
-      "category": "AgTech",
-      "hours_ago": 14.82
-    },
-    {
-      "title": "Building a farm around America’s most famous deer",
-      "source": "Ohio's Country Journal",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvX0NueUhPSVB6OW9OSFV0SG01Z0ZWRnZXNTcwVDNYbkRNOUp0bm52eGhySmh2aGU2WGlNVnpxb3I3dUtyNzZPRkk3TmFySXBjd2htcmJyMkM5dl9GZ0tZVHR5azJfcmtqRm5FYTJsQmdrT0ktTFFBZ1ZudjF4Zw?oc=5",
-      "pubDate": "2026-12-21T20:30:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:30:00 GMT",
-      "category": "Crops",
-      "hours_ago": 14.89
-    },
-    {
-      "title": "US farm costs climb to nearly $498 billion as growers face a tougher 2027 season",
-      "source": "AgroLatam",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeTV5R1lBWmZLckE4NFBmYVlUQll2NU9PTjA2UFZHbWRNekNPYVQ1RG1Bcy1ac3ZCdHRMbmhJRzgwbDFaM2daRm1GRlMxcTc3dTNMcnRvTHo0RGxjclV3T2xhM0JKU3h3aW9EYkZwcXNZbkdWd2FuakFFc1kzaTFPeE5MWUlndmc1dGJQbkF5MHFBX2NtNVh0OUxWc2pUUzFadE1MZF9tQXdOUmhJaHFVVkxXZVRnQQ?oc=5",
-      "pubDate": "2026-12-21T20:27:57+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:27:57 GMT",
-      "category": "Crops",
-      "hours_ago": 14.93
-    },
-    {
-      "title": "HTS Ag Expands Farm Equipment Solutions as New Full-Line Yetter Dealer",
-      "source": "No-Till Farmer",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0wtWnhMdjE2SHVUVUE3Wlo5dmxmRzVjWXJzT0hfVlNVc3VzdUR3c1F6bTM3VmlPTXpLS2lxdjFBU2dHNTZXQU5PalpselhSd1ZudjVYbVBsMHV0anhYTUJ1QVBXNlJLS1ZXaElPSlpGY1lSR3Z5ZUlsUEE2QVFXVDlOOFBkaUVtVEtTY29WMW5ydWtEeXU2c1hZOE1XbjVLVVBKclBXeFFSVGRia3BkRjJiSGZwQQ?oc=5",
-      "pubDate": "2026-12-21T20:06:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:06:00 GMT",
-      "category": "AgTech",
-      "hours_ago": 15.29
-    },
-    {
-      "title": "Farmland Access Remains a Major Barrier for Women and Beginning Farmers",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYTY4RWVBWFZtU1FPRDZPV3JXNnJtc01MZ1VNWlo4TE1XM25aa0RfVUU3aEZxbjRzODRhVWV5N0tXeWxRRk1xMWdadS03LVJIX2pVTmpfNTNtbEtEeTRwODhKd3FJN1pUQS1rTlRxbDd1WFBDTzYyUXpkbmNJczlJaVF6enBmc29adV9mTmNQN2RVa1ZVdnpsZg?oc=5",
-      "pubDate": "2026-12-21T20:03:53+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:03:53 GMT",
-      "category": "AgTech",
-      "hours_ago": 15.33
-    },
-    {
-      "title": "Kansans celebrate new farm bill, acknowledge more needs to be done",
-      "source": "Kansas Reflector",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSDFqYWZidUxMd1lXcGhBWkwtR0c3YmI4UXFXMFlnV3d6WUlsdTRiZlRaWjlJV281Tk40Y3J6enhmeC1RZU9Ha3JWakxqTG4wRU9lakNpRWExM1NrcEVLeXFYemNYNERDTDhpYWl2Z18xWUNIcG5WTm0weG82RzQ0c1ZXajRtZXJhUUhVaTlXNExGV2hRTG5mYUR0SzZpRzMyLTc1U2ZIYlM?oc=5",
-      "pubDate": "2026-12-21T20:02:58+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:02:58 GMT",
-      "category": "Crops",
-      "hours_ago": 15.35
-    },
-    {
-      "title": "Merkley Delivers Wins for Oregon’s Farms, Forests in 2026 Farm Bill",
-      "source": "Merkley (.gov)",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOExjSmJzWXVRaExtWjZZcTZUNHlpbGF6bWw5LWxIZmc2QzYtRklWemxITXZ5dEE0TS1LTzdOQmJUVlhxSF9qWlZVS3BTOGdER00wdzVFa21Ub0JDUW9uSmc0eGdiMk4ycHN3OEoydkxxMVUwNmEzT3dYcExTZDFVNUtpYkJLNERmd3lqdm4xNjJXT1hoWUdXZzNDQnc3QQ?oc=5",
-      "pubDate": "2026-12-21T20:00:29+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 20:00:29 GMT",
-      "category": "Crops",
-      "hours_ago": 15.39
-    },
-    {
-      "title": "NMSU receives grant to plan modernization of aging Fabián García greenhouses",
-      "source": "New Mexico State University",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMUZGR1h0andGRllneTR0RXE3Rlk0bUQyUmtOTVFZM01lTHBoNjFjWVVOZEtBNXFTdnVuZmFlQTBiWU5sbXdBSVZ6UVFuRXpPN1o5UDMxV3FIelZHRnBjeWU1R2JTZlJDZDBRa2FmSml5ZlFqdWttVk1RM19JdzRBS3ExaVJZRl9PNXRpbXZzQWNpcTItdjBORHpTel9jNFJSOHNOVGcza0txcnU0NkJZX1lORkpZVzAxYTNaZ1R1YkFfc0xGWGsxLW82a2VPazZHVjlhUzdJWWpuS3NKX1lN?oc=5",
-      "pubDate": "2026-12-21T19:44:50+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 19:44:50 GMT",
-      "category": "Crops",
-      "hours_ago": 15.65
-    },
-    {
-      "title": "From Reluctant Speaker to National FFA Officer: Aiden Manley Finds His Voice Through Agricultural Education",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzN0QU5lWnZNN1NlTW1LRjYyNDBXT1F0YmtSSXVtSzM2SDFocTJFWTBzWlhKSFkxejA2V0lQYnNzTTdrN1FfWmFGYmUweTlyTktCUHFqZXFsUUNlOXdhVWFxdUFQOFFVWUlNVGhXNk5RQUhWV1c3MVp2Q1ZGUjE1VGdpWWhLNkUtSHFzNVFfUS1LU0o0SnJmY0FxY2xDZkFhR0V0YlJlN2VacUVkX3JlT21acHV0TG4wRXd1Y3U2ZHAtRlBsNzF3?oc=5",
-      "pubDate": "2026-12-21T19:40:40+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 19:40:40 GMT",
-      "category": "AgTech",
-      "hours_ago": 15.72
-    },
-    {
-      "title": "How the Sauce Is Made: Go Behind the Scenes of FarmHER + RanchHER on the Dirt Diaries Season Finale",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUVdKNFNydXNERW1tNHYxMDlIR2pzWHgyQTVudzc1QnNCN0R6M0xsY3ItVEl2MzBJOVB0VENnMjJ2SlUzSUVtTXhfajdRM1BYUTJfQVFLQURpQXM2TzNfTE1sd0RqNVYzOG9GbG9HZkkxN2s1YmxRMXJFajNlMkNlM1dXQ2c1cktGcXluTGZoeXRsLVotNDBfUG5ycUpYN09tOUVqdE1mTlExVDNlRmEtRVFn?oc=5",
-      "pubDate": "2026-12-21T19:30:09+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 19:30:09 GMT",
-      "category": "Crops",
-      "hours_ago": 15.89
-    },
-    {
-      "title": "Simple tricks can fool the AI cameras guiding farm robots, researchers find",
-      "source": "University of Florida",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE95VkVWc2NIOUFXaFhvYWtQMGRGcF9ZSHZsMV9jUGdPbWw4MHBVQjF0R3Nod0FwVmxXQkNxd3E0VjFVaTh4TmlNVEYyNzVqOEhqcHp5NjFKc0pJUnE5?oc=5",
-      "pubDate": "2026-12-21T19:14:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 19:14:00 GMT",
-      "category": "AgTech",
-      "hours_ago": 16.16
-    },
-    {
-      "title": "USDA Grain Bids: Wheat, Corn and Soybean Prices | Dec. 21 - News and Statistics",
-      "source": "IndexBox",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObG9EM1hIZXpxb1FvdTJnR1hOVTFIbURFTklxNzNIbTFxQVFiUkJxYWk3UFpGUTA3Qm1GaVZPUnVlMjExcWxYdW5rUmhGd21KeUp2V1lMdWQySUtpcTR2NlJ0R3ZGT3d0cUFoeWl1RzdOLVc2eC1pQ0h1SWFrd2ZXQkRza2NxRG9Y?oc=5",
-      "pubDate": "2026-12-21T19:13:43+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 19:13:43 GMT",
-      "category": "AgTech",
-      "hours_ago": 16.17
-    },
-    {
-      "title": "Trump Pledges to Sign Farm Bill That Expands Farm Credit and Doubles Export Funding",
-      "source": "AgroLatam",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZXpJRnJXRU5LTU5pODVrd2h2dGRYVUlzdkhNOUc5ano3UDRtMDE0THluVDFmb0hyTm1ndjl2Sy1EM0lkZFdoQUdHRi1welBWTGx2WW1XQXdieHFmaUJNSjQxdkdKV0JNZkdjRzdJcTIzb0dHYUF5YmNKVEtYX3VlRC1xemNWZGdRX3dfLXFSR2hpNzktMG9ESkFONzJjd3VibEhmbHV0cEphQ3l2ZGg5ZG1IeUpKcGhoNUZv?oc=5",
-      "pubDate": "2026-12-21T19:02:46+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 19:02:46 GMT",
-      "category": "Trade",
-      "hours_ago": 16.35
-    },
-    {
-      "title": "Nebraska Farmer and Rancher Greg Ibach Will Lead USDA’s Trade Efforts",
-      "source": "Successful Farming",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNXdFVTZTM1NLaEY1TjIwd0hiQUMzb0doSGlWUUgzTlNKVS1XVHFmaHNFUGd4UDMwaW5VMkZTSHdhUzNhMC1UaUl4cnRzdlhjZEdUUGM0ZzhCME93UGhVSXpUMmlqZWhIYjFINTNta1BhWHlzdXFyLVJNaV94T3VKckhXNlNfYzIzVU9wMUlobmU4OU16blZnZ0V0U0JBV3pOTVppb01yeGJDUQ?oc=5",
-      "pubDate": "2026-12-21T18:44:33+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:44:33 GMT",
-      "category": "Trade",
-      "hours_ago": 16.65
-    },
-    {
-      "title": "Spring 2027 Mia Balko Student Teaching scholarship recipients named",
-      "source": "Texas Farm Bureau",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSWhHZGIyaDRaUUY5bkNGenMyemYzRml5ZXl5NlFGQXBqaGVPcFp1SGpDZnNDMFpxelVXMHJXRGMwX2RqT05FMU5TWWYyd2Z2Snh0Q0NPUGtmdjNnWWxHZGlFTEtxQ3ZTY2c3blVrVjNtbHMzRnRJN1dwSkZDbDQ5clQwZFJjSVB5eGxVdUtFLVctWl9zUlRaOGRHa0I?oc=5",
-      "pubDate": "2026-12-21T18:23:30+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:23:30 GMT",
-      "category": "Crops",
-      "hours_ago": 17.0
-    },
-    {
-      "title": "New Farm Bill Worsens Hazards of Agriculture to Water, Land, People",
-      "source": "Circle of Blue",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSVItM1FmWm1PMWFDdWNsUkYxNklma0FPcUoxQzhwV2ZzYUNLOXFtdXA4QWw1QThkd2FMUW9BMGZUdGFBc0dORUJ5NEFBZklXM0xGSWNobWRiX1JOMHhtaDJmMmMtWGlOb2MyNVcwVFJMRXFMMGpaWlVsQ1ZxdWwwZ0FCT1FNVjFpanVneDF3RDJpczJGcTZRRllnOVdnM1lJNnc0djlQWDZScVQt?oc=5",
-      "pubDate": "2026-12-21T18:17:52+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:17:52 GMT",
-      "category": "Crops",
-      "hours_ago": 17.1
-    },
-    {
-      "title": "US Senate confirms Bednarski nomination to Farm Credit Administration board",
-      "source": "Michigan Farm News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV25Ra0lRVEdRNTFTa1g3RUxkY3FQLVoxME1fUGdmWW5IUWNxdEdPTzZLWW1qakZGWnY4enhsZEVVY19BWE56b21RMVBvSHF5MTE1OHh6YjJzemlFUFdxekpjLUkxZnpTSzlad28yVHVXRGtjMUdtcURNaHJoN0Z0aHBnOTlMQ0M5RmloTnlTQW5pOGgyeWJEbURZR2Z2Y0JWdTI3b0NjN1RaUldJNlp2a1lWTnNxVHNXU29aa3JSWQ?oc=5",
-      "pubDate": "2026-12-21T18:17:15+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:17:15 GMT",
-      "category": "Crops",
-      "hours_ago": 17.11
-    },
-    {
-      "title": "Applications for Boots to Bushels farmer training due by Jan. 15 – Rhody Today",
-      "source": "The University of Rhode Island",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGs1ZzRxNW9scXVXSkZhTU8tVkdqSDhxWmhVVTB5SlMwdjhmdWxHQ3FTSFZsUGowdzFmaFMwXy1BcC1ucUtnYlVEQW9MUHVvTktyXzdfT0JIV3NMQUllSjRTM3g1Znp2MUhGWDBrdjhEWDB2MHJlbHlSLVlfbHdZWmRNdmZhY1JvcXBMSFNaVkNSZ0FCMDdxbWoteENqQQ?oc=5",
-      "pubDate": "2026-12-21T18:06:05+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:06:05 GMT",
-      "category": "AgTech",
-      "hours_ago": 17.29
-    },
-    {
-      "title": "MSU Extension seeking farms to participate in PFAS research",
-      "source": "Michigan State University",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbHB4MnBZV2x0ZXVKX2hGdWMzX3hOMFJxcnRSdHlOUFRpTVI1bHFKZXd4djVjOGhnaEQ3a25tUzctajRWQXdMVmJGTnlGZUhIRWd3MWNKSHJXZE1iN3Y1WHphSjhyVzVXakV3a0NxZFlvNWcwTWpkVVBseFFIQVNqMk1JYW50U09pTDBDbnR0dlh3TFU?oc=5",
-      "pubDate": "2026-12-21T18:02:02+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 18:02:02 GMT",
-      "category": "Crops",
-      "hours_ago": 17.36
-    },
-    {
-      "title": "Farm Bill Awaits President Trump's Signature as Ag Groups Assess Final Provisions and Projected Payments",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUxadk1KaGx2ZXpJY0dua3FnT2RQNHNvam9kZmFfbXBpeU1QVnhOamJKdmdOSWNKREFRNVp3YVJTOTZ6dEZjYVBKLWdDSkRxMzJIRkZPX2hvcGlXUC1oZXhiQkRyNWxTX3VBSlZIQXVtRzRMc3pSN2EzOUU3bWxOdHhVcjV2N2xvSlBRMEN2MHFGTzR4ZWZwTGU0a3JxTC12ZEVOOVF3TmVlWFhoSU8xV2FtNkU2RFV5QXdQS0VNWlVVeEU?oc=5",
-      "pubDate": "2026-12-21T17:54:40+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:54:40 GMT",
-      "category": "AgTech",
-      "hours_ago": 17.48
-    },
-    {
-      "title": "RFD-TV Weekly State-by-State Crop Progress and Livestock Production Update — Monday, December 21, 2026",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNTFsTWsxTHJNUU1zc0JjVEJZU2xVVEtBV1daVzJaQWwyQV9TNzlSR2Z1cXB2ZlI5Snh6RUpoSm4zdk1abkg3M2tJeFRxeUNUVkNDcW1hOVF4RlgzY1JZWFVnT3NrU0lZX3JscjdVNENrb0kwUVVjRUFLQnp4WV9iRTBkd0ZVRC1OWjJfa1l5TXh6V2EtQnFHSUpKeThEbkhMTjlvMGdaZnFfeXBjX203U1E5c3Z1VzV4RTBBZA?oc=5",
-      "pubDate": "2026-12-21T17:44:12+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:44:12 GMT",
-      "category": "Crops",
-      "hours_ago": 17.66
-    },
-    {
-      "title": "Krista Swanson Named 2026 Illinois Agri Woman of the Year",
-      "source": "Farms.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVTBxUl8zdmlLNlV4SXJ0TUVORGJCNy1rTDJUc2ttU1lwWndhdGlEMXQtbUV1OERZTTJqTGYyMlNNOTAzQktkcDRUMTdyMlRKVzVvQXlkdEs3NjM1UXhaX09IZl9ROGxkcFYyRjNudHk4Ri10d25iNXpaTzVTWWVzRkdSSGJ0X2N1U081YW1WTWxZYUZXZDlUYnBUYnhpYWxGbzkxUUtnZGVuV2ViVE13YUlJMXV3NHBWVmVNRnBJSFNYUzNX?oc=5",
-      "pubDate": "2026-12-21T17:38:01+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:38:01 GMT",
-      "category": "Crops",
-      "hours_ago": 17.76
-    },
-    {
-      "title": "Farm question sparks new yield-prediction method",
-      "source": "The Fence Post",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0tjOHJzMUZsUFpfdGJIaTdXT3BMVUVCcWZmWGNSejlOSzNCNWZrZ2pNeU5rUDJHQVRwdS1xbG9Fa2F2Yk45X1lhZktNT0xqZVBVaXN4UUcyTHRJbGNUTWNTdlBiQk9zN2JVQnRiSXdUUWVVVldoTHduTllMeHY2N3JIcmR4Vlg1UTZj?oc=5",
-      "pubDate": "2026-12-21T17:36:56+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:36:56 GMT",
-      "category": "Crops",
-      "hours_ago": 17.78
-    },
-    {
-      "title": "USDA Limits Eligibility for Federally Funded Agricultural Research Assistantships",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbVhGQlFsM0dLa3MxSXEtU1BvOGdOOE1JSkFOcnZPSzdyU1VtcW4zaUxHUGV4TEJXNExOeGphWjBCTFdKYVJOTld0M2ZNUWRNdllVc3BQYXFyTTFzMURneFpuUTZTVW1RY1VjZ3BkdmVIVE1rTWFPbFhBSFVYMXlXcTdrdllTMEF6SmVUMXg1YjRISGpZUlpJUFF2NHo2U1E2RVRLU25B?oc=5",
-      "pubDate": "2026-12-21T17:34:22+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:34:22 GMT",
-      "category": "Commodity Markets",
-      "hours_ago": 17.82
-    },
-    {
-      "title": "Consider these 4 grain pricing strategies",
-      "source": "Farm Progress",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRWtmMEVoRTJwQXFtS0M5cjk5cEVaUC1kalN5bmtWazVQcWczOVZCTXdUR19aTnFBbGpGWERnN00tUzAwZjhNcWtiaG4zNE5DbXg0U1VVdEk2VDZmN2FFbHYwdE5XS0JQaEdMTnpGTVRKYXJEQ0h1b0VrWmExR0FPT3FqMHZUVWc?oc=5",
-      "pubDate": "2026-12-21T17:24:21+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:24:21 GMT",
-      "category": "AgTech",
-      "hours_ago": 17.99
-    },
-    {
-      "title": "Minnesota Farm Bureau Members Appointed to AFBF Committees",
-      "source": "American Ag Network",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHFvbWNsdU5KWnRBRWlrZnpKX3hQcVVrdWtvVzVjYXU2WDFRbTVKZ0hBZ0R4WDV5S0VwV1hCVXNOZ2V2NkhtQjlVdkt4eWZXdGRGVVZnMXJPMGdYZHNZY2owS216QU5kY2dSTHhRR0FLM3ViZjE4SkVNbXhxZVJybjFsc3EtcTBmMzk0eGM4V1dmcTRVLXh2RzJhNTFwOGFQWlhZT3p0aw?oc=5",
-      "pubDate": "2026-12-21T17:17:01+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:17:01 GMT",
-      "category": "Crops",
-      "hours_ago": 18.11
-    },
-    {
-      "title": "National Sorghum Producers Welcomes Atticus as New Industry Partner",
-      "source": "Oklahoma Farm Report",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxONUZLTl9veGhNb09QOHRlODVTX29wM0lNMzN2bldXY1Z5SXpReVhzWE5EV1VOQkhtRUNMZUc5LWI0bXhBVV9NenM0bWF3QmVnUjgxMTlRUW9aUzh0SVNCVFJfQk9CdXAyTG9QUXliUXNyR1hOTWNoOW1PcXZzTGhINGVjUUpFSDViQjl1TUZyUnk0dHVkZTZMZlB0RUVnWUV5UU5qRGVSS00xUEFxcXhFcWZjc0NXUzctR3c?oc=5",
-      "pubDate": "2026-12-21T17:13:22+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:13:22 GMT",
-      "category": "Crops",
-      "hours_ago": 18.17
-    },
-    {
-      "title": "Glen Smith: New Farm Bill Gives Direction for Iowa Agriculture and Rural Development Programs",
-      "source": "KSOM",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11T1hBWWJfM2N6Qll2OE56SEc4ODNfVzA2amkzcEIyUVRCNnRtYnJQeVZJc3dTYkF1Mzg5SWpldTMwaVdfOU1hTXk3NlR1WFhBRnJtbE1BYjdwUHk0OHhPbVVoU3BSYzA?oc=5",
-      "pubDate": "2026-12-21T17:10:46+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 17:10:46 GMT",
-      "category": "Crops",
-      "hours_ago": 18.22
-    },
-    {
-      "title": "Faster Grain Markets Demand Disciplined Farm Marketing Plans",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcHNvUF9wcE82cUdTcmludENfa0V4OWFlRURqYkcwTnRTcDgwbVFiWjc5Ty1QMWpUcGlMV1RZU3Y4aUVHejRLUGxwX1ZHYXFiWjhCcEdzRlpTQnI3NV81aUU3cmZqREVrWUhyRndCZ3A3YnNTY3hiYzVNX1FoRmxkbENLOGZ5Z3QtbGc?oc=5",
-      "pubDate": "2026-12-21T16:55:27+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 16:55:27 GMT",
-      "category": "AgTech",
-      "hours_ago": 18.47
-    },
-    {
-      "title": "Senate Confirms Ibach to Lead USDA Trade Mission",
-      "source": "RFD-TV",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rQVgtTGo0MjFSb3RHM1UtekxOLWRlbmphby00b3k2Z29fMTV2cV9SeGgxYkctaWVSTm81ektlX1YyeG4zSEFaRzNSbzJzUGpEb0JkWURIM3ZGdGVLRUx0SWxBYm1pNnhNeEV3X0FJTC1Eb2RGODRzX2NR?oc=5",
-      "pubDate": "2026-12-21T16:34:02+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 16:34:02 GMT",
-      "category": "Trade",
-      "hours_ago": 18.83
-    },
-    {
-      "title": "Texas Farmers and Ranchers Celebrate Passage of Farm Bill",
-      "source": "Insurance Journal",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9yS1VmU0M3TEE5STVMcTJ6SEw3V21LUHhrckJmNVU0S0xzckZKRHMxbm94UWYxU1gyd3RvLXBXZ2xrNmhqTXp0Sm51OExOeXZRMk5ibTVpS2p0dUMwU2ZYRU5OUE1xU0xJbTVVcmpSN2xHNHZiaWdqRFNwajc?oc=5",
-      "pubDate": "2026-12-21T16:30:25+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 16:30:25 GMT",
-      "category": "Crops",
-      "hours_ago": 18.89
-    },
-    {
-      "title": "Women Breaking Barriers in Agricultural Education at OAC",
-      "source": "Farms.com",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNT0V2eE10Uk96NEdfZm1XYzNaS1Y5S3k0VmxhamJ4Wml5V09SSHRLUjlZblpSY2JKYk04ZHdqQ1lqQ2Fnajc3d1Rka0xmOXFiNlRaOG9CWDl0RGNHckFtLTN6UzNWZlBic25VLWtUUXd2cVZ0blc1VjBvOVBBWGg3NC1BYVJBZnp3M3dSSFlrTTIxM1ZUM2tFTXRoNS1XeTA0dVVkUmZjWEYyY211bll5a1dvcXR4cFJWVlpYVlhGd01yN0k?oc=5",
-      "pubDate": "2026-12-21T16:21:25+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 16:21:25 GMT",
-      "category": "Crops",
-      "hours_ago": 19.04
-    },
-    {
-      "title": "Louisiana Agriculture and Forestry Commissioner Dr. Mike Strain discusses new federal Farm Bill",
-      "source": "louisianaradionetwork.com",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kVkpCU1lkM0R2QjhXWGRHR1dYWXphcUhURkJoRnlHWjdIV0V2dGVoS1hqYVpsTGZWWEFOZGdDSmlxYkZmV3Y0RFRUcG0zOEpOZ21yc2QwdTNUbnlnX2VaWQ?oc=5",
-      "pubDate": "2026-12-21T16:20:47+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 16:20:47 GMT",
-      "category": "AgTech",
-      "hours_ago": 19.05
-    },
-    {
-      "title": "Here's how the new farm bill affects Iowa",
-      "source": "The Des Moines Register",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWXdhZ0ZhY0dyc3BPaGstNEU3SDBsbERzVTROZ3Z2M0xrNjBWR1F1WEZQb0xnR3RlUjNGRTRlV1hpdlpfQjQtR2JHbXhGc0Q3WUE4Wk1SX2xGbmZDX19ncmdCTlNkaXd5VHc5amtDUzJzUWhLRXFUVXozYXd6Mnl3SW1RWEFPNXcwQ0Zvd1NJMVFBSjlNdkdqR3FFb2ppMGgwOHRRbmFqU1JzVEoxNGo0UkNPNi1ReDF4dHc?oc=5",
-      "pubDate": "2026-12-21T16:04:00+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 16:04:00 GMT",
-      "category": "Crops",
-      "hours_ago": 19.33
-    },
-    {
-      "title": "AEM and CAST to Host Free Webinar on How AI Is Changing Farm Equipment",
-      "source": "AEM | Association of Equipment Manufacturers",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0U2UFVFcGQzQTFOOGxQUjl6RkhfbzI5VVJ6dnR1dWRWYjYxeWVXYWtXMG12bC1hQ0NMZTY2dVdsYXlhbFZQMWJ1TlNGQVppNWZDUHFaeHhndjRZU1FzTXhOVnRNV213VWxrRDMtSUhnRm1Oenc2MndXbUVSZXp1WUJvcUpfOWxGUVdTSFRxUGFSbDlUS09UZGx1dw?oc=5",
-      "pubDate": "2026-12-21T15:59:48+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 15:59:48 GMT",
-      "category": "AgTech",
-      "hours_ago": 19.4
-    },
-    {
-      "title": "10 Things the Farm Bill Fixes and What it Leaves Behind",
-      "source": "AGDAILY",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcFBWLWd2cUdoX3dJWmxCTGdwSnpmZ01UY3RIR1hIN3hYV3lmQ2NZYWVOcFZiSjM0NjdoYkdmNEhrUUM4OEttemcxRlJMYVlQaXNkUW4xTTJkTGhrNnpiTElLZjBLdHRKZ2RPTEh2NDB1SlMzRW0tYzhFWGw4cmgwUWdoVDdIM2t6c29lc2x3?oc=5",
-      "pubDate": "2026-12-21T15:52:24+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 15:52:24 GMT",
-      "category": "AgTech",
-      "hours_ago": 19.52
-    },
-    {
-      "title": "Senate clears farm bill with delay to SNAP funding changes",
-      "source": "Missoula Current",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mZlpkT1pmeFdrSGJLSk9aSzRReDRhY2tYSmVSQTBNcXItTm1wWkdpcHgtaElUQjJZWEtHU1BSemhVc3V5YVBVTHEtQlVDa1ZXaGFPMWs0QVU?oc=5",
-      "pubDate": "2026-12-21T15:40:10+00:00",
-      "pubDateStr": "Mon, 21 Dec 2026 15:40:10 GMT",
-      "category": "Crops",
-      "hours_ago": 19.73
+      "hours_ago": 22.42
     }
   ]
 }
