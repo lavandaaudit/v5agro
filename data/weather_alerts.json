@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-25T02:59:51+00:00",
+ "updated_at": "2026-12-25T10:16:36+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 6,
+ "count": 4,
  "max_severity": "Moderate",
  "warnings": [
   {
@@ -44,23 +44,6 @@
    "link": ""
   },
   {
-   "id": "2.49.0.0.804.0.GB.261224101107.2Cf0CiFQ7hH1b21OIa0F",
-   "event_en": "Visibility warning",
-   "event_ua": "Visibility warning",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Danube Delta, Dnieper-Bug estuary, Dniester estuary, Karkinitsky gulf, Open sea of Northwestern area of Black sea, Zmiinyi Island",
-   "area_ua": "Морські зони",
-   "areas_count": 6,
-   "effective": "2026-12-24T10:11:07+00:00",
-   "expires": "2026-12-25T06:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
    "id": "2.49.0.0.804.0.GB.261224101107.KU1h5wOXwKM6f3HH8TNl",
    "event_en": "Wind warning",
    "event_ua": "Пориви вітру",
@@ -90,23 +73,6 @@
    "areas_count": 2,
    "effective": "2026-12-24T10:11:07+00:00",
    "expires": "2026-12-25T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261224121640.7523cYn32rNR4eBy4n68",
-   "event_en": "Fog warning",
-   "event_ua": "Туман",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Ivano-Frankivsk oblast, Khmelnytskyi oblast, Kirovohrad oblast, Kyiv oblast and city, Lviv oblast, Mykolaiv oblast, Odessa oblast, Poltava oblast, Rivne oblast, Sumy oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast, Zhytomyr oblast",
-   "area_ua": "Черкащина",
-   "areas_count": 19,
-   "effective": "2026-12-24T12:16:40+00:00",
-   "expires": "2026-12-25T06:00:00+00:00",
    "certainty": "Likely",
    "urgency": "Future",
    "link": ""
