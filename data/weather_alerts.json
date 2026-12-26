@@ -1,32 +1,14 @@
 {
- "updated_at": "2026-12-26T16:15:49+00:00",
+ "updated_at": "2026-12-26T20:47:20+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 1,
- "max_severity": "Moderate",
- "warnings": [
-  {
-   "id": "2.49.0.0.804.0.GB.261225112804.3QGUvUyChyw0vDhLCP7J",
-   "event_en": "Wave height warning",
-   "event_ua": "Хвилювання моря",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Eastern Crimean area, Open sea of Crimean area of Black sea, Southern Crimean area, Western Crimean area",
-   "area_ua": "Крим",
-   "areas_count": 4,
-   "effective": "2026-12-25T11:28:04+00:00",
-   "expires": "2026-12-26T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  }
- ],
+ "count": 0,
+ "max_severity": null,
+ "warnings": [],
  "status": "ok",
  "errors": []
 }
