@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25T22:45:27.799018+00:00",
+  "updated_at": "2026-12-26T02:54:51.184514+00:00",
   "period": "24h",
   "ua_count": 18,
-  "en_count": 29,
+  "en_count": 26,
   "ua": [
     {
       "title": "138 мільйонів гривень виділили на підтримку аграріїв Херсонщини",
@@ -11,7 +11,7 @@
       "pubDate": "2026-12-25T14:47:38+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 14:47:38 GMT",
       "category": "АПК України",
-      "hours_ago": 7.96
+      "hours_ago": 12.12
     },
     {
       "title": "Бронювання аграріїв: сільгоспвиробники просять послабити вимоги",
@@ -20,7 +20,7 @@
       "pubDate": "2026-12-25T13:13:57+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 13:13:57 GMT",
       "category": "АПК України",
-      "hours_ago": 9.53
+      "hours_ago": 13.68
     },
     {
       "title": "Україна зібрала понад 80 млн тонн зернових та олійних: на експорт може піти 60 млн тонн",
@@ -29,7 +29,7 @@
       "pubDate": "2026-12-25T12:29:12+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 12:29:12 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 10.27
+      "hours_ago": 14.43
     },
     {
       "title": "Державний флот для експорту зерна: плани України",
@@ -38,7 +38,7 @@
       "pubDate": "2026-12-25T12:16:32+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 12:16:32 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 10.48
+      "hours_ago": 14.64
     },
     {
       "title": "Через обмежену роботу портів Україна переорієнтувала експорт ріпакового шроту на ЄС",
@@ -47,7 +47,7 @@
       "pubDate": "2026-12-25T12:00:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 12:00:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 10.76
+      "hours_ago": 14.91
     },
     {
       "title": "На підтримку українських аграріїв у 2027 році спрямують 8,3 млрд грн",
@@ -56,7 +56,7 @@
       "pubDate": "2026-12-25T11:17:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 11:17:00 GMT",
       "category": "АПК України",
-      "hours_ago": 11.47
+      "hours_ago": 15.63
     },
     {
       "title": "Аграрії можуть скоротити посіви на 6 млн гектарів",
@@ -65,7 +65,7 @@
       "pubDate": "2026-12-25T10:10:18+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 10:10:18 GMT",
       "category": "Виробництво та Поля",
-      "hours_ago": 12.59
+      "hours_ago": 16.74
     },
     {
       "title": "Найгірший рік в історії: чи виживе Україна в 2027 році без портів та аграрки",
@@ -74,7 +74,7 @@
       "pubDate": "2026-12-25T10:00:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 10:00:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 12.76
+      "hours_ago": 16.91
     },
     {
       "title": "Україна може отримати новий маршрут для експорту зерна через Білорусь до портів Балтії",
@@ -83,7 +83,7 @@
       "pubDate": "2026-12-25T09:45:27+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 09:45:27 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 13.0
+      "hours_ago": 17.16
     },
     {
       "title": "Українське зерно опинилося в пастці: чи витримає аграрний сектор ще один рік без морського експорту?",
@@ -92,7 +92,7 @@
       "pubDate": "2026-12-25T09:36:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 09:36:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 13.16
+      "hours_ago": 17.31
     },
     {
       "title": "Дефіциту продуктів не буде: який урожай зібрали українські аграрії",
@@ -101,7 +101,7 @@
       "pubDate": "2026-12-25T08:20:59+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 08:20:59 GMT",
       "category": "Виробництво та Поля",
-      "hours_ago": 14.41
+      "hours_ago": 18.56
     },
     {
       "title": "Україна за рік видала лише одиничні ліцензії на експорт зброї",
@@ -110,7 +110,7 @@
       "pubDate": "2026-12-25T06:35:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 06:35:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 16.17
+      "hours_ago": 20.33
     },
     {
       "title": "США розглядають можливість експорту українського зерна через Білорусь – ЗМІ",
@@ -119,7 +119,7 @@
       "pubDate": "2026-12-25T05:51:26+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 05:51:26 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 16.9
+      "hours_ago": 21.06
     },
     {
       "title": "Українські аграрії наростили врожай: чи вистачить продуктів для внутрішнього ринку",
@@ -128,7 +128,7 @@
       "pubDate": "2026-12-25T04:48:35+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 04:48:35 GMT",
       "category": "АПК України",
-      "hours_ago": 17.95
+      "hours_ago": 22.1
     },
     {
       "title": "Україна зібрала понад 80 млн тонн зернових та олійних культур у 2026 році",
@@ -137,7 +137,7 @@
       "pubDate": "2026-12-25T04:48:26+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 04:48:26 GMT",
       "category": "Агро Ринок",
-      "hours_ago": 17.95
+      "hours_ago": 22.11
     },
     {
       "title": "Експорт зерна з України можуть спрямувати через Білорусь",
@@ -146,7 +146,7 @@
       "pubDate": "2026-12-25T03:34:08+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 03:34:08 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 19.19
+      "hours_ago": 23.35
     },
     {
       "title": "Україна може отримати новий маршрут для експорту зерна на тлі морської блокади, - ЗМІ",
@@ -155,7 +155,7 @@
       "pubDate": "2026-12-25T03:31:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 03:31:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 19.24
+      "hours_ago": 23.4
     },
     {
       "title": "Україна скоротила експорт зерна залізницею на 39%",
@@ -164,7 +164,7 @@
       "pubDate": "2026-12-25T03:22:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 03:22:00 GMT",
       "category": "Експорт та Логістика",
-      "hours_ago": 19.39
+      "hours_ago": 23.55
     }
   ],
   "en": [
@@ -175,7 +175,7 @@
       "pubDate": "2026-12-25T21:30:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 21:30:00 GMT",
       "category": "AgTech",
-      "hours_ago": 1.26
+      "hours_ago": 5.41
     },
     {
       "title": "NOW LAW: Heinrich Secures Wins for New Mexico Families, Farmers, & Ranchers in 2026 Farm Bill",
@@ -184,7 +184,7 @@
       "pubDate": "2026-12-25T21:23:38+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 21:23:38 GMT",
       "category": "Crops",
-      "hours_ago": 1.36
+      "hours_ago": 5.52
     },
     {
       "title": "Farm to School conference to showcase Imperial Valley agriculture",
@@ -193,16 +193,7 @@
       "pubDate": "2026-12-25T18:00:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 18:00:00 GMT",
       "category": "AgTech",
-      "hours_ago": 4.76
-    },
-    {
-      "title": "Farmers in India threaten protest over low price of onions",
-      "source": "New Age BD",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUU0bFZueTAyZUcwa3I4bDQtSk1YNzY2QThya0tIQ0dGVWF1R0pCT1RLalljdTF3TTBqV1MwOHRYeW5hQ1ZfMkFsV214ZngxN1E4MlpzZkE1QWZ6NnBUcjl0blIxVkJuYk10R3lBdHR1QVNXSW53QTdrRVhqWlFDVW9rSjJFZ0JROVJKNDk5ZEpfbmVZR3JjeDdaSW9VN28tRWpJOTRGX2poclU?oc=5",
-      "pubDate": "2026-12-25T18:00:00+00:00",
-      "pubDateStr": "Fri, 25 Dec 2026 18:00:00 GMT",
-      "category": "Commodity Markets",
-      "hours_ago": 4.76
+      "hours_ago": 8.91
     },
     {
       "title": "Case IH donates $544,000 to National FFA Organization",
@@ -211,7 +202,7 @@
       "pubDate": "2026-12-25T17:43:11+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 17:43:11 GMT",
       "category": "AgTech",
-      "hours_ago": 5.04
+      "hours_ago": 9.19
     },
     {
       "title": "Fedorchak to Host Farm Bill Roundtable in Fargo Dec. 28",
@@ -220,7 +211,7 @@
       "pubDate": "2026-12-25T15:32:10+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 15:32:10 GMT",
       "category": "Crops",
-      "hours_ago": 7.22
+      "hours_ago": 11.38
     },
     {
       "title": "Illinois farmers celebrate passage of first farm bill since 2018",
@@ -229,7 +220,7 @@
       "pubDate": "2026-12-25T14:29:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 14:29:00 GMT",
       "category": "Crops",
-      "hours_ago": 8.27
+      "hours_ago": 12.43
     },
     {
       "title": "Trump will sign China chip restrictions despite concerns over agricultural exports",
@@ -238,7 +229,7 @@
       "pubDate": "2026-12-25T14:16:43+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 14:16:43 GMT",
       "category": "Trade",
-      "hours_ago": 8.48
+      "hours_ago": 12.64
     },
     {
       "title": "Irrigon woman wants Oregonians to have constitutional right to farm, fish and hunt",
@@ -247,7 +238,7 @@
       "pubDate": "2026-12-25T14:03:32+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 14:03:32 GMT",
       "category": "Crops",
-      "hours_ago": 8.7
+      "hours_ago": 12.86
     },
     {
       "title": "NDSU honors Agriculture faculty and staff for notable work",
@@ -256,7 +247,7 @@
       "pubDate": "2026-12-25T13:38:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 13:38:00 GMT",
       "category": "Crops",
-      "hours_ago": 9.12
+      "hours_ago": 13.28
     },
     {
       "title": "An Ohio farmer bought an 8,000-pound tractor new 61 years ago, reluctantly sold it when he left farming and then tracked it down to buy it back. His son had it restored and surprised him with it at Christmas, and in September he drove it across a five-mile bridg",
@@ -265,7 +256,7 @@
       "pubDate": "2026-12-25T13:20:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 13:20:00 GMT",
       "category": "AgTech",
-      "hours_ago": 9.42
+      "hours_ago": 13.58
     },
     {
       "title": "New Farm Bureau director sees opportunity to bridge agriculture and technology",
@@ -274,7 +265,7 @@
       "pubDate": "2026-12-25T13:06:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 13:06:00 GMT",
       "category": "Crops",
-      "hours_ago": 9.66
+      "hours_ago": 13.81
     },
     {
       "title": "Mani Grewal set to lead California food and agriculture department",
@@ -283,7 +274,7 @@
       "pubDate": "2026-12-25T12:03:41+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 12:03:41 GMT",
       "category": "Crops",
-      "hours_ago": 10.7
+      "hours_ago": 14.85
     },
     {
       "title": "How Farm Africa is Helping Smallholder Farmers in Tanzania Overcome Poverty",
@@ -292,7 +283,7 @@
       "pubDate": "2026-12-25T11:00:33+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 11:00:33 GMT",
       "category": "Crops",
-      "hours_ago": 11.75
+      "hours_ago": 15.91
     },
     {
       "title": "The Birth of Case IH’s Most Popular Line",
@@ -301,7 +292,7 @@
       "pubDate": "2026-12-25T11:00:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 11:00:00 GMT",
       "category": "Crops",
-      "hours_ago": 11.76
+      "hours_ago": 15.91
     },
     {
       "title": "George Washington's Farming Innovations Still Resonate 250 Years Later",
@@ -310,7 +301,7 @@
       "pubDate": "2026-12-25T10:50:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 10:50:00 GMT",
       "category": "AgTech",
-      "hours_ago": 11.92
+      "hours_ago": 16.08
     },
     {
       "title": "A Family's Wheat Harvest Tradition May Be Ending. One Father Returns",
@@ -319,7 +310,16 @@
       "pubDate": "2026-12-25T10:50:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 10:50:00 GMT",
       "category": "Crops",
-      "hours_ago": 11.92
+      "hours_ago": 16.08
+    },
+    {
+      "title": "Russia Accuses Ukraine of More Than 3,500 Ceasefire Violations",
+      "source": "REFORM.news",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZmxHa1R0eW9IcndVMkVLcUhwejB0S2NVMGM0YmJvQVI2NUlfcmtTanVIWExDY3RFZVJtcDUzOGw3VmVLNDNuaEh0MEhGOEpXakhxdlVrSEl2OU96Mm9BUXl2d1JqMGNyN2tFRm8xUW1JZW1uZjVjbThCYTcwQzdwVGpwQUt5SldQNTI4WUNPWdIBlAFBVV95cUxOVlBxMkpkSnQ3NzIxTW5uT1pvU3gxdk5EQ2pBYUJlOHdCemp2MXNNNTUxSFFhWnpudC1adExtTVg0YzBpZnR5Y21vMGEzM0NxTkJteEFVdVo3ZE5VVW93cGc4UGVadmp6LVl1OU9nX0pyV2haMGJXaUc4cU94dkxydjg0NWZySDdzenp1TEVXbE5aRXQ0?oc=5",
+      "pubDate": "2026-12-25T10:39:09+00:00",
+      "pubDateStr": "Fri, 25 Dec 2026 10:39:09 GMT",
+      "category": "AgTech",
+      "hours_ago": 16.26
     },
     {
       "title": "EEC Grants Belarus Export Quotas for Timber Products",
@@ -328,7 +328,7 @@
       "pubDate": "2026-12-25T09:52:52+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 09:52:52 GMT",
       "category": "Trade",
-      "hours_ago": 12.88
+      "hours_ago": 17.03
     },
     {
       "title": "Ukraine Could Export Up to 210,000 Tonnes of Grain per Month Through Belarus, Expert Says",
@@ -337,7 +337,7 @@
       "pubDate": "2026-12-25T09:29:51+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 09:29:51 GMT",
       "category": "AgTech",
-      "hours_ago": 13.26
+      "hours_ago": 17.42
     },
     {
       "title": "Manmeet Grewal: California agriculture department to get new secretary",
@@ -346,7 +346,7 @@
       "pubDate": "2026-12-25T08:04:00+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 08:04:00 GMT",
       "category": "Crops",
-      "hours_ago": 14.69
+      "hours_ago": 18.85
     },
     {
       "title": "USDA Selects NWS Facility Site; Farm Bill Help Protect Declining Farmland",
@@ -355,7 +355,7 @@
       "pubDate": "2026-12-25T08:02:31+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 08:02:31 GMT",
       "category": "Crops",
-      "hours_ago": 14.72
+      "hours_ago": 18.87
     },
     {
       "title": "What Landed on the Farm Bill's Cutting Room Floor?",
@@ -364,16 +364,7 @@
       "pubDate": "2026-12-25T08:02:31+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 08:02:31 GMT",
       "category": "Crops",
-      "hours_ago": 14.72
-    },
-    {
-      "title": "Getting the Ag Message Out",
-      "source": "AG INFORMATION NETWORK OF THE WEST",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS0s5R3BHRnk5b2xoZ09kdmNvMWVNSjBtLUo2TUJuVmFSeG1xWkRrdnRkcmtabHhHVFl5TmxhYUdEeFUzbWZHUE15OFlva3M5aEdCY3l4bmVQRzRqMWpEQVRiSlFSUGFEeG55Uk1CNWN1ZFluV1hxSndpdURiSmEzXy01TEd6cFlKRHlScHMxQkZRQnk4cEg5MzEwVnVuLWs?oc=5",
-      "pubDate": "2026-12-25T08:02:31+00:00",
-      "pubDateStr": "Fri, 25 Dec 2026 08:02:31 GMT",
-      "category": "Crops",
-      "hours_ago": 14.72
+      "hours_ago": 18.87
     },
     {
       "title": "Farm Workforce in 2027",
@@ -382,7 +373,16 @@
       "pubDate": "2026-12-25T08:01:18+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 08:01:18 GMT",
       "category": "Crops",
-      "hours_ago": 14.74
+      "hours_ago": 18.89
+    },
+    {
+      "title": "Farmers Union and FB applaud farm bill",
+      "source": "The Daily Advocate",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUJDUGM1bXpfTkNqNVRzSXM3V3NxdXloVnBYQ1hvVzFPeVpnTWNzZk5SaUZMRW9haFpqV0NCWHhCTUQ5eEFEMWZ4V3V2Tnp0SlczMkh1RV9IRXVZR05hajd1Z3RKS0wtQUk4YTFMUVFQS24zWnVqdjJPc3BCM2xFaVRlcC1iVzA?oc=5",
+      "pubDate": "2026-12-25T06:00:00+00:00",
+      "pubDateStr": "Fri, 25 Dec 2026 06:00:00 GMT",
+      "category": "AgTech",
+      "hours_ago": 20.91
     },
     {
       "title": "Smart farming powers the next era of sustainable agriculture",
@@ -391,7 +391,7 @@
       "pubDate": "2026-12-25T05:20:50+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 05:20:50 GMT",
       "category": "AgTech",
-      "hours_ago": 17.41
+      "hours_ago": 21.57
     },
     {
       "title": "Idaho farmers reflect on challenging 2026 growing season as they look ahead to 2027",
@@ -400,34 +400,7 @@
       "pubDate": "2026-12-25T04:23:53+00:00",
       "pubDateStr": "Fri, 25 Dec 2026 04:23:53 GMT",
       "category": "Crops",
-      "hours_ago": 18.36
-    },
-    {
-      "title": "Wheat Prices Steady in Ukraine, 25 Dec 2026: EUR 0.14/kg FCA",
-      "source": "CMB News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYTJNa2ljU0YwblZVUUhnNVM3cGNiWWdxdnJaa2ZtWDE1c01EQ2FOcTBQNllPYWtTUjlMSDV3OXJ6ZDFpVHp5ZWpjNGJCM25QRHFBcnNJZGZNbWFQM2pLTFFkM0FNNnpqU3VTMDc1dkNtcV9ueTNEVjh1bFVZRGxuWUwxcGZXMXJFUDZzc1ZXeXhSZw?oc=5",
-      "pubDate": "2026-12-25T02:00:05+00:00",
-      "pubDateStr": "Fri, 25 Dec 2026 02:00:05 GMT",
-      "category": "AgTech",
-      "hours_ago": 20.76
-    },
-    {
-      "title": "Bipartisan bill aimed at helping Georgia farmers benefit from advanced agriculture tech is now law",
-      "source": "11Alive.com",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbS1iWEtzSzhVb3NQS1dpc1gzcEltdnZXWmktTS1YTHhGY0RSRkdBSGNsd2hRMTVrLWV3ZDFYQVczSmh0dWJ4OHdCcGxjLTFBRHZXNE5hMkZmZVZ0TU1UeG9jMm1ZNGpWb1E5bUJkZTFBNFIzNXJ2VTdvQVZtWENnNHA4QTBQQlFzeEtPTm8tUFl0NXp0TFljeC1GTkhfT1poTzFwWXlEU2w2bGxJbFMxR2h1djRGWmZMaFdCVXBoTHFSU2NxWmU5RGlaZ0xUMTJHUG8wYnh5TWtVYkhMWTRmUWFYYjktbHJFYUFScE9lOGZIUDBtUTFWSWhWb0JUTW1nMU9GbXJnU1VmeEU?oc=5",
-      "pubDate": "2026-12-25T00:54:00+00:00",
-      "pubDateStr": "Fri, 25 Dec 2026 00:54:00 GMT",
-      "category": "AgTech",
-      "hours_ago": 21.86
-    },
-    {
-      "title": "Trump Overrides Farm Bill to Expedite Glyphosate Review",
-      "source": "Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSXVTa0U3alJXNHRDcUhhUHBZZmlOM2laZzRkRkFWQ0FYNXBES1dlVjB3SXVUejVBcnJtWEJMNHRFajU2VmtfbzFRcHJTYUV1UGRWR2VpX2M1aDAyVkN3YjladmFVQ3JYbmVnc3ZBek1WNjlwOVFvSU82TTVZLWZFVzlXVVl3aUk1RzZ4anlVWWxWNmxyNmVPbXdRY1p6UHdoSnY2R19VdFV0dw?oc=5",
-      "pubDate": "2026-12-24T23:15:26+00:00",
-      "pubDateStr": "Thu, 24 Dec 2026 23:15:26 GMT",
-      "category": "Crops",
-      "hours_ago": 23.5
+      "hours_ago": 22.52
     }
   ]
 }
