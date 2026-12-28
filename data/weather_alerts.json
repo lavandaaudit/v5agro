@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-27T19:38:20+00:00",
+ "updated_at": "2026-12-28T06:03:11+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 5,
+ "count": 2,
  "max_severity": "Moderate",
  "warnings": [
   {
@@ -22,57 +22,6 @@
    "areas_count": 11,
    "effective": "2026-12-27T10:29:24+00:00",
    "expires": "2026-12-28T07:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261227114404.IxrXy4h2Eh1vJ5gfq62B",
-   "event_en": "Fog warning",
-   "event_ua": "Туман",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Ivano-Frankivsk oblast, Kherson oblast, Kirovohrad oblast, Kyiv oblast and city, Lviv oblast, Mykolaiv oblast, Odessa oblast, Poltava oblast, Ternopil oblast, Zakarpattia oblast, Zaporizhia oblast, Zhytomyr oblast",
-   "area_ua": "Черкащина",
-   "areas_count": 16,
-   "effective": "2026-12-27T11:44:04+00:00",
-   "expires": "2026-12-27T22:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261227114517.IxrXy4h2Eh1vJ5gfq62B",
-   "event_en": "Fog warning",
-   "event_ua": "Туман",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Ivano-Frankivsk oblast, Kherson oblast, Kirovohrad oblast, Kyiv oblast and city, Lviv oblast, Mykolaiv oblast, Odessa oblast, Poltava oblast, Ternopil oblast, Zakarpattia oblast, Zaporizhia oblast, Zhytomyr oblast",
-   "area_ua": "Черкащина",
-   "areas_count": 16,
-   "effective": "2026-12-27T11:45:17+00:00",
-   "expires": "2026-12-27T22:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  },
-  {
-   "id": "2.49.0.0.804.0.GB.261227114517.JyymVxe6Q5Cp4hXQjUuV",
-   "event_en": "Fog warning",
-   "event_ua": "Туман",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Autonomous Republic of Crimea, Carpathians mountain, Cherkasy oblast, Chernihiv oblast, Chernivtsi oblast, Dnipropetrovsk oblast, Donetsk oblast, Ivano-Frankivsk oblast, Kharkiv oblast, Kherson oblast, Khmelnytskyi oblast, Kirovohrad oblast, Kyiv city, Kyiv oblast, Kyiv oblast and city, Luhansk oblast, Lviv oblast, Mykolaiv oblast, Odessa oblast, Poltava oblast, Rivne oblast, Sumy oblast, Ternopil oblast, Vinnytsia oblast, Volyn oblast, Zakarpattia oblast, Zaporizhia oblast, Zhytomyr oblast",
-   "area_ua": "Крим",
-   "areas_count": 28,
-   "effective": "2026-12-27T11:45:17+00:00",
-   "expires": "2026-12-28T06:00:00+00:00",
    "certainty": "Likely",
    "urgency": "Future",
    "link": ""
