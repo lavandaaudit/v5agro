@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T06:03:09+00:00",
+ "updated_at": "2026-12-28T16:24:31+00:00",
  "generator": "scripts/market_prices.py",
  "sources": {
   "pink_sheet": {
@@ -15,10 +15,10 @@
   }
  },
  "nbu": {
-  "usd": 44.82,
-  "date": "28.12.2026",
-  "eur": 47.94,
-  "pln": 10.79
+  "usd": 44.97,
+  "date": "29.12.2026",
+  "eur": 48.03,
+  "pln": 10.84
  },
  "commodities": [
   {
