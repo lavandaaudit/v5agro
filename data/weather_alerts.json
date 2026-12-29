@@ -1,32 +1,14 @@
 {
- "updated_at": "2026-12-28T16:24:33+00:00",
+ "updated_at": "2026-12-29T01:00:12+00:00",
  "generator": "scripts/weather_alerts.py",
  "source": {
   "name": "MeteoAlarm (EUMETNET) · офіційний CAP-фід України",
   "url": "https://feeds.meteoalarm.org/feeds/meteoalarm-legacy-atom-ukraine",
   "license": "CC BY 4.0 / MeteoAlarm Terms"
  },
- "count": 1,
- "max_severity": "Moderate",
- "warnings": [
-  {
-   "id": "2.49.0.0.804.0.GB.261227114517.jaA2kYXoq8IJ70OnEMPI",
-   "event_en": "Fog warning",
-   "event_ua": "Туман",
-   "severity": "Moderate",
-   "level_ua": "I рівень · жовтий",
-   "color": "#f5c400",
-   "hint_ua": "Будьте обережні: можливі пошкодження посівів та інфраструктури",
-   "area_en": "Cherkasy oblast, Dnipropetrovsk oblast, Donetsk oblast, Kharkiv oblast, Kherson oblast, Kirovohrad oblast, Luhansk oblast, Mykolaiv oblast, Odessa oblast, Poltava oblast, Zaporizhia oblast",
-   "area_ua": "Черкащина",
-   "areas_count": 11,
-   "effective": "2026-12-27T11:45:17+00:00",
-   "expires": "2026-12-28T18:00:00+00:00",
-   "certainty": "Likely",
-   "urgency": "Future",
-   "link": ""
-  }
- ],
+ "count": 0,
+ "max_severity": null,
+ "warnings": [],
  "status": "ok",
  "errors": []
 }
